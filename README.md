@@ -1,173 +1,229 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Construction Foundation Quantity Takeoff (QTO), Rebar BBS & BOQ Excel Template (Free Web Calculator) — Concrete Volume, Formwork & Cost Estimator
+# Construction Foundation Quantity Takeoff (QTO) & BOQ Excel Template: Automated Rebar Bar Bending Schedule (BBS), Concrete Volume & Cost Estimator
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Excel Workbook: One-Time Purchase](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-1E3A8A.svg)
-![Interactive Demo: Free Web Calculator](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Guarantee: 30-Day Money-Back](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+<img width="1049" height="790" alt="Construction Foundation Quantity Takeoff QTO and BOQ Excel Template Overview" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
 
-<img width="1049" height="790" alt="Construction Foundation Quantity Takeoff QTO, Rebar BBS and BOQ Excel Template Overview" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#quick-start-tutorial-produce-a-pro-grade-foundation-estimate-in-4-steps)
+[![Tool Type](https://img.shields.io/badge/Tool-Construction%20Estimation%20Software-orange.svg)](#what-it-helps-you-track-substructure-takeoff-pain-points--automated-excel-solutions)
+[![Editions](https://img.shields.io/badge/Editions-Free%20Base%20%2B%20Pro%20Suite-brightgreen.svg)](#choose-your-edition-free-base-workbook-vs-pro-commercial-suite)
 
-**Stop losing substructure bids to manual takeoff typos, disconnected rebar sheets, and hidden concrete/steel ratio errors.** This plug-and-play **6-tab Foundation Quantity Takeoff (QTO), Bar Bending Schedule (BBS) & BOQ Cost Estimation Excel Workbook** (paired with a **free online browser calculator**) converts raw footing, pile, pile cap, ground beam, column, and trench dimensions directly into accurate **concrete volumes ($m^3$), formwork areas ($m^2$), earthwork quantities, diameter-sorted rebar tonnage, reinforcement intensity checks ($kg/m^3$), and priced Bills of Quantities (BOQ)**—with zero manual formula dragging, zero VBA macros, and zero expensive civil takeoff software subscriptions.
+**A ready-to-use construction foundation calculator and cost estimation Excel template (`.xlsx`)** built for small contractors, junior quantity surveyors, site engineers, and practical builders who want professional commercial accuracy without paying thousands of dollars for heavyweight estimating software.
 
-> ### Get Started in Minutes
->
-> - 📥 **Get the Full 6-Tab Offline Excel Takeoff & BBS Workbook (One-Time Purchase · 30-Day No-Questions-Asked Money-Back Guarantee):** [**Download the Complete Foundation QTO, BBS & BOQ Excel Template (.xlsx) on Theseus Workshop**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README) — unlocked local `.xlsx` system with embedded SOP workflow, auto-updating dynamic formulas, rebar BBS engine, and pre-bid validation checks. Reusable across unlimited projects, 100% offline privacy, zero recurring SaaS fees.
-> - 🌐 **Test the Takeoff Math Live First (100% Free Browser Calculator · No Signup):** [**Launch the Free Web-Based Foundation QTO & Concrete Rebar Calculator**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/) to run an instant substructure check directly in your browser.
-> - 🎁 **New to Theseus Workshop & Want to Test an Offline Excel File for \$0 First?** Grab our [**Free Monthly Construction CVR & Accruals Excel Template (\$0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink) to test our plug-and-play Excel craftsmanship offline before upgrading your substructure takeoff workflow.
-
----
-
-## How This Foundation QTO & BBS Toolkit Fits Your Full Commercial Workflow
-
-If you have already downloaded our **Free Monthly CVR & Accruals Template**, you know how quickly an underpriced concrete or rebar package can wreck project margin on site. **Substructure losses almost always begin at drawing takeoff**—when manual re-typing between geometry, rebar sheets, and BOQ pricing hides a 5%–10% quantity mistake.
-
-Here is how this workbook fits alongside the rest of the **Theseus Workshop** construction suite:
-
-| Commercial Stage | Toolkit in the Theseus Workshop Suite | The Expensive Mistake It Eliminates |
-|---|---|---|
-| **Stage 1A — Drawing Takeoff & Rebar Detailing** | **This Workbook: Foundation QTO, BBS & BOQ Estimator** (*One-Time Purchase*) | Eliminates manual transcription between footing/pile dimensions, concrete/formwork volumes, rebar Bar Bending Schedules (BBS), and substructure BOQ pricing |
-| **Stage 1B — Full-Project Tender Pricing** | [Construction Estimating & BOQ Pricing Workbench](https://github.com/HyVoid/construction-estimating) (*One-Time Purchase*) | Normalizes full multi-trade client BOQs into reusable cost assemblies, productivity multipliers, and Procore-ready budgets |
-| **Stage 2 — Active Project Delivery** | [Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management-excel) (*One-Time Purchase*) | Controls weekly Cost Code budgets, approved change orders, SOV progress billings, retainage holdbacks, and rolling cash flow |
-| **Stage 3 — Month-End Profit Audit** | [Monthly Construction CVR & Accruals Template](https://github.com/HyVoid/construction-cvr-accruals-excel-template) (**Free · \$0+ PWYW**) | Reconciles book profit vs. unbilled site accruals, variation risk, and Estimate at Completion (EAC) margin drift at month-end |
-
----
-
-## What It Tracks & Automates: Substructure Takeoff Pain Points Mapped to Instant Controls
+Instantly convert raw footing, pile, pile cap, ground beam, column, and excavation dimensions into accurate **concrete volumes ($m^3$), earthwork excavation quantities, formwork areas ($m^2$), automated Bar Bending Schedules (BBS) for rebar tonnage, and priced Bills of Quantities (BOQ)**—with **zero manual formula dragging, zero VBA macros, and zero enterprise software learning curve**.
 
 <p align="center">
   <img width="1381" height="827" alt="Construction Foundation Quantity Takeoff QTO and BOQ Cost Estimation Excel Template Dashboard showing concrete volume and rebar weight calculations" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
 </p>
 
-| Common Substructure Estimating Pain Point | High-Frequency Tracking Metric | What This Automated Excel Template Calculates for You |
-| :--- | :--- | :--- |
-| **Fragmented foundation & footing spreadsheets** | **Substructure Element Quantities** *(Piles, Pile Caps, Pad Footings, Ground Beams, Columns, Trench Excavation)* | Centralizes all **civil substructure measurements** into one unified input table, eliminating separate manual sheets for every element type. |
-| **Disconnect between drawings & volume math** | **Concrete Volume ($m^3$), Formwork Area ($m^2$) & Earthwork Cut/Fill** | Connects raw geometric takeoff dimensions from **PlanSwift, Bluebeam Revu, AutoCAD, or PDF drawings** directly to volume, shuttering, and soil-bulking formulas. |
-| **Slow, error-prone rebar detailing** | **Rebar Weight Calculator & Bar Bending Schedule (BBS) by Bar Size** | Auto-generates **cutting lengths, total bar counts, linear metres, theoretical rebar weight ($kg$ / tonnes), and cutting waste allowances** grouped by bar diameter. |
-| **Manual copy-paste errors during BOQ pricing** | **Priced Bill of Quantities (BOQ) & Cost Breakdown** | Maps calculated earthwork, concrete, formwork, and rebar totals directly into a standardized **commercial BOQ**, multiplying quantities by live unit rates automatically. |
-| **Blind bidding without material ratio checks** | **Rebar Intensity ($kg/m^3$) & Cost Structure KPIs** | Computes real-time **steel density per cubic metre of concrete ($kg/m^3$)** so beginners and directors spot under-bidding or unit typos immediately. |
-| **Silent input errors ruining tender margins** | **Pre-Bid Error Detection & Audit Flags** | Runs automated **validation checks** (`PASS / FAIL / WARNING / MISMATCH`) to flag missing footing depths, zero unit rates, or unlinked BOQ rows before submission. |
+> ### Two Editions on One Page — Start Free (`$0`) or Upgrade to the Full Pro Bidding Suite
+>
+> * **Free Edition (`$0` — Full Core Takeoff Engine, Sheets `01`–`06`):** Not a locked trial or stripped-down teaser. Get the complete, unlocked `.xlsx` foundation QTO, automated rebar BBS, direct-cost BOQ, and pre-bid validation workbook—plus ongoing maintenance updates—completely free.
+> * **Pro Commercial Suite (One-Time Upgrade, Sheets `01`–`11`):** Built on the exact same foundation engine, adding 5 commercial decision modules—**Smart Bid Markup & Margin Stress-Test, Hidden Substructure Cost Guard, Client-Ready PDF Proposal Generator, Drawing Revision / VO Claim Engine, and Site Procurement & 3-Supplier Bid Leveling**.
+>
+> * [🌐 **Try the Instant Browser Calculator** *(Test the core calculation logic live — No login or download required)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
+> * [📥 **Get the Offline Excel Workbook (.xlsx) — Choose Free Edition (`$0`) or Pro Commercial Suite**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
 
 ---
 
-## Spreadsheet Preview
+## Why We Built This: Professional Results Without Bloated Software Bills
 
-Want to inspect all 6 tabs, the rebar BBS engine, and the cost dashboard before downloading? Preview the workbook directly in Google Sheets:
+If you run a small contracting team, estimate bids part-time, or are stepping up into commercial project decisions, you are usually stuck between two bad choices:
+
+1. **Overpaying for Enterprise Estimating Suites (`$1,500`–`$5,000+`/year):** Packed with complex ERP features you never touch, requiring weeks of training just to price a straightforward foundation package.
+2. **Patching Together Fragile Scratch Spreadsheets:** Copying numbers between disconnected tabs at midnight during bid season—hoping a broken `SUM` range or missed rebar multiplier does not wipe out your profit margin.
+
+**You should not have to pay for software complexity you do not need—or risk your cash flow on messy spreadsheets.** This toolkit encodes senior-level quantity surveying rules into a clean, plug-and-play Microsoft Excel workflow so you can turn raw drawing measurements into defensible, client-ready bids in minutes.
+
+---
+
+## What It Helps You Track: Substructure Takeoff Pain Points & Automated Excel Solutions
+
+| Common Estimating Pain Point | High-Frequency Tracking Metric | Automated Excel Template Solution |
+| :--- | :--- | :--- |
+| **Scattered foundation & footing math** | **Substructure Element Quantities** *(Piles, Pile Caps, Pad Footings, Ground Beams, Columns, Trench Excavation)* | Centralizes all **civil substructure takeoff measurements** into one structured input table—no more juggling separate sheets for circular piles and rectangular footings. |
+| **Disconnect between drawing dimensions & volumes** | **Concrete Volume ($m^3$), Formwork Area ($m^2$) & Earthwork Cut Volume** | Automatically converts raw dimensions from **PlanSwift, Bluebeam Revu, AutoCAD, or PDF drawings** into structural concrete volume, contact formwork area, and bulked earthwork quantities. |
+| **Tedious, error-prone rebar detailing** | **Rebar Weight Calculator & Bar Bending Schedule (BBS) by Diameter** | Auto-generates **steel cutting lengths, total bar counts, linear meters, theoretical rebar weight ($kg$ / tonnes), and cutting waste allowances** grouped by bar size (`<16mm` vs. `>=16mm`). |
+| **Copy-paste mistakes during tender pricing** | **Priced Bill of Quantities (BOQ) & Cost Structure** | Links calculated earthwork, concrete, formwork, and rebar totals directly into a standardized **commercial BOQ schedule**, multiplying quantities by local unit rates automatically. |
+| **Bidding "blind" without sanity checks** | **Rebar Intensity ($kg/m^3$) & Cost Mix KPIs** | Computes real-time **steel-to-concrete ratio ($kg/m^3$)** and division cost shares—giving beginners the exact diagnostic radar senior estimators use to catch fatal bidding mistakes. |
+| **Silent input errors ruining profit margins** | **Pre-Bid Error Detection & Formula Audit Flags** | Runs automated **validation checks** (`PASS` / `FAIL` / `WARNING`) to flag missing depths, zero-dollar rates, unlinked rebar rows, or BOQ reconciliation mismatches before you send a quote. |
+
+---
+
+## The Industry Logic Behind Accurate Foundation Bids: 4 Beginner Blind Spots (and How Pros Avoid Them)
+
+In foundation and substructure bidding, beginners rarely lose money because they cannot read a tape measure or a PDF drawing. They lose money because **construction estimating follows strict commercial laws that generic spreadsheets never enforce**.
+
+Understanding these four industry principles is what separates a stressful guess from a confident, profitable bid—and every single one is built directly into this workbook's architecture:
+
+### Blind Spot #1: Treating Takeoff, Rebar, and Pricing as Three Separate Tasks
+* **The Industry Reality:** In informal workflows, people calculate concrete in one tab, look up rebar weights in a second file, and manually type the totals into a third quotation sheet. Industry audits consistently show that manual re-typing across sheets introduces a **3% to 8% quantity or pricing drift**. When typical small-contractor net margins sit between **5% and 10%**, a single forgotten revision or broken copy-paste can erase your entire profit before excavation even starts.
+* **The Pro Rule Built Into This Tool:** Never type the same number twice. This workbook runs a strict **single-source-of-truth pipeline**:
+  $$\text{Drawing Dimensions} \longrightarrow \text{Concrete / Formwork / Earthwork} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Audit}$$
+  Change a footing depth or concrete rate once—every downstream tonnage table and tender total updates instantaneously.
+
+### Blind Spot #2: Judging Your Bid Only by the Final Dollar Total (Ignoring Rebar Intensity $kg/m^3$)
+* **The Industry Reality:** Beginners naturally stare at the bottom-line price (`$85,400`) and ask, *"Does this look reasonable?"* Senior Quantity Surveyors almost never stop there. Instead, they immediately check **Rebar Intensity ($kg$ of steel per $m^3$ of concrete)**.
+  * Typical structural foundation elements (such as pad footings, pile caps, and ground beams) generally fall within predictable steel density ranges (often roughly **80 to 130 $kg/m^3$**, depending on structural load and design).
+  * If a typo in bar count or a millimeter-to-meter slip drops your estimate to **28 $kg/m^3$**, you will win the bid—and hemorrhage cash buying steel on site. If it spikes to **240 $kg/m^3$**, your bid is overpriced and loses automatically.
+* **The Pro Rule Built Into This Tool:** The `05_Cost_Dashboard` calculates your **overall Reinforcement Intensity ($kg/m^3$)** automatically, giving you an instant "smoke alarm" to sanity-check your numbers like a 15-year veteran.
+
+### Blind Spot #3: Quoting "Theoretical Drawing Geometry" Instead of "Site Consumption Reality"
+* **The Industry Reality:** Drawings show *net* geometry, but you pay suppliers for *real-world site quantities*:
+  1. **Rebar Cutting & Lap Waste:** Steel bars arrive in standard lengths and require laps, hooks, and off-cuts. Projects typically allow **3% to 10%** waste depending on detailing complexity.
+  2. **Earthwork Bulking / Swelling:** Compacted ground expands by **15% to 30%** once excavated. Pricing haulage and disposal off net trench volume underestimates truckloads and eats straight into cash flow.
+  3. **Formwork Contact Surfaces:** Not every concrete element uses the same shuttering math. Bored piles and earthwork require $0\ m^2$ of standard formwork; pile caps and columns need perimeter area ($2(L+W) \times H$); beams require sides and soffit contact surfaces.
+* **The Pro Rule Built Into This Tool:** Central parameter cells in `01_Parameters` let you set your local waste allowance (pre-configured with a 3% baseline you can adjust anytime) and earthwork factor once, while category-driven formulas automatically apply the right formwork geometry for each structural element.
+
+### Blind Spot #4: The "Silent Zero" Trap (Why Excel Will Not Warn You About Missing Data)
+* **The Industry Reality:** In a regular spreadsheet, if you enter `12` pile caps, enter their length and width, and accidentally leave the depth cell blank—or forget to type a unit rate for `<16mm` rebar—Excel happily outputs `$0` with zero error messages. Your total bid looks "super competitive," you submit it proudly, and you only discover the missing `$18,000` when the concrete truck arrives.
+* **The Pro Rule Built Into This Tool:** Mathematical validity does not equal estimating validity. That is why the core workbook ends with `06_Validation`—an automated pre-bid checklist that actively scans for missing dimensions, zero-value rates, misaligned reinforcement rows, and BOQ rounding discrepancies before your quote leaves your desk.
+
+---
+
+## Choose Your Edition: Free Base Workbook vs. Pro Commercial Suite
+
+Both editions are hosted on the exact same product page—no subscriptions, no account lock-in, and no hidden fees. Choose the level that matches where you are in your project workflow:
+
+| Capability & Workflow Stage | Free Edition (`$0` Fixed) | Pro Commercial Suite (One-Time Upgrade) |
+| :--- | :---: | :---: |
+| **Core Takeoff Engine (`01`–`06`)** — Central Rates, Unified Input, Concrete, Formwork & Earthwork | Included | Included |
+| **Automated Rebar BBS & Tonnage (`03_Reinforcement_Engine`)** — Cutting Lengths, Bar Counts & Waste | Included | Included |
+| **Direct-Cost BOQ & Rebar Intensity Dashboard (`04`–`05`)** — $kg/m^3$ Sanity Check & Cost Mix | Included | Included |
+| **Automated Pre-Bid Error Audit (`06_Validation`)** — Missing Depths, Zero Rates & Reconciliation | Included | Included |
+| **Module 1: Smart Bid Pricing & Profit Stress-Test (`07_Bid_Pricing_Simulator`)** — True Margin vs. Markup + Steel/Concrete Price Spike Red-Line Test | — | **Included** |
+| **Module 2: Substructure Hidden-Cost Guard (`08_Hidden_Costs_Guard`)** — Blinding Concrete, Working Space, Cut-Fill-Disposal Balance, Pump & Ancillaries | — | **Included** |
+| **Module 3: Client-Ready PDF Proposal Generator (`09_Client_Proposal_PDF`)** — Print-Ready Quote, Hidden Unit-Rate Markup Spreading & 10 Scope-Exclusion Clauses | — | **Included** |
+| **Module 4: Drawing Revision & VO Claim Engine (`10_Revision_VO_Tracker`)** — Rev A vs. Rev B Delta Audit & Printable Variation Order Claim Sheet | — | **Included** |
+| **Module 5: Site Procurement & 3-Supplier Bid Leveling (`11_Procurement_&_Bid_Leveling`)** — Concrete Truckloads, 12m Rebar Bar Counts, Plywood Sheets & Quote Comparison | — | **Included** |
+| **Best For** | Accurate substructure QTO, rebar takeoff, learning & direct-cost estimates | Winning live client bids, protecting profit margins, claiming VOs & ordering site materials |
+
+> **Start Risk-Free or Go Straight to Client-Ready Bidding:**  
+> Download the **Free Edition (`$0`)** right now to verify the core calculation engine on your own project—or select the **Pro Commercial Suite** on the exact same page when you need polished client proposals, hidden-cost protection, variation order claims, and instant site ordering lists.
+>
+> 👉 **[📥 Access Both Editions (Free `$0` & Pro Commercial Suite) on Theseus Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+
+---
+
+## Quick Start Tutorial: Produce a Pro-Grade Foundation Estimate in 4 Steps
+
+You do not need advanced Excel skills or a degree in Quantity Surveying to run this workbook. It ships with an **embedded Standard Operating Procedure (SOP)**—just follow the numbered tabs in sequence:
+
+### Step 1: Enter Your Local Rates & Site Allowances (`01_Parameters`)
+Set your currency symbol, local unit prices for **ready-mix concrete, excavation, formwork, and rebar (`<16mm` and `>=16mm`)**, plus your project's **rebar waste factor (%)** and **earthwork swelling factor**.
+
+### Step 2: Paste Raw Drawing Dimensions (`02_Qty_Input` — Zero Formula Dragging)
+Enter or paste your measured elements from **Bluebeam, PlanSwift, AutoCAD, or PDF drawings**—including Element ID, Drawing Reference, Element Category (Pile, Pile Cap, Beam, Column, or Earthwork), dimensions, counts, and basic rebar specs.
+
+### Step 3: Review Your Auto-Generated BBS, BOQ & Diagnostics (`03` to `05`)
+Because dynamic array formulas are pre-wired throughout the workbook, **you never need to drag formulas down rows or fix broken cell ranges**. Your Bar Bending Schedule (`03_Reinforcement_Engine`), Commercial BOQ (`04_BOQ_Summary`), and Cost & Rebar Intensity Dashboard (`05_Cost_Dashboard`) populate automatically.
+
+### Step 4: Run the Pre-Bid Audit (`06_Validation`) — Then Price, Quote & Procure (`07`–`11` in Pro)
+Verify that all integrity checks read `PASS`. In the **Pro Commercial Suite**, continue directly into tabs `07`–`11` to lock in your target net margin, catch hidden underground costs, print a client-ready PDF proposal, track drawing revisions (VO), and convert BOQ totals into concrete truckloads and rebar bar counts.
+
+---
+
+## Spreadsheet Preview (Free Core Engine)
+
+Want to inspect the layout, tab structure, and calculation flow before downloading? Preview the core workbook directly in Google Sheets:
 
 **[View Live Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
 
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` warnings due to dynamic-array formula differences between Google Sheets and Microsoft Excel. These are preview-only artifacts and do not occur in the downloaded `.xlsx` file when opened in Microsoft Excel.
+> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` or spill warnings because it uses modern Microsoft Excel dynamic-array functions (`LET`, dynamic spill ranges). These are preview-only differences and do not affect the actual `.xlsx` file when opened in Microsoft Excel (Excel 365 / Excel 2021+).
 
 ---
 
-## Quick Start Tutorial: Automate Your Foundation Takeoff & Bid in 4 Simple Steps
+## Scratch Spreadsheets vs. Enterprise Software vs. This Automated Excel Toolkit
 
-Even with zero advanced Excel skills or formal quantity surveying training, this workbook includes a **built-in numbered SOP workflow**. Every geometric rule, rebar BBS lookup, and validation check is already pre-wired—you simply paste your measurements and read the instant commercial output:
-
-### Step 1: Set Your Local Material Rates & Waste Factors (`01_Parameters`)
-Enter your currency, unit rates for **ready-mix concrete, excavation, formwork, and reinforcement steel**, plus your standard **rebar cutting waste (%)** and **earthwork swelling/bulking factor** in one central control tab.
-
-### Step 2: Paste Raw Foundation Takeoff Dimensions (`02_Qty_Input`)
-Copy and paste measured dimensions from **Bluebeam, PlanSwift, CostX, AutoCAD, or manual PDF takeoffs** into the clean input columns (`A:K`)—element ID, drawing reference, category (Pile, Pile Cap, Footing, Ground Beam, Column, or Earthwork), dimensions, count, and basic rebar diameter/bar count inputs.
-
-### Step 3: Review Auto-Generated Concrete Volumes, Rebar BBS & Priced BOQ (`03`–`05` Output Tabs)
-Because all dynamic array formulas are pre-mapped, **you never need to drag formulas down rows or fix broken `VLOOKUP` ranges**. Open `03_Reinforcement_Engine`, `04_BOQ_Summary`, and `05_Cost_Dashboard` to view your diameter-sorted **Bar Bending Schedule (BBS)**, priced **BOQ**, and **rebar intensity ($kg/m^3$) diagnostic** instantly.
-- 👉 [**Test the Concrete & Rebar Takeoff Math Free in Your Browser**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
-
-### Step 4: Audit With Pre-Bid Flags & Handle Revisions in Seconds (`06_Validation`)
-Check `06_Validation` to confirm every geometry, pricing, rebar-alignment, and BOQ check reads `PASS`. When structural engineers issue a drawing revision or variation order (VO), overwrite the single changed dimension or unit rate—every downstream BBS tonnage and bid total updates automatically.
+| Estimating Workflow Dimension | DIY Scratch Spreadsheets | Heavyweight Enterprise Software | This Automated Excel Toolkit |
+| :--- | :--- | :--- | :--- |
+| **Upfront & Ongoing Cost** | "Free" upfront, but costs hours of manual labor and expensive bidding mistakes. | **`$1,500`–`$5,000+` / year** per seat, paying for dozens of features small teams never use. | **Free (`$0`) Core Edition** or **One-Time Low-Cost Pro Upgrade** — zero subscriptions. |
+| **Learning Curve** | Easy to start, nightmare to maintain as projects grow. | Steep onboarding, proprietary file formats, and vendor lock-in. | **Plug-and-play SOP** inside Microsoft Excel—usable in under 10 minutes. |
+| **Takeoff-to-BOQ Linkage** | Manual copy-paste between tabs (`#REF!` and misalignment risk). | Automated, but rigid and hard to customize for small bids. | **100% live dynamic links** from raw input directly to priced BOQ and proposals. |
+| **Rebar BBS & Intensity Checks** | Isolated $D^2 / 162$ tables that break when dimensions change; no $kg/m^3$ check. | Often requires expensive add-on detailing modules. | **Built-in BBS engine + automatic $kg/m^3$ diagnostic dashboard.** |
+| **Pre-Bid & Commercial Protection** | None—missing depths, hidden costs, and bad markups silently kill profit. | Complex setup rules. | **Automated `06_Validation` audit** (Free) + **Margin, Hidden Cost & VO Shields** (Pro). |
 
 ---
 
-## Free Browser Calculator vs. Full 6-Tab Offline Excel Workbook
+## Who Should Use This Foundation Estimating Template?
 
-| Feature | Free Online Web Calculator | **Full 6-Tab Local Excel Workbook (One-Time Purchase)** |
-|---|---|---|
-| **Best For** | Instant 2-minute sandbox test of foundation geometry & rebar math | Real commercial tendering, steel procurement & unlimited substructure jobs |
-| **Multi-Element Substructure Register** | Quick single-session test | Paste unlimited footings, piles, pile caps, ground beams, columns & trenches |
-| **Automated Rebar BBS & Tonnage Split** | Summary calculation | Full `03_Reinforcement_Engine` with cutting lengths, waste & diameter grouping (`>=16mm` vs `<16mm`) |
-| **Priced BOQ & Rebar Intensity Dashboard** | Basic output preview | Complete `04_BOQ_Summary` + `05_Cost_Dashboard` ($kg/m^3$ benchmark KPIs) |
-| **Pre-Bid Audit & Error Catching** | — | Dedicated `06_Validation` sheet catching missing depths, zero rates & reconciliation errors |
-| **Data Privacy & Reuse** | Browser session | **100% offline local `.xlsx` file**—drawings, rates & bid margins stay strictly on your drive |
-| **Cost Model & Guarantee** | Free browser demo | **Small one-time purchase** (zero SaaS fees) · **30-day no-questions-asked money-back guarantee** |
+This toolkit is crafted specifically for hands-on practitioners and growing teams who want **maximum commercial clarity at minimum cost**:
 
-> **Ready to stop re-typing foundation takeoffs and catch costly rebar/concrete errors before bidding?**
-> 👉 [**Get the Complete Foundation QTO, BBS & BOQ Excel Template (One-Time Purchase · 30-Day Guarantee)**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+* **Small General Contractors & Local Builders:** Price house footings, grade beams, pile foundations, and concrete packages quickly during hectic bid seasons—delivering crisp, credible quotes that win client trust without hiring a full-time estimator.
+* **Junior Quantity Surveyors (QS) & Entry-Level Estimators:** Follow a structured, auditable **BOQ & BBS Excel SOP** that prevents rookie calculation mistakes and makes your work effortless for senior managers to review.
+* **Concrete, Formwork & Rebar Subcontractors:** Turn structural drawings into fast material procurement lists, rebar tonnage summaries, and competitive trade bids in minutes.
+* **Site Engineers & Project Managers:** Cross-check subcontractor quotes, verify concrete and steel site requisitions, and calculate Variation Order (VO) cost deltas on the spot using objective $kg/m^3$ benchmarks.
+* **Civil Engineering Students, Interns & Freelance Estimators:** Learn how textbook geometry connects to real-world commercial tendering through a transparent, unlocked calculation model.
 
----
+### High-Frequency Project Scenarios
 
-## The Business Logic & Methodology: 3 Hidden Profit Leaks in Foundation Bidding
+* **Fast Substructure Tender Pricing:** Convert measurements exported from **PlanSwift, Bluebeam Revu, Cubicost, or AutoCAD** into a priced Substructure BOQ in under 15 minutes.
+* **Rebar Procurement & BBS Aggregation:** Generate diameter-grouped steel tonnage summaries ($kg$ and metric tonnes) and 12m bar counts without paying for CAD detailing plugins.
+* **Addendum & Variation Order (VO) Re-Pricing:** Instantly measure the exact financial impact when engineers deepen footings, add piles, or modify bar diameters mid-project.
+* **Subcontractor Quote Benchmarking:** Spot dangerously low bids (missing scope) or inflated quotes using automated unit-cost shares, reinforcement intensity ($kg/m^3$), and side-by-side bid leveling.
 
-Most substructure bidding losses do not happen because an estimator cannot read a footing drawing—they happen because of **three structural blind spots** between measurement and commercial pricing:
-
-### 1. Eliminating the "Manual Transcription Tax" Across Disconnected Sheets
-- **The Risk:** Calculating concrete in one tab, rebar in a second file, and re-typing totals into a third BOQ spreadsheet routinely introduces **3% to 8% quantity or pricing errors**. When typical contractor net margins sit around **5% to 10%**, a single missed row or stale link wipes out job profit before excavation begins.
-- **How This Workbook Solves It:** Enforces a strict single-source-of-truth linear pipeline:
-  $$\text{Measured Drawing Dimensions} \longrightarrow \text{Automated Geometry (Concrete / Formwork / Earthwork)} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Validation}$$
-
-### 2. Exposing the "Rebar Intensity ($kg/m^3$)" Decision Blind Spot
-- **The Risk:** Beginners judge bids solely by the final dollar total. Senior commercial directors audit foundation bids using **reinforcement intensity** ($kg$ of steel per $m^3$ of concrete). If standard pad footings or ground beams require **80 to 130 $kg/m^3$**, a manual typo outputting **25 $kg/m^3$** wins you a money-losing contract—while **260 $kg/m^3$** overprices your bid into automatic rejection.
-- **How This Workbook Solves It:** Automatically displays overall **rebar intensity ($kg/m^3$)** right on the Cost Dashboard, giving beginners the exact same sanity-check radar as a veteran Quantity Surveyor.
-
-### 3. Protecting Margin Against Unaccounted Waste & Soil Bulking
-- **The Risk:** Pricing exact net CAD geometry guarantees site overruns. Rebar requires cutting/lap waste allowances (**3% to 10%**), and excavated soil expands when dug up (**15% to 30%** swelling/bulking), driving up haulage and disposal costs.
-- **How This Workbook Solves It:** Centralized parameter multipliers apply waste and earthwork factors automatically across all affected BOQ items so your bid reflects real-world site consumption.
+*(Engineering Disclaimer: This toolkit automates quantity takeoff mathematics, BBS aggregation, and commercial BOQ pricing. It does not replace licensed structural design software such as ETABS, STAAD.Pro, or SAFE. Always verify detailing rules, lap lengths, waste factors, and unit rates against project-specific structural drawings, local building codes, and site geotechnical conditions.)*
 
 ---
 
-## Manual Spreadsheets vs. Automated Foundation Takeoff & BOQ Excel Toolkit
+## About Theseus Workshop: Practical, Cost-Friendly Decision Toolkits for Growing Construction Teams
 
-| Construction Estimating Operation | Traditional Scratch Spreadsheets | **Automated Foundation QTO & BOQ Excel Toolkit** |
-| :--- | :--- | :--- |
-| **Transferring Takeoff to BOQ Pricing** | Measured quantities are re-typed into separate pricing sheets, inviting row shifts and `#REF!` errors. | Dimensions flow directly into the **BOQ engine** via structured dynamic references—zero manual transcription. |
-| **Calculating Rebar Weight & BBS** | Isolated manual $D^2 / 162$ tables break whenever footing sizes or bar counts change. | **Rebar BBS** is mathematically locked to element geometry, auto-updating cutting lengths, weights, and diameter totals. |
-| **Switching Element Categories** | Separate tabs for piles, pile caps, footings, beams, columns, and trenches. | Built-in **category tags** automatically trigger exact concrete, shuttering perimeter, and earthwork formulas. |
-| **Handling Drawing Revisions & VOs** | Hours wasted hunting hardcoded cells across tabs after a structural addendum. | Overwrite one dimension or rate—every downstream BBS tonnage and BOQ total refreshes immediately. |
-| **Auditing Before Bid Submission** | Missing depths, unpriced rows, or broken `SUM` ranges slip into client bids unnoticed. | Dedicated **`06_Validation` audit flags** expose missing geometry, zero rates, and rebar mismatches in real time. |
+At **Theseus Workshop**, we build **lightweight, ready-to-use Excel decision toolkits** for small and medium businesses and hands-on industry professionals who want to achieve big commercial results without bloated enterprise software.
 
----
+Every tool we design answers one practical question:
 
-## Who This Foundation Estimating Excel Template Is Built For
+> **How do we connect the exact operational numbers you already have into one simple workflow—so you can make high-stakes business decisions quickly, accurately, and with total confidence?**
 
-- **Junior Quantity Surveyors (QS) & Assistant Cost Engineers:** Run a standardized, error-checked **Substructure BOQ & BBS workflow** with a transparent audit trail ready for senior director review.
-- **Small General Contractors & Home Builders:** Price house footings, pile caps, ground beams, and slabs accurately during hectic bid seasons without hiring a full-time estimator or buying heavy civil software.
-- **Concrete, Formwork & Rebar Subcontractors:** Turn structural drawings into diameter-sorted steel procurement tonnage and competitive trade package bids in minutes.
-- **Civil Estimators & Site Engineers:** Independently verify subcontractor payment claims, site concrete/steel requisitions, and reinforcement intensity ($kg/m^3$) ratios.
-- **Project Managers & Owner's Representatives:** Benchmark subcontractor foundation quotes and quantify variation order (VO) cost impacts instantly when drawings change.
-- **Civil Engineering Students, Interns & Freelance Estimators:** Bridge textbook geometry with real-world commercial BOQ tendering using a clean, production-grade Excel model.
+### Why Offer a Full-Featured Free Edition Alongside Pro?
 
-### High-Frequency Project Applications
-- **Rapid Substructure Tender Pricing** from PlanSwift, Bluebeam Revu, Cubicost, or AutoCAD measurements.
-- **Rebar Bar Bending Schedule (BBS) & Steel Procurement** sorted by bar diameter ($kg$ and tonnes).
-- **Drawing Revision & Variation Order (VO) Quantification** in seconds.
-- **Subcontractor Quote Auditing** using instant $kg/m^3$ intensity and unit-cost benchmarks.
+We keep the complete core foundation takeoff engine (`01`–`06`) genuinely free (`$0`) and continuously updated so you can inspect our engineering logic, dynamic formula quality, and beginner-friendly SOP design firsthand with zero risk.
 
-*(Engineering Disclaimer: This toolkit automates quantity takeoff mathematics, BBS aggregation, and commercial BOQ pricing. It does not replace licensed structural engineering design software such as ETABS, STAAD.Pro, or SAFE. Always verify detailing rules, lap lengths, waste factors, and unit rates against project-specific structural drawings, local codes, and geotechnical reports.)*
+When you need to turn accurate quantities into **profit-protected client proposals, variation order claims, and jobsite purchase orders**—or expand into **full tender libraries, AIA progress billing, and project cash-flow tracking**—our Pro Suite and full store catalog give you plug-and-play commercial power at a fraction of traditional software costs.
+
+* 📥 **[Download the Free Edition (`$0`) or Upgrade to the Pro Commercial Suite (.xlsx)](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+* 🛒 **[Explore the Full Theseus Workshop Construction Toolkit Catalog (`theseusworkshop.com`)](https://theseusworkshop.com)**
 
 ---
 
-## About Theseus Workshop — Plug-and-Play Offline Excel Decision Toolkits
+## Build Your Complete Construction Workflow (Other Tools in This Series)
 
-**Theseus Workshop** builds lightweight, affordable, locally stored Excel decision toolkits for hands-on contractors, estimators, QS professionals, and business operators who want **executive-grade analytical clarity in minutes—without enterprise software bloat or recurring SaaS subscriptions**.
+Looking for ready-to-use Excel decision tools across other stages of your construction business? Explore the rest of our open documentation and commercial toolkits:
 
-- 📥 [**Get This Complete Foundation QTO, BBS & BOQ Excel Template**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
-- 🎁 [**Start Free: Monthly Construction CVR & Accruals Excel Template (\$0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink)
-- 🧰 [**Explore the Full Theseus Workshop Toolkit Library (`theseusworkshop.com`)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README_About)
+* **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *What will this construction scope cost under current assumptions?* Standardize tender estimating and turn completed estimates into reusable cost libraries.
+* **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — *What will this residential project cost, and which divisions are drifting over budget?* Estimate residential builds from BOQ takeoffs and track approved budgets against actual spending.
+* **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — *How do estimates and tracked costs compare through project delivery?* Compare budgets against actual costs and billing using AIA-standard formats.
+* **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — *What is our true financial position after approved changes, actual costs, and progress billing?* Integrate budgets, change orders, billing, and cash flow in one control workbook.
+* **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — *What will this drill-and-blast tunnel scope cost under the assumed cycle?* Estimate excavation, drilling, blasting, support, equipment, and labor into a complete BOQ.
+* **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — *Which industrial energy option delivers the lowest true Total Cost of Ownership?* Compare fuel, equipment efficiency, infrastructure capex, and lifecycle costs on a useful-energy basis.
+* **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — *Does this shaft design satisfy DIN 743 calculation standards?* Apply structured engineering calculation checks to mechanical design decisions.
+
+---
+
+## Questions, Feedback & Ongoing Product Updates
+
+Both the Free Edition and Pro Commercial Suite are actively maintained based on real-world feedback from contractors, estimators, and site engineers:
+
+* **Questions & workflow fit:** [Ask about footing, pile, beam, or column inputs; concrete volumes; formwork; rebar BBS; priced BOQ outputs; or Pro bidding modules](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+* **Ideas & improvements:** [Suggest new structural elements, measurement rules, validation checks, or commercial reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+* **Report a technical problem:** [Open the foundation QTO issue form](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
+* **Product updates:** [Follow ongoing maintenance and release notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+When reporting an issue, please include the edition (Free or Pro), element type, worksheet name, synthetic input dimensions, affected bar size or quantity, and expected versus actual result. *(Do not upload confidential client drawings, live tenders, structural design files, or supplier quotes.)*
 
 ---
 
 ## Technical Details
 
 <details>
-<summary><strong>For technical reviewers, Excel practitioners, and collaborators (6-Sheet Architecture, 3 Takeoff Traps, Example Scenario, Formula Reference & Validation Rules)</strong></summary>
+<summary>For technical reviewers, Excel practitioners, and collaborators (Core Architecture & Formulas)</summary>
 
 ### Workbook Architecture
 
-The workbook is structured as a controlled six-sheet calculation chain:
+The core foundation engine (included in both Free and Pro editions) is structured as a controlled six-sheet calculation chain:
 
 | Sheet | Role | Primary Output |
-|---|---|---|
+| :--- | :--- | :--- |
 | `01_Parameters` | Central parameter configuration | Currency, material rates, reinforcement constant, waste allowance, earthwork factor |
 | `02_Qty_Input` | Primary data-entry layer | Element quantities, concrete volume, formwork area, reinforcement input |
 | `03_Reinforcement_Engine` | Reinforcement calculation engine | Cutting length, bar counts, linear metres, theoretical weight, total tonnes |
@@ -175,68 +231,91 @@ The workbook is structured as a controlled six-sheet calculation chain:
 | `05_Cost_Dashboard` | Management analysis | Total cost, material quantities, cost structure, reinforcement intensity |
 | `06_Validation` | Integrity and error checking | Geometry, pricing, reinforcement alignment, and BOQ reconciliation status |
 
-The intended data flow is:
+In the **Pro Commercial Suite**, five downstream commercial decision modules connect seamlessly to `02_Qty_Input`, `03_Reinforcement_Engine`, and `04_BOQ_Summary` without altering core takeoff math:
+
+| Pro Module Sheet | Role | Primary Output |
+| :--- | :--- | :--- |
+| `07_Bid_Pricing_Simulator` | Margin & stress-test engine | Overhead, contingency, net margin pricing, and steel/concrete price-spike break-even red line |
+| `08_Hidden_Costs_Guard` | Substructure allowance guard | Blinding concrete, working-space excavation, cut-fill-disposal balance, pump & ancillary toggles |
+| `09_Client_Proposal_PDF` | Client-facing commercial quote | Print-ready PDF proposal, hidden unit-rate markup spreading, and 10 selectable scope exclusions |
+| `10_Revision_VO_Tracker` | Change-order audit engine | Rev A baseline snapshot vs. Rev B delta quantities, cost impact, and printable VO claim sheet |
+| `11_Procurement_&_Bid_Leveling` | Site ordering & quote comparison | Concrete truckloads (with short-load alert), 12m rebar bar counts, plywood sheets, and 3-supplier bid leveling |
+
+The intended core data flow is:
 
 ```text
 Measured Drawings / Takeoff Data
-            │
-            ▼
+            |
+            v
     02_Qty_Input
-            │
-      ┌─────┴─────┐
-      ▼           ▼
-03_Reinforcement  04_BOQ_Summary
-      │           │
-      └─────┬─────┘
-            ▼
+            |
+      +-----+-----+
+      v           v
+03_Reinforcement  04_BOQ_Summary  ---> [Pro Suite: 07 to 11 Commercial Modules]
+      |           |
+      +-----+-----+
+            v
     05_Cost_Dashboard
-            │
-            ▼
+            |
+            v
       06_Validation
 
 01_Parameters
-      │
-      └──────► shared assumptions and rates
+      |
+      +------> shared assumptions and rates
 ```
 
 The source specification defines `02_Qty_Input` as the primary manual-entry sheet, with columns `A:K` used for element identifiers, drawing references, categories, dimensions, quantities, and reinforcement parameters. Calculated fields occupy `L:P`.
 
 The reinforcement engine is formula-driven and filters only elements containing reinforcement parameters. Its output includes element reference, category, bar diameter, cutting length, total bar count, total linear metres, theoretical unit weight, net weight, and weight including waste.
 
-The BOQ layer aggregates six predefined estimating items covering earthwork, pile concrete, structural foundation concrete, formwork, reinforcement at $\ge 16\text{ mm}$, and reinforcement below $16\text{ mm}$.
-
----
+The BOQ layer aggregates six predefined estimating items covering earthwork, pile concrete, structural foundation concrete, formwork, reinforcement at `>=16mm`, and reinforcement below `16mm`.
 
 ### Three Traps That Catch Even Experienced Estimators
 
 #### Trap 1 — Correct takeoff, wrong commercial total
-
-1. **Decision:** A tender price is prepared from measured foundation quantities.
-2. **Hidden flaw:** Quantity values and commercial rates live in separate manually copied tables.
-3. **Impact:** A rate revision leaves part of the estimate using an old assumption, making the bid appear falsely competitive.
-4. **Corrected approach:** Maintain core rates centrally in `01_Parameters` and calculate BOQ amounts dynamically from current totals.
+1. **A decision was made:** A tender price is prepared from the measured foundation quantities.
+2. **The hidden flaw:** Quantity values and commercial rates are maintained in separate manually copied tables.
+3. **How the flaw changes the recommendation:** A rate revision can leave part of the estimate using an old assumption, making the tender appear more competitive than it actually is.
+4. **Why the reasoning is incorrect:** The commercial result is no longer a reliable function of the current project assumptions.
+5. **Corrected approach:** Maintain core rates centrally and calculate BOQ amounts from the current quantity totals.
+6. **Corrected decision outcome:** A rate change propagates into the affected BOQ values, allowing the estimator to review the resulting tender position from one calculation chain.
 
 <details>
 <summary>Formula reference</summary>
 
+The BOQ amount follows the basic relationship:
+
 ```excel
 =Quantity*Unit_Rate
+```
+
+The total is then reconciled as:
+
+```excel
 =SUM(F5:F10)
 ```
 
 </details>
 
 #### Trap 2 — Reinforcement tonnage looks plausible but is disconnected
-
-1. **Decision:** Steel procurement is ordered from a separately prepared rebar summary.
-2. **Hidden flaw:** The steel summary is not directly tied to element-level dimensions, bar sizes, counts, and cutting lengths.
-3. **Impact:** A revision in element count or geometry changes real steel demand while procurement stays stale.
-4. **Corrected approach:** Derive all reinforcement records directly from `02_Qty_Input`, compute linear metres, and convert to theoretical weight with waste allowance.
+1. **A decision was made:** Steel procurement is based on a separately prepared reinforcement total.
+2. **The hidden flaw:** The steel summary is not directly tied to the element-level dimensions, bar sizes, quantities, and calculated cutting lengths.
+3. **How the flaw changes the recommendation:** A change in element count or geometry may change the required reinforcement while the procurement number remains unchanged.
+4. **Why the reasoning is incorrect:** A plausible total is not sufficient if its source cannot be traced back to the current structural input.
+5. **Corrected approach:** Derive reinforcement records from the same element input table and calculate total linear metres before converting to theoretical weight.
+6. **Corrected decision outcome:** The reinforcement estimate moves with the underlying element data and can be reconciled against the source element count.
 
 <details>
 <summary>Formula reference</summary>
 
-Theoretical unit weight follows $W = \text{den} \cdot d^2$, converted to metric tonnes with waste allowance:
+The implementation uses the theoretical reinforcement relationship:
+
+```excel
+W = den * d^2
+```
+
+and converts the resulting kilogram value to tonnes after applying the configured waste allowance:
 
 ```excel
 =(tot_m*(den*dia*dia)*(1+waste))/1000
@@ -245,14 +324,17 @@ Theoretical unit weight follows $W = \text{den} \cdot d^2$, converted to metric 
 </details>
 
 #### Trap 3 — A missing input is mistaken for a low-cost result
-
-1. **Decision:** An unusually low estimate is accepted as a sharp competitive bid.
-2. **Hidden flaw:** A structural element has a positive count but an omitted or zero depth/height.
-3. **Impact:** Zero height suppresses volume silently—the math is valid, but the bid is fatally understated.
-4. **Corrected approach:** Run automated geometry and rate validation checks in `06_Validation` before accepting any tender total.
+1. **A decision was made:** The estimate appears unusually low and is accepted as a competitive number.
+2. **The hidden flaw:** A structural element has a positive quantity but an omitted or zero dimension.
+3. **How the flaw changes the recommendation:** The missing dimension can suppress the calculated quantity and therefore understate the commercial value.
+4. **Why the reasoning is incorrect:** The model is producing a mathematically valid result from incomplete construction data. Mathematical validity does not establish estimating validity.
+5. **Corrected approach:** Validate required geometry and pricing inputs before accepting the estimate.
+6. **Corrected decision outcome:** The estimate is reviewed before it becomes a tender or procurement commitment.
 
 <details>
 <summary>Formula reference</summary>
+
+The validation layer checks for non-earthwork elements with a positive count but missing depth/height:
 
 ```excel
 =IF(
@@ -268,38 +350,46 @@ Theoretical unit weight follows $W = \text{den} \cdot d^2$, converted to metric 
 
 </details>
 
----
-
 ### Example Scenario
 
-Consider a foundation estimate containing piles, pile caps, ground beams, short columns, and excavation:
+Consider a foundation estimate containing piles, pile caps, ground beams, short columns, and excavation.
 
-| Input                       |           Example |
-| --------------------------- | ----------------: |
-| Pile diameter               |            0.60 m |
-| Pile depth                  |           18.00 m |
-| Pile quantity               |                24 |
-| Pile cap length             |            2.40 m |
-| Pile cap width              |            2.40 m |
-| Pile cap depth              |            0.80 m |
-| Pile cap quantity           |                 6 |
-| Main reinforcement diameter |             20 mm |
+The workflow begins with element-level inputs such as:
+
+| Input | Example |
+| :--- | ---: |
+| Pile diameter | 0.60 m |
+| Pile depth | 18.00 m |
+| Pile quantity | 24 |
+| Pile cap length | 2.40 m |
+| Pile cap width | 2.40 m |
+| Pile cap depth | 0.80 m |
+| Pile cap quantity | 6 |
+| Main reinforcement diameter | 20 mm |
 | Main reinforcement quantity | 16 bars / element |
 
-The input layer calculates geometry-specific volume per element: circular elements use diameter-based volume ($\pi (d/2)^2 h$), rectangular elements use $\text{Length} \times \text{Width} \times \text{Depth}$, and earthwork applies the configured swelling factor separately. The reinforcement engine filters reinforced elements, derives total bar counts and cutting lengths, and converts linear metres into tonnes including waste. These quantities flow straight into `04_BOQ_Summary` and `05_Cost_Dashboard`, confirming not just *"What is the total?"* but *"Are geometry, rebar intensity ($kg/m^3$), unit rates, and BOQ totals internally consistent and traceable?"*
+The input layer calculates the geometry-specific quantity for each element. Circular elements use the diameter-based calculation, while rectangular elements use $\text{Length} \times \text{Width} \times \text{Depth}$. Earthwork receives the configured earthwork factor separately from structural element quantities.
 
----
+The reinforcement engine then filters elements with reinforcement information and derives total bar counts from the element quantity and specified reinforcement count. Cutting length is adjusted according to the element category, and total linear metres are converted into theoretical weight using the configured diameter constant and waste allowance.
+
+The resulting quantities feed the BOQ. Concrete, formwork, earthwork, and reinforcement quantities are multiplied by their configured rates to produce line-item amounts and a total estimated cost.
+
+The management layer then exposes the commercial result through a smaller set of indicators: total cost, concrete volume, reinforcement tonnage, earthwork quantity, and reinforcement intensity per cubic metre of structural concrete.
+
+The final decision is not simply **"What is the total?"**
+
+It is: **"Does the quantity, reinforcement requirement, pricing assumption, and commercial total form a traceable and internally consistent estimate?"**
 
 ### Formula Reference
 
 <details>
 <summary>Element Geometry</summary>
 
-For circular elements, volume is calculated from diameter and height/depth; rectangular elements fall back to $\text{Length} \times \text{Width} \times \text{Height}$:
+For circular elements, the implementation calculates volume from diameter and height/depth:
 
 ```excel
 =LET(
-    len, D5:INDEX(D:D, COUNTA(A:A)),
+    len, A5:INDEX(D:D, COUNTA(A:A)),
     wid, E5:INDEX(E:E, COUNTA(A:A)),
     hgt, F5:INDEX(F:F, COUNTA(A:A)),
     dia, G5:INDEX(G:G, COUNTA(A:A)),
@@ -307,10 +397,14 @@ For circular elements, volume is calculated from diameter and height/depth; rect
 )
 ```
 
+For rectangular elements, the calculation falls back to $\text{Length} \times \text{Width} \times \text{Height}$.
+
 </details>
 
 <details>
 <summary>Earthwork Quantity</summary>
+
+Earthwork receives the configured factor from `01_Parameters`:
 
 ```excel
 =LET(
@@ -329,6 +423,8 @@ For circular elements, volume is calculated from diameter and height/depth; rect
 
 <details>
 <summary>Formwork Calculation</summary>
+
+Formwork quantity is determined from element category:
 
 ```excel
 =LET(
@@ -354,7 +450,7 @@ For circular elements, volume is calculated from diameter and height/depth; rect
 <details>
 <summary>Reinforcement Weight</summary>
 
-The parameter table defines the theoretical-weight constant as `0.006165` and the default reinforcement waste allowance as `3.0%`:
+The reinforcement engine calculates total weight using the configured theoretical-weight constant and waste allowance:
 
 ```excel
 =LET(
@@ -366,14 +462,36 @@ The parameter table defines the theoretical-weight constant as `0.006165` and th
 )
 ```
 
+The parameter table defines the theoretical-weight constant as `0.006165` and the default reinforcement waste allowance as `3.0%`.
+
 </details>
 
 <details>
 <summary>BOQ Aggregation</summary>
 
+The BOQ uses category-based aggregation such as:
+
 ```excel
-=SUMIFS('02_Qty_Input'!M:M, '02_Qty_Input'!C:C, "Earthwork")
-=SUMIFS('03_Reinforcement_Engine'!I:I, '03_Reinforcement_Engine'!C:C, ">=16")
+=SUMIFS(
+    '02_Qty_Input'!M:M,
+    '02_Qty_Input'!C:C,
+    "Earthwork"
+)
+```
+
+and reinforcement diameter-based aggregation such as:
+
+```excel
+=SUMIFS(
+    '03_Reinforcement_Engine'!I:I,
+    '03_Reinforcement_Engine'!C:C,
+    ">=16"
+)
+```
+
+The final BOQ total is:
+
+```excel
 =SUM(F5:F10)
 ```
 
@@ -382,7 +500,7 @@ The parameter table defines the theoretical-weight constant as `0.006165` and th
 <details>
 <summary>Cost Dashboard Indicators</summary>
 
-Reinforcement intensity expressed as $kg$ of steel per $m^3$ of structural concrete:
+The reinforcement intensity indicator is calculated as:
 
 ```excel
 =LET(
@@ -394,50 +512,22 @@ Reinforcement intensity expressed as $kg$ of steel per $m^3$ of structural concr
 
 </details>
 
----
-
 ### Validation Rules
 
-| Field / Check           | Rule                                                                                          | Error Behavior                        |
-| ----------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------- |
-| Geometry completeness   | Non-earthwork elements with a positive count must have a positive height/depth.               | `FAIL`                                |
-| Unit-rate validity      | Configured concrete, excavation, formwork, and reinforcement rates must be greater than zero. | `WARNING`                             |
-| Reinforcement alignment | Generated reinforcement rows must align with input elements containing reinforcement data.    | `MISMATCH`                            |
-| BOQ reconciliation      | BOQ total must equal the sum of line-item quantity multiplied by unit rate after rounding.    | `ERR`                                 |
-| Dynamic-array integrity | Formula spill ranges must remain unobstructed by manually entered values or merged cells.     | `#SPILL!` requires input-area cleanup |
+| Field / Check | Rule | Error Behavior |
+| :--- | :--- | :--- |
+| Geometry completeness | Non-earthwork elements with a positive count must have a positive height/depth. | `FAIL` |
+| Unit-rate validity | Configured concrete, excavation, formwork, and reinforcement rates must be greater than zero. | `WARNING` |
+| Reinforcement alignment | Generated reinforcement rows must align with input elements containing reinforcement data. | `MISMATCH` |
+| BOQ reconciliation | BOQ total must equal the sum of line-item quantity multiplied by unit-rate values after rounding. | `ERR` |
+| Dynamic-array integrity | Formula spill ranges must remain unobstructed by manually entered values or merged cells. | `#SPILL!` requires input-area cleanup |
 
 </details>
 
 ---
 
-## Other Tools in This Series
-
-Explore more lightweight, plug-and-play Excel decision toolkits from **[Theseus Workshop](https://theseusworkshop.com/)**:
-
-- 🎁 **[Construction Monthly CVR & Accruals Excel Template (Free · \$0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Start here free:* Reconcile certified value, unbilled site accruals, variation risk, and EAC profit forecasts at month-end.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Standardize full-project construction tender estimating and transform completed bids into reusable cost libraries.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Integrate Cost Code budgets, change orders, SOV progress billing, retainage, and rolling cash flow into one single-project control framework.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compare construction estimates against actual costs throughout project delivery using AIA-standard formats.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — Estimate residential construction costs from BOQ takeoffs and rates while tracking approved budgets against actual spending.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estimate drill-and-blast tunnel excavation, support, equipment, and labour costs into a complete BOQ.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compare industrial energy sources on a true useful-energy lifecycle TCO basis.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Apply DIN 743 shaft calculation standards to engineering design decisions.
-
----
-
-## Questions, Feedback & Product Updates
-
-This foundation takeoff toolkit is designed around practical substructure measurement, concrete and formwork quantities, reinforcement scheduling, and BOQ pricing workflows. Use the channels below to keep technical bug reports separate from workflow questions and product ideas:
-
-- **Questions & workflow fit:** [Ask about footing, pile, slab, or beam inputs; concrete volumes; formwork; rebar BBS; or priced BOQ outputs](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideas & improvements:** [Suggest additional structural elements, measurement rules, reinforcement schedules, validation checks, or cost reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Report a technical problem:** [Open the foundation QTO bug report form](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
-- **Product updates:** [Follow maintenance and improvement notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-When describing a problem, mention the element type, worksheet, input dimensions, affected bar size or quantity, and expected versus actual result. Use synthetic dimensions and rates. Do not upload client drawings, live tenders, structural design files, reinforcement schedules containing confidential project details, or supplier quotations.
-
 ## License
 
-This project is released under the **Apache License 2.0**.
+The open documentation and core framework reference in this repository are released under the **Apache License 2.0**.
 
 See the [`LICENSE`](LICENSE) file for the complete license terms.
