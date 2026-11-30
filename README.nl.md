@@ -1,242 +1,321 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Excel-sjabloon voor bouwfundering hoeveelhedenopname (QTO), wapenings-BBS & BOQ (gratis webcalculator) — betonvolume, bekisting & kostenraming
+# Construction Foundation Quantity Takeoff (QTO) & BOQ Excel Template: Automated Rebar Bar Bending Schedule (BBS), Concrete Volume & Cost Estimator
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Excel Workbook: One-Time Purchase](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-1E3A8A.svg)
-![Interactive Demo: Free Web Calculator](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Guarantee: 30-Day Money-Back](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+<img width="1049" height="790" alt="Overzicht van het Excel-sjabloon voor hoeveelheidsopname (QTO) en hoeveelheidslijst (BOQ) van bouwfunderingen" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
 
-<img width="1049" height="790" alt="Construction Foundation Quantity Takeoff QTO, Rebar BBS and BOQ Excel Template Overview" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#quick-start-tutorial-produce-a-pro-grade-foundation-estimate-in-4-steps)
+[![Tool Type](https://img.shields.io/badge/Tool-Construction%20Estimation%20Software-orange.svg)](#what-it-helps-you-track-substructure-takeoff-pain-points--automated-excel-solutions)
+[![Editions](https://img.shields.io/badge/Editions-Free%20Base%20%2B%20Pro%20Suite-brightgreen.svg)](#choose-your-edition-free-base-workbook-vs-pro-commercial-suite)
 
-**Stop met het verliezen van onderbouwaanbestedingen door handmatige opnamefouten, losgekoppelde wapeningssheets en verborgen fouten in de beton/staalverhouding.** Deze plug-and-play **Excel-werkmap met 6 tabbladen voor funderings-hoeveelhedenopname (QTO), wapeningsstaat (BBS) & BOQ-kostenraming** (in combinatie met een **gratis online browsercalculator**) zet ruwe afmetingen van poeren, palen, poerkoppen, funderingsbalken, kolommen en sleufontgravingen direct om in nauwkeurige **betonvolumes ($m^3$), bekistingsoppervlakken ($m^2$), grondwerkhoeveelheden, op diameter gesorteerd wapeningstonnage, controles van de wapeningsintensiteit ($kg/m^3$) en geprijsde hoeveelhedenstaten (BOQ)**—zonder het handmatig slepen van formules, zonder VBA-macro's en zonder dure abonnementen op civiele opnamesoftware.
+**Een kant-en-klaar Excel-sjabloon (`.xlsx`) voor het berekenen van bouwfunderingen en het ramen van kosten**, gemaakt voor kleine aannemers, junior hoeveelheidsopnemers (quantity surveyors), terrein­ingenieurs en praktische bouwers die professionele commerciële nauwkeurigheid willen zonder duizenden dollars te betalen voor zware calculatiesoftware.
 
-> ### In enkele minuten aan de slag
->
-> - 📥 **Download de volledige offline Excel-werkmap voor opname & BBS met 6 tabbladen (eenmalige aankoop · 30 dagen niet-goed-geld-terug-garantie zonder vragen):** [**Download het complete Foundation QTO-, BBS- & BOQ-Excel-sjabloon (.xlsx) op Theseus Workshop**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README) — een ontgrendeld lokaal `.xlsx`-systeem met ingebouwde SOP-workflow, automatisch bijwerkende dynamische formules, een wapenings-BBS-motor en validatiecontroles vóór de inschrijving. Herbruikbaar voor onbeperkt veel projecten, 100% offline privacy, nul terugkerende SaaS-kosten.
-> - 🌐 **Test eerst live de opnameberekeningen (100% gratis browsercalculator · geen registratie):** [**Start de gratis webgebaseerde funderings-QTO- & betonwapeningscalculator**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/) om direct in uw browser een snelle onderbouwcontrole uit te voeren.
-> - 🎁 **Nieuw bij Theseus Workshop en wilt u eerst een offline Excel-bestand testen voor \$0?** Gebruik ons [**gratis maandelijke bouw-CVR- & accruals-Excel-sjabloon (\$0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink) om ons plug-and-play Excel-werk eerst offline te testen voordat u uw workflow voor onderbouwopname opwaardeert.
-
----
-
-## Hoe deze funderings-QTO- & BBS-toolkit past in uw volledige commerciële workflow
-
-Als u onze **gratis maandelijkse CVR- & accruals-sjabloon** al heeft gedownload, weet u hoe snel een te laag geprijsd beton- of wapeningspakket de projectmarge op de bouwplaats kan verwoesten. **Verliezen op de onderbouw beginnen bijna altijd bij de opname van de tekening**—op het moment dat handmatig overtypen tussen geometrie, wapeningssheets en BOQ-prijsstelling een hoeveelheidsfout van 5%–10% verbergt.
-
-Zo past deze werkmap naast de rest van de bouwsuite van **Theseus Workshop**:
-
-| Commerciële fase | Toolkit in de Theseus Workshop-suite | De kostbare fout die ermee wordt geëlimineerd |
-|---|---|---|
-| **Fase 1A — Tekeningopname & wapeningsdetailing** | **Deze werkmap: Foundation QTO-, BBS- & BOQ-estimator** (*eenmalige aankoop*) | Elimineert handmatig overtypen tussen poer-/paalafmetingen, beton-/bekistingsvolumes, wapeningsstaten (BBS) en BOQ-prijsstelling van de onderbouw |
-| **Fase 1B — Prijsstelling van de volledige projectaanbesteding** | [Construction Estimating & BOQ Pricing Workbench](https://github.com/HyVoid/construction-estimating) (*eenmalige aankoop*) | Normaliseert volledige multi-discipline BOQ's van de klant naar herbruikbare kostenassemblages, productiviteitsfactoren en op Procore voorbereide budgetten |
-| **Fase 2 — Actieve projectuitvoering** | [Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management-excel) (*eenmalige aankoop*) | Beheerst wekelijkse Cost Code-budgetten, goedgekeurde wijzigingsopdrachten (change orders), SOV-voortgangsfacturatie, inhoudingen (retainage) en doorlopende cashflow |
-| **Fase 3 — Winstaudit aan het einde van de maand** | [Monthly Construction CVR & Accruals Template](https://github.com/HyVoid/construction-cvr-accruals-excel-template) (**Gratis · \$0+ PWYW**) | Rekent boekwinst af tegen niet-gefactureerde bouwplaats-accruals, meerwerdrisico en marge-afwijkingen van de raming bij voltooiing (EAC) aan het einde van de maand |
-
----
-
-## Wat het bijhoudt en automatiseert: knelpunten bij onderbouwopname gekoppeld aan directe controles
+Zet ruwe afmetingen van poeren, palen, paalkoppen, funderingsbalken, kolommen en grondwerk direct om in nauwkeurige **betonvolumes ($m^3$), grondwerkhoeveelheden, bekistingsoppervlakken ($m^2$), geautomatiseerde wapeningslijsten (BBS) voor het wapeningsstaal­tonnage en hoeveelheidslijsten (BOQ) met prijzen** — **zonder formules handmatig te slepen, zonder VBA-macro's en zonder leercurve voor enterprise-software**.
 
 <p align="center">
-  <img width="1381" height="827" alt="Construction Foundation Quantity Takeoff QTO and BOQ Cost Estimation Excel Template Dashboard showing concrete volume and rebar weight calculations" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
+  <img width="1381" height="827" alt="Dashboard van het Excel-sjabloon voor hoeveelheidsopname (QTO), BOQ en kostenraming van bouwfunderingen, met berekeningen van betonvolume en wapeningsgewicht" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
 </p>
 
-| Veelvoorkomend knelpunt bij het ramen van de onderbouw | Vaak bijgehouden meetmetric | Wat dit geautomatiseerde Excel-sjabloon voor u berekent |
+> ### Twee edities op één pagina — begin gratis (`$0`) of upgrade naar de volledige Pro-inschrijvingssuite
+>
+> * **Gratis editie (`$0` – volledige kern-motor voor hoeveelheidsopname, werkbladen `01`–`06`):** Geen vergrendelde proefversie en geen uitgeklede teaser. Krijg de complete, ontgrendelde `.xlsx`-fundering-QTO, de geautomatiseerde wapenings-BBS, de BOQ met directe kosten en het werkboek voor validatie vóór de inschrijving — plus doorlopende onderhoudsupdates — volledig gratis.
+> * **Pro Commercial Suite (eenmalige upgrade, werkbladen `01`–`11`):** Gebouwd op exact dezelfde funderingsmotor, met 5 extra commerciële besluitvormingsmodules — **Slimme inschrijvingsopslag & winstmarge-stresstest, bewaker van verborgen ondergrondse kosten, generator van kant-en-klare PDF-offertes voor klanten, motor voor tekeningrevisies / variatieorderclaims (VO), en terreininkoop & offertevergelijking van 3 leveranciers**.
+>
+> * [🌐 **Probeer de directe browsercalculator** *(Test de kernberekeningslogica live — geen aanmelding of download vereist)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
+> * [📥 **Haal de offline Excel-werkmap (.xlsx) op — kies de Gratis editie (`$0`) of de Pro Commercial Suite**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+
+---
+
+## Waarom we dit hebben gebouwd: professionele resultaten zonder opgeblazte softwarekosten
+
+Als u een klein aannemersteam leidt, deels inschrijvingen calculeert of net de stap zet naar commerciële projectbeslissingen, zit u meestal klem tussen twee slechte keuzes:
+
+1. **Te veel betalen voor enterprise-calculatiepakketten (`$1,500`–`$5,000+`/jaar):** propvol complexe ERP-functies die u nooit aanraakt, met weken training alleen al om een eenvoudig funderingspakket te prijzen.
+2. **Fragile kladblad-spreadsheets aan elkaar plakken:** midden in de nacht tijdens het inschrijvingsseizoen cijfers tussen losse tabbladen heen en weer kopiëren — in de hoop dat een kapotte `SUM`-range of een vergeten wapeningsfactor uw winstmarge niet wegvaagt.
+
+**U zou niet hoeven te betalen voor softwarecomplexiteit die u niet nodig heeft, noch uw cashflow op wanordelijke spreadsheets moeten riskeren.** Deze toolkit vastlegt regels van ervaren hoeveelheidsopnemers in een schone, plug-and-play Microsoft Excel-werkflow, zodat u ruwe tekeningsmaten in enkele minuten kunt omzetten in verdedigbare, klantklare inschrijvingen.
+
+---
+
+## Wat het u helpt bijhouden: pijnpunten van hoeveelheidsopname in de onderbouw & geautomatiseerde Excel-oplossingen
+
+| Veelvoorkomend pijnpunt bij het calculeren | Vaak gevolgde meetindicator | Geautomatiseerde Excel-sjabloon-oplossing |
 | :--- | :--- | :--- |
-| **Versnipperde funderings- en poerspreadsheets** | **Hoeveelheden van onderbouwelementen** *(Palen, poerkoppen, poeren, funderingsbalken, kolommen, sleufontgraving)* | Centraliseert alle **civiele onderbouwopmetingen** in één uniforme invoertabel, waardoor aparte handmatige sheets per elementtype overbodig worden. |
-| **Loskoppeling tussen tekeningen en volumeberekeningen** | **Betonvolume ($m^3$), bekistingsoppervlak ($m^2$) & grondwerk (ontgraving/aanvulling)** | Koppelt ruwe geometrische opnameafmetingen uit **PlanSwift, Bluebeam Revu, AutoCAD of PDF-tekeningen** direct aan formules voor volume, bekisting en grondzwelling. |
-| **Traag en foutgevoelig wapeningsdetailing** | **Wapeningsgewichtcalculator & wapeningsstaat (BBS) per staafmaat** | Genereert automatisch **zaaglengtes, totale staafaantallen, strekkende meters, theoretisch wapeningsgewicht ($kg$ / ton) en snijverliestoeslagen**, gegroepeerd op staafdiameter. |
-| **Handmatige kopieer-plakfouten bij BOQ-prijsstelling** | **Geprijsde hoeveelhedenstaat (BOQ) & kostenuitsplitsing** | Zet berekende totalen voor grondwerk, beton, bekisting en wapening rechtstreeks in een gestandaardiseerde **commercieel BOQ**, waarbij hoeveelheden automatisch met actuele eenheidsprijzen worden vermenigvuldigd. |
-| **Blind inschrijven zonder controles van materiaalverhoudingen** | **Wapeningsintensiteit ($kg/m^3$) & KPI's voor de kostenstructuur** | Berekent realtime de **staaldichtheid per kubieke meter beton ($kg/m^3$)**, zodat beginners en directeuren te lage inschrijvingen of typefouten in eenheden onmiddellijk opmerken. |
-| **Stille invoerfouten die aanbestedingsmarges ruïneren** | **Foutdetectie vóór de inschrijving & auditvlaggen** | Voert geautomatiseerde **validatiecontroles** uit (`PASS / FAIL / WARNING / MISMATCH`) die ontbrekende poerdieptes, eenheidsprijzen van nul of niet-gekoppelde BOQ-regels vóór indiening markeren. |
+| **Verspreide berekeningen van funderingen en poeren** | **Hoeveelheden van onderbouw-elementen** *(palen, paalkoppen, poeren, funderingsbalken, kolommen, sleufgraving)* | Centraliseert alle **maten voor hoeveelheidsopname van de civiele onderbouw** in één gestructureerde invoertabel — geen gedoe meer met aparte bladen voor ronde palen en rechthoekige poeren. |
+| **Losse koppeling tussen tekeningsmaten en volumes** | **Betonvolume ($m^3$), bekistingsoppervlak ($m^2$) & grondwerkvolume** | Zet ruwe maten uit **PlanSwift, Bluebeam Revu, AutoCAD of PDF-tekeningen** automatisch om in structureel betonvolume, contact-bekistingsoppervlak en opgezette grondwerkhoeveelheden. |
+| **Omslachtig, foutgevoelig wapeningsdetailing** | **Wapeningsgewichtcalculator & wapeningslijst (BBS) per diameter** | Genereert automatisch **snijlengtes, totaal aantal staven, strekkende meters, theoretisch wapeningsgewicht ($kg$ / ton) en snijverlies-toeslagen**, gegroepeerd per staafmaat (`<16mm` versus `>=16mm`). |
+| **Kopieerfouten bij het prijzen van de inschrijving** | **Hoeveelheidslijst (BOQ) met prijzen & kostenstructuur** | Koppelt berekende totalen van grondwerk, beton, bekisting en wapening direct aan een gestandaardiseerd **commercieel BOQ-schema**, waarbij hoeveelheden automatisch met lokale eenheidsprijzen worden vermenigvuldigd. |
+| **Blind inschrijven zonder plausibiliteitschecks** | **Wapeningsintensiteit ($kg/m^3$) & KPI's voor de kostenmix** | Berekent realtime de **staal-betonverhouding ($kg/m^3$)** en de kostenquota per onderdeel — en geeft beginners precies dezelfde diagnostische radar die senior calculatoren gebruiken om fatale inschrijffouten te vangen. |
+| **Stille invoerfouten die winstmarges ruïneren** | **Foutdetectie vóór inschrijving & vlaggen voor formule-audit** | Voert automatische **validatiecontroles** uit (`PASS` / `FAIL` / `WARNING`) om ontbrekende dieptes, nultarieven, niet-gekoppelde wapeningsregels of BOQ-aansluitverschillen te signaleren voordat u een offerte verstuurt. |
 
 ---
 
-## Spreadsheetvoorbeeld
+## De branchelogica achter nauwkeurige funderingsinschrijvingen: 4 blinde vlekken voor beginners (en hoe professionals ze vermijden)
 
-Wilt u alle 6 tabbladen, de wapenings-BBS-motor en het kostendashboard bekijken voordat u downloadt? Bekijk een voorbeeld van de werkmap direct in Google Sheets:
+Bij het inschrijven op funderingen en onderbouwen verliezen beginners zelden geld omdat ze geen maatlint of PDF-tekening kunnen lezen. Ze verliezen geld omdat **bouwcalculatie strenge commerciële wetten volgt die gewone spreadsheets nooit afdwingen**.
 
-**[Bekijk het live spreadsheetvoorbeeld op Google Sheets](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+Deze vier branchebeginselen begrijpen is wat een stressige schatting onderscheidt van een zelfverzekerde, winstgevende inschrijving — en elk ervan is direct in de architectuur van dit werkboek ingebouwd:
 
-> **Opmerking over compatibiliteit:** het Google Sheets-voorbeeld kan af en toe `#NAME?`-waarschuwingen tonen vanwege verschillen in dynamische-matrixformules tussen Google Sheets en Microsoft Excel. Dit zijn alleen voorbeeldartefacten en komen niet voor in het gedownloade `.xlsx`-bestand wanneer het in Microsoft Excel wordt geopend.
+### Blinde vlek #1: Hoeveelheidsopname, wapening en prijsbepaling als drie losse taken behandelen
+* **De praktijk in de branche:** In informele werkprocessen wordt het beton in het ene tabblad berekend, worden de wapeningsgewichten in een tweede bestand opgezocht en worden de totalen handmatig in een derde offerteblad getypt. Branche-audits tonen keer op keer dat handmatig opnieuw invoeren tussen bladen een **kwantiteits- of prijsafwijking van 3% tot 8%** veroorzaakt. Wanneer de typische nettomarges van kleine aannemers tussen **5% en 10%** liggen, kan één vergeten revisie of een mislukte kopieer-plak-actie uw hele winst tenietdoen voordat de graafwerkzaamheden zelfs maar beginnen.
+* **De professionele regel in deze tool:** Typ hetzelfde getal nooit twee keer. Dit werkboek volgt een strenge **single-source-of-truth-pijplijn**:
+  $$\text{Drawing Dimensions} \longrightarrow \text{Concrete / Formwork / Earthwork} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Audit}$$
+  Wijzig een poerdiepte of betonprijs één keer — elke daaropvolgende tonnagetabel en het inschrijvingstotaal werken zich direct bij.
 
----
+### Blinde vlek #2: De inschrijving alleen op het uiteindelijke dollar­bedrag beoordelen (wapeningsintensiteit $kg/m^3$ negeren)
+* **De praktijk in de branche:** Beginners staren van nature naar de eindprijs (`$85,400`) en vragen zich af: *„Ziet dit er redelijk uit?“* Ervaren hoeveelheidsopnemers blijven daar bijna nooit staan. Zij controleren meteen de **wapeningsintensiteit ($kg$ staal per $m^3$ beton)**.
+  * Typische structurele funderingselementen (zoals poeren, paalkoppen en funderingsbalken) vallen doorgaans binnen voorspelbare bandbreedtes van staaldichtheid (vaak ruwweg **80 tot 130 $kg/m^3$**, afhankelijk van structurele belasting en ontwerp).
+  * Als een typefout in het aantal staven of een verwisseling van millimeter en meter uw schatting terugbrengt naar **28 $kg/m^3$**, wint u de inschrijving — en bloedt u geld uit bij de aankoop van staal op het terrein. Schiet de waarde omhoog naar **240 $kg/m^3$**, dan is uw offerte te duur en verliest u automatisch.
+* **De professionele regel in deze tool:** Het werkblad `05_Cost_Dashboard` berekent uw **totale wapeningsintensiteit ($kg/m^3$)** automatisch en geeft u een directe „rookmelder“ om uw cijfers te controleren als een veteraan met 15 jaar ervaring.
 
-## Snelstart-tutorial: automatiseer uw funderingsopname en inschrijving in 4 eenvoudige stappen
+### Blinde vlek #3: „Theoretische tekeningsgeometrie“ offereren in plaats van „werkelijk verbruik op het terrein“
+* **De praktijk in de branche:** Tekeningen tonen de *netto*-geometrie, maar u betaalt leveranciers voor de **werkelijke hoeveelheden op de bouwplaats**:
+  1. **Snij- en overlapverlies van de wapening:** Stalen staven komen in standaardlengten en vereisen overlap, haken en afvalstukken. Afhankelijk van de mate van detailering wordt doorgaans **3% tot 10%** verlies aangehouden.
+  2. **Opzetten / zwellen van het grondwerk:** Verdichte grond zet uit met **15% tot 30%** zodra hij is uitgegraven. Transport en afvoer alleen op basis van het netto sleufvolume prijzen onderschat het aantal vrachtwagens en vreet direct aan uw cashflow.
+  3. **Bekistingscontactvlakken:** Niet elk betonelement gebruikt dezelfde bekistingsberekening. Boorpalen en grondwerk vereisen $0\ m^2$ standaardbekisting; paalkoppen en kolommen vereisen het omtreksoppervlak ($2(L+W) \times H$); balken vereisen de contactvlakken van de zijkanten en de onderkant.
+* **De professionele regel in deze tool:** Centrale parametercellen in `01_Parameters` laten u uw lokale verliespercentage (vooraf ingesteld op een basiswaarde van 3%, op elk moment aanpasbaar) en de grondwerkfactor één keer vastleggen, terwijl categorie-gestuurde formules automatisch de juiste bekistingsgeometrie voor elk structureel element toepassen.
 
-Zelfs zonder gevorderde Excel-vaardigheden of een formele opleiding tot bouwkostendeskundige bevat deze werkmap een **ingebouwde genummerde SOP-workflow**. Elke geometrische regel, elke wapenings-BBS-opzoeking en elke validatiecontrole is al vooraf aangesloten—u plakt gewoon uw meetgegevens en leest de directe commerciële uitvoer:
-
-### Stap 1: Stel uw lokale materiaaltarieven en afvalfactoren in (`01_Parameters`)
-Voer uw valuta in, de eenheidsprijzen voor **betonmortel, ontgraving, bekisting en wapeningsstaal**, plus uw standaard **snijverlies van wapening (%)** en **zwel-/uitzettingsfactor voor grondwerk**, allemaal op één centraal beheertabblad.
-
-### Stap 2: Plak ruwe opnameafmetingen van de fundering (`02_Qty_Input`)
-Kopieer en plak opgemeten afmetingen uit **Bluebeam, PlanSwift, CostX, AutoCAD of handmatige PDF-opnames** in de overzichtelijke invoerkolommen (`A:K`)—element-ID, tekeningreferentie, categorie (Paal, Poerkop, Poer, Funderingsbalk, Kolom of Grondwerk), afmetingen, aantal en basisinvoer voor wapeningsdiameter/staafaantal.
-
-### Stap 3: Bekijk automatisch gegenereerde betonvolumes, wapenings-BBS & geprijsde BOQ (`03`–`05` uitvoertabbladen)
-Omdat alle dynamische matrixformules vooraf zijn toegewezen, **hoeft u nooit formules naar beneden te slepen of kapotte `VLOOKUP`-bereiken te repareren**. Open `03_Reinforcement_Engine`, `04_BOQ_Summary` en `05_Cost_Dashboard` om direct uw op diameter gesorteerde **wapeningsstaat (BBS)**, geprijsde **BOQ** en **wapeningsintensiteitsdiagnose ($kg/m^3$)** te bekijken.
-- 👉 [**Test de beton- & wapeningsopnameberekeningen gratis in uw browser**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
-
-### Stap 4: Audit met vlaggen vóór de inschrijving & verwerk revisies in seconden (`06_Validation`)
-Controleer `06_Validation` om te bevestigen dat elke geometrie-, prijs-, wapeningsafstemmings- en BOQ-controle `PASS` toont. Wanneer constructeurs een tekeningrevisie of wijzigingsopdracht (VO) uitgeven, overschrijft u enkel de gewijzigde afmeting of eenheidsprijs—elk stroomafwaarts BBS-tonnage en inschrijvingstotaal wordt automatisch bijgewerkt.
-
----
-
-## Gratis browsercalculator versus volledige offline Excel-werkmap met 6 tabbladen
-
-| Kenmerk | Gratis online webcalculator | **Volledige lokale Excel-werkmap met 6 tabbladen (eenmalige aankoop)** |
-|---|---|---|
-| **Beste voor** | Snelle sandboxtest van 2 minuten voor funderingsgeometrie & wapeningsberekeningen | Echte commerciële aanbestedingen, staalinzet & onbeperkt veel onderbouwprojecten |
-| **Multi-element register voor de onderbouw** | Snelle test in één sessie | Plak onbeperkt poeren, palen, poerkoppen, funderingsbalken, kolommen & sleuven |
-| **Geautomatiseerde wapenings-BBS & tonnagesplitsing** | Samenvattende berekening | Volledige `03_Reinforcement_Engine` met zaaglengtes, verlies & diametergroepering (`>=16mm` vs `<16mm`) |
-| **Geprijsde BOQ & wapeningsintensiteitsdashboard** | Basisvoorbeeld van uitvoer | Volledige `04_BOQ_Summary` + `05_Cost_Dashboard` ($kg/m^3$ benchmark-KPI's) |
-| **Audit vóór de inschrijving & foutopsporing** | — | Speciaal `06_Validation`-werkblad dat ontbrekende dieptes, nultarieven & afrekenfouten opvangt |
-| **Dataprivacy & hergebruik** | Browsersessie | **100% offline lokaal `.xlsx`-bestand**—tekeningen, tarieven & inschrijvingsmarges blijven strikt op uw eigen schijf |
-| **Kostenmodel & garantie** | Gratis browserdemo | **Kleine eenmalige aankoop** (nul SaaS-kosten) · **30 dagen niet-goed-geld-terug-garantie zonder vragen** |
-
-> **Klaar om te stoppen met het overtypen van funderingsopnames en kostbare wapenings-/betonfouten op te vangen vóór de inschrijving?**
-> 👉 [**Download het complete Foundation QTO-, BBS- & BOQ-Excel-sjabloon (eenmalige aankoop · 30 dagen garantie)**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+### Blinde vlek #4: De val van de „stille nul“ (waarom Excel u niet waarschuwt voor ontbrekende gegevens)
+* **De praktijk in de branche:** Als u in een gewoon spreadsheet `12` paalkoppen invoert, de lengte en breedte invult en de cel voor de diepte per ongeluk leeg laat — of vergeet een eenheidsprijs in te typen voor wapening `<16mm` — dan geeft Excel vrolijk `$0` uit, zonder enige foutmelding. Uw offerte lijkt „super concurrerend“, u dient ze trots in en ontdekt de ontbrekende `$18,000` pas als de betonwagen aankomt.
+* **De professionele regel in deze tool:** Wiskundige geldigheid is niet gelijk aan calculerende geldigheid. Daarom eindigt het kernwerkboek met `06_Validation` — een geautomatiseerde checklist vóór de inschrijving die actief zoekt naar ontbrekende afmetingen, nultarieven, verkeerd uitgelijnde wapeningsregels en BOQ-afrondingsverschillen voordat uw offerte het bureau verlaat.
 
 ---
 
-## De bedrijfslogica & methodiek: 3 verborgen winstlekken bij funderingsinschrijvingen
+## Kies uw editie: gratis basiswerkboek versus Pro Commercial Suite
 
-De meeste verliezen bij onderbouwinschrijvingen ontstaan niet omdat een calculator een poertekening niet kan lezen—ze ontstaan door **drie structurele blinde vlekken** tussen opmeting en commerciële prijsstelling:
+Beide edities staan op exact dezelfde productpagina — geen abonnementen, geen account­binding en geen verborgen kosten. Kies het niveau dat past bij uw huidige projectfase:
 
-### 1. De "handmatige overtypbelasting" tussen losgekoppelde sheets elimineren
-- **Het risico:** beton berekenen in het ene tabblad, wapening in een tweede bestand en totalen overtypen in een derde BOQ-spreadsheet introduceert routinematig **hoeveelheids- of prijsfouten van 3% tot 8%**. Terwijl de nettomarge van typische aannemers rond **5% tot 10%** ligt, wist één gemiste regel of verouderde koppeling de projectwinst uit nog vóórdat de ontgraving begint.
-- **Hoe deze werkmap het oplost:** legt een strikte lineaire pijplijn met één enkele bron van waarheid op:
-  $$\text{Measured Drawing Dimensions} \longrightarrow \text{Automated Geometry (Concrete / Formwork / Earthwork)} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Validation}$$
+| Mogelijkheid & workflowfase | Gratis editie (`$0` vast) | Pro Commercial Suite (eenmalige upgrade) |
+| :--- | :---: | :---: |
+| **Kern-motor voor hoeveelheidsopname (`01`–`06`)** — centrale tarieven, uniforme invoer, beton, bekisting & grondwerk | Inbegrepen | Inbegrepen |
+| **Geautomatiseerde wapenings-BBS & tonnage (`03_Reinforcement_Engine`)** — snijlengtes, stavaantallen & verlies | Inbegrepen | Inbegrepen |
+| **BOQ met directe kosten & dashboard voor wapeningsintensiteit (`04`–`05`)** — $kg/m^3$-plausibiliteitscheck & kostenmix | Inbegrepen | Inbegrepen |
+| **Geautomatiseerde foulaudit vóór inschrijving (`06_Validation`)** — ontbrekende dieptes, nultarieven & aansluiting | Inbegrepen | Inbegrepen |
+| **Module 1: Slimme inschrijvingsprijzen & winst-stresstest (`07_Bid_Pricing_Simulator`)** — echte marge versus opslag + roodlijn-test bij staal-/betonprijspieken | — | **Inbegrepen** |
+| **Module 2: Bewaker van verborgen onderbouwkosten (`08_Hidden_Costs_Guard`)** — magerbeton, werkruimte, balans graven/vullen/afvoeren, pomp & nevenwerkzaamheden | — | **Inbegrepen** |
+| **Module 3: Generator van klantklare PDF-offertes (`09_Client_Proposal_PDF`)** — printklare offerte, verborgen spreiding van de eenheidsprijsopslag & 10 clausules voor uitsluiting van werkzaamheden | — | **Inbegrepen** |
+| **Module 4: Motor voor tekeningrevisies & VO-claims (`10_Revision_VO_Tracker`)** — Rev A versus Rev B delta-audit & printbaar variatieorder-claimblad | — | **Inbegrepen** |
+| **Module 5: Terreininkoop & offertevergelijking van 3 leveranciers (`11_Procurement_&_Bid_Leveling`)** — betonwagens, aantal 12 m-wapeningsstaven, multiplexplaten & offertevergelijking | — | **Inbegrepen** |
+| **Het best voor** | Nauwkeurige onderbouw-QTO, wapeningsopname, leren & directe kostenramingen | Winnen van lopende klantinschrijvingen, beschermen van winstmarges, VO's claimen & terreinmaterialen bestellen |
 
-### 2. De beslissingsblinde vlek "wapeningsintensiteit ($kg/m^3$)" blootleggen
-- **Het risico:** beginners beoordelen inschrijvingen uitsluitend op het uiteindelijke dollarbedrag. Ervaren commerciële directeuren auditen funderingsinschrijvingen met behulp van de **wapeningsintensiteit** ($kg$ staal per $m^3$ beton). Als standaardpoeren of funderingsbalken **80 tot 130 $kg/m^3$** vereisen, wint u met een handmatige typefout die **25 $kg/m^3$** oplevert een verliesgevend contract—terwijl **260 $kg/m^3$** uw inschrijving zo duur maakt dat deze automatisch wordt afgewezen.
-- **Hoe deze werkmap het oplost:** toont automatisch de totale **wapeningsintensiteit ($kg/m^3$)** rechtstreeks op het Cost Dashboard, zodat beginners exact dezelfde controle-radar hebben als een ervaren bouwkostendeskundige (Quantity Surveyor).
-
-### 3. De marge beschermen tegen onverrekend verlies & grondzwelling
-- **Het risico:** prijs geven op exacte netto CAD-geometrie garandeert overschrijdingen op de bouwplaats. Wapening vereist toeslagen voor snij-/lasverlies (**3% tot 10%**), en ontgraven grond zet uit bij het opgraven (**15% tot 30%** zwel/uitzetting), wat transport- en afvoerkosten opdrijft.
-- **Hoe deze werkmap het oplost:** gecentraliseerde parametermultiplicatoren passen verlies- en grondwerkfactoren automatisch toe op alle betrokken BOQ-posten, zodat uw inschrijving de werkelijke bouwplaatsconsumptie weerspiegelt.
-
----
-
-## Handmatige spreadsheets versus geautomatiseerde Excel-toolkit voor funderingsopname & BOQ
-
-| Bewerking bij bouwcalculatie | Traditionele spreadsheets vanaf nul | **Geautomatiseerde Foundation QTO- & BOQ-Excel-toolkit** |
-| :--- | :--- | :--- |
-| **Opnamehoeveelheden overbrengen naar de BOQ-prijsstelling** | Opgemeten hoeveelheden worden opnieuw getypt in aparte prijssheets, wat verschoven regels en `#REF!`-fouten uitlokt. | Afmetingen stromen rechtstreeks de **BOQ-motor** in via gestructureerde dynamische verwijzingen—nul handmatig overtypen. |
-| **Wapeningsgewicht & BBS berekenen** | Geïsoleerde handmatige $D^2 / 162$-tabellen stuklopen zodra poerafmetingen of staafaantallen wijzigen. | De **wapenings-BBS** is wiskundig vergrendeld aan de elementgeometrie en werkt zaaglengtes, gewichten en diametertotalen automatisch bij. |
-| **Wisselen tussen elementcategorieën** | Aparte tabbladen voor palen, poerkoppen, poeren, balken, kolommen en sleuven. | Ingebouwde **categorietags** activeren automatisch de exacte formules voor beton, bekistingsomtrek en grondwerk. |
-| **Omgaan met tekeningrevisies & VO's** | Verspilde uren aan het opsporen van hardgecodeerde cellen over tabbladen na een constructief addendum. | Overschrijf één afmeting of tarief—elk stroomafwaarts BBS-tonnage en BOQ-totaal wordt direct ververst. |
-| **Auditen vóór indiening van de inschrijving** | Ontbrekende dieptes, onbeprijsde regels of kapotte `SUM`-bereiken sluiten onopgemerkt in klantinschrijvingen. | Speciale **`06_Validation`-auditvlaggen** leggen ontbrekende geometrie, nultarieven en wapeningsafwijkingen realtime bloot. |
+> **Risicoloos beginnen of direct door naar klantklare inschrijvingen:**  
+> Download nu de **Gratis editie (`$0`)** om de kernberekeningsmotor op uw eigen project te controleren — of kies op exact dezelfde pagina de **Pro Commercial Suite** wanneer u verzorgde klantoffertes, bescherming tegen verborgen kosten, variatieorderclaims en directe bestellijsten voor het terrein nodig heeft.
+>
+> 👉 **[📥 Beide edities (gratis `$0` & Pro Commercial Suite) bekijken op Theseus Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
 
 ---
 
-## Voor wie dit Excel-sjabloon voor funderingsramingen is gebouwd
+## Snelstartgids: maak in 4 stappen een funderingsraming op professioneel niveau
 
-- **Junior bouwkostendeskundigen (QS) & assistent-kostenengineers:** voer een gestandaardiseerde, op fouten gecontroleerde **BOQ- & BBS-workflow voor de onderbouw** uit met een transparant audittrail dat klaar is voor review door senior directie.
-- **Kleine algemene aannemers & woningbouwers:** prijs woningpoeren, poerkoppen, funderingsbalken en platen nauwkeurig tijdens drukke inschrijvingsseizoenen, zonder een fulltime calculator in dienst te nemen of zware civiele software aan te schaffen.
-- **Beton-, bekistings- & wapeningsonderaannemers:** zet constructietekeningen binnen enkele minuten om naar op diameter gesorteerd staalinzettonnage en concurrerende inschrijvingen per vakpakket.
-- **Civiele calculators & werfleiders:** verifieer onafhankelijk betalingsclaims van onderaannemers, materiaalaanvragen voor beton/staal op de bouwplaats en wapeningsintensiteitsverhoudingen ($kg/m^3$).
-- **Projectmanagers & vertegenwoordigers van de opdrachtgever:** benchmark funderingsoffertes van onderaannemers en kwantificeer de kostenimpact van wijzigingsopdrachten (VO) direct wanneer tekeningen wijzigen.
-- **Studenten civiele techniek, stagiairs & freelance calculators:** brug geometrie uit het leerboek met echte commerciële BOQ-aanbestedingen via een helder, productieklaren Excel-model.
+U hoeft geen geavanceerde Excel-vaardigheden of een graad in hoeveelheidsopname te hebben om dit werkboek te gebruiken. Het wordt geleverd met een **ingebouwde Standard Operating Procedure (SOP)** — volg gewoon de genummerde werkbladen in volgorde:
 
-### Veelvoorkomende projecttoepassingen
-- **Snelle prijsstelling van onderbouwaanbestedingen** vanuit PlanSwift-, Bluebeam Revu-, Cubicost- of AutoCAD-metingen.
-- **Wapeningsstaat (BBS) & staalinzet** gesorteerd op staafdiameter ($kg$ en ton).
-- **Kwantificatie van tekeningrevisies & wijzigingsopdrachten (VO)** in seconden.
-- **Auditen van onderaannemersoffertes** met directe $kg/m^3$-intensiteit en benchmarks voor eenheidskosten.
+### Stap 1: Vul uw lokale tarieven en terreintoelagen in (`01_Parameters`)
+Stel uw valutateken, lokale eenheidsprijzen voor **beton op levering, grondwerk, bekisting en wapening (`<16mm` en `>=16mm`)** in, plus de **wapeningsverliesfactor (%)** en de **grondwerk-opzetfactor** van uw project.
 
-*(Technische disclaimer: deze toolkit automatiseert de wiskunde van hoeveelhedenopnames, BBS-aggregatie en commerciële BOQ-prijsstelling. Het vervangt geen gelicentieerde software voor constructief ontwerp zoals ETABS, STAAD.Pro of SAFE. Verifieer detailingregels, laslengtes, verliesfactoren en eenheidsprijzen altijd tegen projectspecifieke constructietekeningen, lokale voorschriften en geotechnische rapporten.)*
+### Stap 2: Plak ruwe tekeningsmaten (`02_Qty_Input` — geen formules slepen)
+Voer of plak uw gemeten elementen in uit **Bluebeam, PlanSwift, AutoCAD of PDF-tekeningen** — inclusief element-ID, tekeningreferentie, elementcategorie (paal, paalkop, balk, kolom of grondwerk), afmetingen, aantallen en basisspecificaties van de wapening.
+
+### Stap 3: Bekijk uw automatisch gegenereerde BBS, BOQ & diagnostiek (`03` t/m `05`)
+Omdat dynamische-matrixformules in het hele werkboek al zijn voorbedraad, **hoeft u nooit formules naar beneden te slepen of kapotte celbereiken te repareren**. Uw wapeningslijst (`03_Reinforcement_Engine`), de commerciële BOQ (`04_BOQ_Summary`) en het kosten- en wapeningsintensiteitsdashboard (`05_Cost_Dashboard`) vullen zich automatisch.
+
+### Stap 4: Draai de audit vóór inschrijving (`06_Validation`) — prijs, offerteer & koop in (`07`–`11` in Pro)
+Controleer of alle integriteitscontroles `PASS` aangeven. Ga in de **Pro Commercial Suite** direct verder in de werkbladen `07`–`11` om uw doel-nettomarge vast te leggen, verborgen ondergrondse kosten op te sporen, een klantklare PDF-offerte te printen, tekeningrevisies (VO) te volgen en BOQ-totalen om te zetten in betonwagenladingen en aantallen wapeningsstaven.
 
 ---
 
-## Over Theseus Workshop — plug-and-play offline Excel-beslissingstoolkits
+## Spreadsheet-voorbeeld (gratis kernmotor)
 
-**Theseus Workshop** bouwt lichtgewicht, betaalbare, lokaal opgeslagen Excel-beslissingstoolkits voor praktisch ingestelde aannemers, calculators, QS-professionals en bedrijfsvoerders die **analytische helderheid op directieniveau in enkele minuten willen—zonder opgeblazen enterprisesoftware of terugkerende SaaS-abonnementen**.
+Wilt u de opmaak, de structuur van de werkbladen en de berekeningsstroom bekijken voordat u downloadt? Bekijk het kernwerkboek direct in Google Sheets:
 
-- 📥 [**Download dit complete Foundation QTO-, BBS- & BOQ-Excel-sjabloon**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
-- 🎁 [**Begin gratis: maandelijks bouw-CVR- & accruals-Excel-sjabloon (\$0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink)
-- 🧰 [**Verken de volledige Theseus Workshop-toolkitbibliotheek (`theseusworkshop.com`)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README_About)
+**[Bekijk de live spreadsheet-preview in Google Sheets](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Opmerking over compatibiliteit:** De Google Sheets-preview kan af en toe `#NAME?`- of overloopwaarschuwingen tonen omdat hij moderne dynamische-matrixfuncties van Microsoft Excel gebruikt (`LET`, dynamische overloopbereiken). Dit zijn uitsluitend verschillen in de preview en ze hebben geen invloed op het daadwerkelijke `.xlsx`-bestand wanneer dit in Microsoft Excel (Excel 365 / Excel 2021+) wordt geopend.
+
+---
+
+## Kladblad-spreadsheets versus enterprise-software versus deze geautomatiseerde Excel-toolkit
+
+| Dimension van de calculatie-workflow | DIY-kladbladspreadsheets | Zware enterprise-software | Deze geautomatiseerde Excel-toolkit |
+| :--- | :--- | :--- | :--- |
+| **Initiële & doorlopende kosten** | „Gratis“ in het begin, maar kost uren handwerk en dure inschrijffouten. | **`$1,500`–`$5,000+` / jaar** per gebruikersplaats, voor tientallen functies die kleine teams nooit gebruiken. | **Gratis kerneditie (`$0`)** of **eenmalige goedkope Pro-upgrade** — geen abonnementen. |
+| **Leercurve** | Makkelijk te starten, nachtmerrie om te onderhouden naarmate projecten groeien. | Steile inwerktijd, eigen bestandsformaten en leveranciersbinding. | **Plug-and-play-SOP** binnen Microsoft Excel — binnen 10 minuten bruikbaar. |
+| **Koppeling opname naar BOQ** | Handmatig kopiëren tussen werkbladen (risico op `#REF!` en uitlijnfouten). | Geautomatiseerd, maar stijf en moeilijk aanpasbaar voor kleine inschrijvingen. | **100% live dynamische koppelingen** van ruwe invoer direct naar de geprijste BOQ en offertes. |
+| **Wapenings-BBS & intensiteitscontroles** | Geïsoleerde $D^2 / 162$-tabellen die breken bij gewijzigde afmetingen; geen $kg/m^3$-controle. | Vereist vaak dure extra detaileringsmodules. | **Ingebouwde BBS-motor + automatisch $kg/m^3$-diagnosedashboard.** |
+| **Bescherming vóór inschrijving & commercieel** | Geen — ontbrekende dieptes, verborgen kosten en verkeerde opslagen doden stil de winst. | Complexe instellingsregels. | **Geautomatiseerde `06_Validation`-audit** (gratis) + **marge-, verborgen-kosten- & VO-schilden** (Pro). |
+
+---
+
+## Wie moet deze funderingsraming gebruiken?
+
+Deze toolkit is speciaal gemaakt voor praktisch werkende professionals en groeiende teams die **maximale commerciële helderheid tegen minimale kosten** willen:
+
+* **Kleine aannemers & lokale bouwers:** prijs poeren, funderingsbalken, paalfunderingen en betonpakketten snel tijdens drukke inschrijvingsperiodes — en lever scherpe, geloofwaardige offertes die klantvertrouwen winnen zonder een fulltime calculator aan te nemen.
+* **Junior hoeveelheidsopnemers (QS) & startende calculatoren:** volg een gestructureerde, auditeerbare **Excel-SOP voor BOQ en BBS** die beginnersfouten voorkomt en uw werk voor senior leidinggevenden moeiteloos toetsbaar maakt.
+* **Onderaannemers voor beton, bekisting & wapening:** zet constructietekeningen in enkele minuten om in snelle materialenbestellijsten, wapeningstonnage-overzichten en concurrerende vakoffertes.
+* **Terrein­ingenieurs & projectmanagers:** toets offertes van onderaannemers onderling, controleer beton- en staalbestellingen op het terrein en bereken variatieorder-kostenverschillen (VO) direct ter plaatse met objectieve $kg/m^3$-maatstaven.
+* **Studenten bouwkunde, stagiairs & freelance calculatoren:** leer hoe geometrie uit het boek verband houdt met echte commerciële aanbestedingen via een transparant, onvergrendeld berekeningsmodel.
+
+### Veelvoorkomende projectscenario's
+
+* **Snelle prijsbepaling van onderbouwinschrijvingen:** zet maten geëxporteerd uit **PlanSwift, Bluebeam Revu, Cubicost of AutoCAD** in minder dan 15 minuten om in een geprijste onderbouw-BOQ.
+* **Wapeningsinkoop & BBS-samenvoeging:** maak per diameter gegroepeerde staaltonnage-overzichten ($kg$ en metrische ton) en aantallen 12 m-staven zonder te betalen voor CAD-detaileringsplug-ins.
+* **Herprijzing van addenda & variatieorders (VO):** meet direct de exacte financiële impact wanneer ingenieurs poeren verdiepen, palen toevoegen of staafdiameters midden in het project wijzigen.
+* **Benchmarking van onderaannemersoffertes:** signaleer gevaarlijk lage offertes (ontbrekende werkzaamheden) of opgeblazen prijzen via geautomatiseerde kostenquota per eenheid, wapeningsintensiteit ($kg/m^3$) en offertevergelijking naast elkaar.
+
+*(Technische disclaimer: deze toolkit automatiseert de wiskunde van hoeveelheidsopname, de BBS-samenvoeging en de commerciële BOQ-prijsbepaling. Hij vervangt geen gelicentieerde constructie-ontwerpsoftware zoals ETABS, STAAD.Pro of SAFE. Controleer detaileringsregels, overlaplengtes, verliesfactoren en eenheidsprijzen altijd tegen de projectspecifieke constructietekeningen, de lokale bouwvoorschriften en de geotechnische omstandigheden op het terrein.)*
+
+---
+
+## Over Theseus Workshop: praktische, kostenvriendelijke besluitvormingstoolkits voor groeiende bouwteams
+
+Bij **Theseus Workshop** bouwen we **lichte, kant-en-klare Excel-besluitvormingstoolkits** voor kleine en middelgrote ondernemingen en praktisch ingestelde professionals die grote commerciële resultaten willen behalen zonder opgeblazte enterprise-software.
+
+Elke tool die we ontwerpen beantwoordt één praktische vraag:
+
+> **Hoe verbinden we de exacte operationele cijfers die u al heeft tot één eenvoudige workflow — zodat u belangrijke zakelijke beslissingen snel, nauwkeurig en met volledig vertrouwen kunt nemen?**
+
+### Waarom een volwaardige gratis editie naast Pro aanbieden?
+
+We houden de volledige kernmotor voor funderingshoeveelheidsopname (`01`–`06`) echt gratis (`$0`) en voortdurend bijgewerkt, zodat u onze technische logica, de kwaliteit van de dynamische formules en het beginner­vriendelijke SOP-ontwerp uit eerste hand en zonder enig risico kunt bekijken.
+
+Wanneer u nauwkeurige hoeveelheden wilt omzetten in **winstbeschermde klantoffertes, variatieorderclaims en inkooporders voor het terrein** — of wilt uitbreiden naar **volledige aanbestedingsbibliotheken, AIA-voortgangsfacturatie en cashflow-volging van projecten** —, dan bieden onze Pro Suite en de volledige winkelcatalogus u plug-and-play commerciële kracht voor een fractie van de kosten van traditionele software.
+
+* 📥 **[Download de Gratis editie (`$0`) of upgrade naar de Pro Commercial Suite (.xlsx)](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+* 🛒 **[Bekijk de volledige catalogus van Theseus Workshop bouwtoolkits (`theseusworkshop.com`)](https://theseusworkshop.com)**
+
+---
+
+## Bouw uw volledige bouw-workflow op (andere tools in deze serie)
+
+Zoekt u kant-en-klare Excel-besluitvormingstools voor andere fasen van uw bouwbedrijf? Bekijk de rest van onze open documentatie en commerciële toolkits:
+
+* **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *Wat kost deze bouwscope onder de huidige aannames?* Standaardiseer aanbestedingscalculaties en maak van afgeronde ramingen herbruikbare kostenbibliotheken.
+* **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — *Wat kost dit woonproject en welke onderdelen lopen uit het budget?* Ram woningbouw op basis van BOQ-opnames en volg goedgekeurde budgetten versus werkelijke uitgaven.
+* **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — *Hoe verhouden ramingen en gevolgde kosten zich tijdens de projectuitvoering?* Vergelijk budgetten met werkelijke kosten en facturatie in AIA-standaardformaten.
+* **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — *Wat is onze werkelijke financiële positie na goedgekeurde wijzigingen, werkelijke kosten en voortgangsfacturatie?* Integreer budgetten, wijzigingsopdrachten, facturatie en cashflow in één stuurwerkboek.
+* **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — *Wat kost deze boor- en schiettunnelscope bij de aangenomen cyclus?* Ram graving, boren, schieten, ondersteuning, apparatuur en arbeid in een volledige BOQ.
+* **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — *Welke industriële energieoptie geeft de laagste werkelijke Total Cost of Ownership?* Vergelijk brandstof, apparatuurefficiëntie, infrastructuur-capex en levenscycluskosten op basis van nuttige energie.
+* **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — *Voldoet dit asontwerp aan de DIN 743-berekeningsnormen?* Pas gestructureerde technische berekeningscontroles toe op mechanische ontwerpbeslissingen.
+
+---
+
+## Vragen, feedback & lopende productupdates
+
+Zowel de Gratis editie als de Pro Commercial Suite wordt actief onderhouden op basis van echte feedback van aannemers, calculatoren en terrein­ingenieurs:
+
+* **Vragen & geschiktheid van de workflow:** [Vraag naar invoer van poeren, palen, balken of kolommen; betonvolumes; bekisting; wapenings-BBS; geprijste BOQ-outputs; of Pro-inschrijvingsmodules](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+* **Ideeën & verbeteringen:** [Stel nieuwe structurele elementen, meetregels, validatiecontroles of commerciële rapporten voor](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+* **Technisch probleem melden:** [Open het formulier voor funderings-QTO-problemen](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
+* **Productupdates:** [Volg lopend onderhoud en release_notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+Vermeld bij een melding altijd de editie (gratis of Pro), het elementtype, de werkbladnaam, syntetische invoerafmetingen, de betreffende staafmaat of hoeveelheid en het verwachte versus het werkelijke resultaat. *(Upload geen vertrouwelijke klanttekeningen, lopende aanbestedingen, constructie-ontwerpbestanden of leveranciersoffertes.)*
 
 ---
 
 ## Technische details
 
 <details>
-<summary><strong>Voor technische reviewers, Excel-professionals en samenwerkingspartners (architectuur van 6 werkbladen, 3 opnamevalkuilen, voorbeeldscenario, formulereferentie & validatieregels)</strong></summary>
+<summary>Voor technische reviewers, Excel-gebruikers en medewerkers (kernarchitectuur & formules)</summary>
 
-### Werkmaparchitectuur
+### Architectuur van het werkboek
 
-De werkmap is opgebouwd als een gecontroleerde rekenketen van zes werkbladen:
+De kernmotor voor funderingen (inbegrepen in zowel de gratis als de Pro-editie) is opgebouwd als een gestuurde berekeningsketen van zes werkbladen:
 
-| Werkblad | Rol | Primaire uitvoer |
-|---|---|---|
+| Werkblad | Rol | Belangrijkste output |
+| :--- | :--- | :--- |
 | `01_Parameters` | Centrale parameterconfiguratie | Valuta, materiaaltarieven, wapeningsconstante, verliestoeslag, grondwerkfactor |
-| `02_Qty_Input` | Primaire gegevensinvoerlaag | Elementhoeveelheden, betonvolume, bekistingsoppervlak, wapeningsinvoer |
-| `03_Reinforcement_Engine` | Rekenmotor voor wapening | Zaaglengte, staafaantallen, strekkende meters, theoretisch gewicht, totaal in ton |
-| `04_BOQ_Summary` | Commerciële aggregatie | BOQ-hoeveelheden, eenheidsprijzen, bedragen per regel, totale geraamde kosten |
-| `05_Cost_Dashboard` | Managementanalyse | Totale kosten, materiaalhoeveelheden, kostenstructuur, wapeningsintensiteit |
-| `06_Validation` | Integriteits- en foutcontrole | Status van geometrie, prijsstelling, wapeningsafstemming en BOQ-afrekening |
+| `02_Qty_Input` | Primaire invoerlaag | Elementhoeveelheden, betonvolume, bekistingsoppervlak, wapeningsinvoer |
+| `03_Reinforcement_Engine` | Berekeningsmotor voor wapening | Snijlengte, stavaantallen, strekkende meters, theoretisch gewicht, totaal tonnage |
+| `04_BOQ_Summary` | Commerciële aggregatie | BOQ-hoeveelheden, eenheidsprijzen, regelbedragen, totale geschatte kosten |
+| `05_Cost_Dashboard` | Management-analyse | Totale kosten, materiaalhoeveelheden, kostenstructuur, wapeningsintensiteit |
+| `06_Validation` | Integriteits- en foutcontrole | Status van geometrie, prijsbepaling, wapeningsuitlijning en BOQ-aansluiting |
 
-De beoogde gegevensstroom is:
+In de **Pro Commercial Suite** sluiten vijf downstream commerciële besluitvormingsmodules naadloos aan op `02_Qty_Input`, `03_Reinforcement_Engine` en `04_BOQ_Summary`, zonder de kernberekening van de hoeveelheidsopname te wijzigen:
+
+| Pro-module werkblad | Rol | Belangrijkste output |
+| :--- | :--- | :--- |
+| `07_Bid_Pricing_Simulator` | Marge- & stresstest-motor | Overhead, onvoorziene kosten, prijsbepaling met nettomarge en roodlijn voor break-even bij staal-/betonprijspieken |
+| `08_Hidden_Costs_Guard` | Bewaker van onderbouwtoelagen | Magerbeton, uitgraving voor werkruimte, balans graven/vullen/afvoeren, schakelaars voor pomp & nevenwerkzaamheden |
+| `09_Client_Proposal_PDF` | Commerciële offerte voor de klant | Printklare PDF-offerte, verborgen spreiding van de eenheidsprijsopslag en 10 selecteerbare uitsluitingen van werkzaamheden |
+| `10_Revision_VO_Tracker` | Audit-motor voor wijzigingsopdrachten | Rev A-basissnapshot versus Rev B-delta­hoeveelheden, kosteneffect en printbaar VO-claimblad |
+| `11_Procurement_&_Bid_Leveling` | Terreinbestelling & offertevergelijking | Betonwagenladingen (met waarschuwing voor deellading), aantal 12 m-wapeningsstaven, multiplexplaten en offertevergelijking van 3 leveranciers |
+
+De bedoelde kerngegevensstroom is:
 
 ```text
 Measured Drawings / Takeoff Data
-            │
-            ▼
+            |
+            v
     02_Qty_Input
-            │
-      ┌─────┴─────┐
-      ▼           ▼
-03_Reinforcement  04_BOQ_Summary
-      │           │
-      └─────┬─────┘
-            ▼
+            |
+      +-----+-----+
+      v           v
+03_Reinforcement  04_BOQ_Summary  ---> [Pro Suite: 07 to 11 Commercial Modules]
+      |           |
+      +-----+-----+
+            v
     05_Cost_Dashboard
-            │
-            ▼
+            |
+            v
       06_Validation
 
 01_Parameters
-      │
-      └──────► shared assumptions and rates
+      |
+      +------> shared assumptions and rates
 ```
 
-De bronspecificatie definieert `02_Qty_Input` als het primaire werkblad voor handmatige invoer, waarbij de kolommen `A:K` worden gebruikt voor elementidentificaties, tekeningreferenties, categorieën, afmetingen, hoeveelheden en wapeningsparameters. Berekende velden bezetten `L:P`.
+De bronspecificatie definieert `02_Qty_Input` als het primaire handmatige invoerblad, waarbij kolommen `A:K` worden gebruikt voor elementidentificaties, tekeningreferenties, categorieën, afmetingen, hoeveelheden en wapenings­parameters. Berekende velden beslaan `L:P`.
 
-De wapeningsmotor wordt door formules aangedreven en filtert uitsluitend elementen met wapeningsparameters. De uitvoer omvat elementreferentie, categorie, staafdiameter, zaaglengte, totaal aantal staven, totale strekkende meters, theoretisch eenheidsgewicht, nettogewicht en gewicht inclusief verlies.
+De wapeningsmotor is formulegestuurd en filtert alleen elementen met wapenings­parameters. De output omvat elementreferentie, categorie, staafdiameter, snijlengte, totaal aantal staven, totale strekkende meters, theoretisch eenheidsgewicht, nettogewicht en gewicht inclusief verlies.
 
-De BOQ-laag aggregeert zes vooraf gedefinieerde ramingsposten: grondwerk, paalbeton, constructief funderingsbeton, bekisting, wapening vanaf $\ge 16\text{ mm}$ en wapening onder $16\text{ mm}$.
+De BOQ-laag aggregeert zes vooraf gedefinieerde calculatieposten voor grondwerk, paalbeton, structureel funderingsbeton, bekisting, wapening vanaf `>=16mm` en wapening onder `16mm`.
 
----
+### Drie valkuilen die zelfs ervaren calculatoren vangen
 
-### Drie valkuilen die zelfs ervaren calculators vangen
-
-#### Valkuil 1 — correcte opname, verkeerd commercieel totaal
-
-1. **Beslissing:** een inschrijvingsprijs wordt opgesteld op basis van opgemeten funderingshoeveelheden.
-2. **Verborgen fout:** hoeveelheidswaarden en commerciële tarieven staan in aparte, handmatig gekopieerde tabellen.
-3. **Impact:** een tariefwijziging laat een deel van de raming op een oude aanname berusten, waardoor de inschrijving vals concurrerend lijkt.
-4. **Gecorrigeerde aanpak:** houd kerntarieven centraal bij in `01_Parameters` en bereken BOQ-bedragen dynamisch vanuit de actuele totalen.
+#### Valkuil 1 — Correcte opname, verkeerd commercieel totaal
+1. **Er is een beslissing genomen:** een inschrijvingsprijs wordt opgesteld op basis van de gemeten funderingshoeveelheden.
+2. **De verborgen fout:** hoeveelheidswaarden en commerciële tarieven worden bijgehouden in aparte, handmatig gekopieerde tabellen.
+3. **Hoe de fout de aanbeveling verandert:** een tariefwijziging kan ertoe leiden dat een deel van de raming nog op een oude aanname berust, waardoor de inschrijving concurrerender lijkt dan ze werkelijk is.
+4. **Waarom de redenering onjuist is:** het commerciële resultaat is niet langer een betrouwbare functie van de huidige projectaannames.
+5. **Gecorrigeerde aanpak:** kern­tarieven centraal bijhouden en BOQ-bedragen berekenen uit de huidige hoeveelheidstotalen.
+6. **Gecorrigeerd besluitresultaat:** een tariefwijziging werkt door in de betreffende BOQ-waarden, waardoor de calculator de resulterende inschrijvingspositie vanuit één berekeningsketen kan beoordelen.
 
 <details>
 <summary>Formulereferentie</summary>
 
+Het BOQ-bedrag volgt de eenvoudige relatie:
+
 ```excel
 =Quantity*Unit_Rate
+```
+
+Het totaal wordt vervolgens afgestemd als:
+
+```excel
 =SUM(F5:F10)
 ```
 
 </details>
 
-#### Valkuil 2 — het wapeningstonnage lijkt plausibel, maar is losgekoppeld
-
-1. **Beslissing:** staalinzet wordt besteld op basis van een apart opgesteld wapeningsoverzicht.
-2. **Verborgen fout:** het staaloverzicht is niet rechtstreeks gekoppeld aan afmetingen op elementniveau, staafmaten, aantallen en zaaglengtes.
-3. **Impact:** een wijziging in elementaantal of geometrie verandert de werkelijke staalbehoefte, terwijl de inkoop verouderd blijft.
-4. **Gecorrigeerde aanpak:** leid alle wapeningsrecords rechtstreeks af uit `02_Qty_Input`, bereken de strekkende meters en converteer naar theoretisch gewicht met verliestoeslag.
+#### Valkuil 2 — Wapenings­tonnage ziet er plausibel uit, maar is losgekoppeld
+1. **Er is een beslissing genomen:** de staalinkoop is gebaseerd op een apart opgesteld wapenings­totaal.
+2. **De verborgen fout:** het staaloverzicht is niet direct gekoppeld aan de elementafmetingen, staafmaten, hoeveelheden en berekende snijlengtes.
+3. **Hoe de fout de aanbeveling verandert:** een wijziging in het aantal of de geometrie van elementen kan de benodigde wapening veranderen terwijl het inkoopcijfer gelijk blijft.
+4. **Waarom de redenering onjuist is:** een plausibel totaal is niet genoeg als de bron niet tot de huidige constructie-invoer te herleiden is.
+5. **Gecorrigeerde aanpak:** wapenings­regels afleiden uit dezelfde element-invoertabel en de totale strekkende meters berekenen vóór de omzetting naar theoretisch gewicht.
+6. **Gecorrigeerd besluitresultaat:** de wapeningsraming beweegt mee met de onderliggende elementgegevens en kan worden afgestemd op het oorspronkelijke elementaantal.
 
 <details>
 <summary>Formulereferentie</summary>
 
-Het theoretische eenheidsgewicht volgt $W = \text{den} \cdot d^2$, omgerekend naar metrische ton met verliestoeslag:
+De implementatie gebruikt de theoretische wapenings­relatie:
+
+```excel
+W = den * d^2
+```
+
+en zet de resulterende kilogramwaarde na toepassing van de ingestelde verliestoeslag om in ton:
 
 ```excel
 =(tot_m*(den*dia*dia)*(1+waste))/1000
@@ -244,15 +323,18 @@ Het theoretische eenheidsgewicht volgt $W = \text{den} \cdot d^2$, omgerekend na
 
 </details>
 
-#### Valkuil 3 — een ontbrekende invoer wordt aangezien voor een laagkosteresultaat
-
-1. **Beslissing:** een ongewoon lage raming wordt geaccepteerd als een scherpe, concurrerende inschrijving.
-2. **Verborgen fout:** een constructief element heeft een positief aantal maar een weggelaten of nul diepte/hoogte.
-3. **Impact:** hoogte nul onderdrukt het volume stilzwijgend—de wiskunde klopt, maar de inschrijving is fataal te laag.
-4. **Gecorrigeerde aanpak:** voer geautomatiseerde geometrie- en tariefvalidatiecontroles uit in `06_Validation` voordat u een inschrijvingstotaal accepteert.
+#### Valkuil 3 — Een ontbrekende invoer wordt aangezien voor een laagkostenresultaat
+1. **Er is een beslissing genomen:** de raming valt ongewoon laag uit en wordt als concurrerend cijfer geaccepteerd.
+2. **De verborgen fout:** een structureel element heeft een positieve hoeveelheid maar een weggelaten of nul gestelde afmeting.
+3. **Hoe de fout de aanbeveling verandert:** de ontbrekende afmeting kan de berekende hoeveelheid onderdrukken en daarmee de commerciële waarde onderschatten.
+4. **Waarom de redenering onjuist is:** het model levert een wiskundig geldig resultaat op basis van onvolledige constructiegegevens. Wiskundige geldigheid bewijst geen calculerende geldigheid.
+5. **Gecorrigeerde aanpak:** vereiste geometrie- en prijsinvoer valideren voordat de raming wordt geaccepteerd.
+6. **Gecorrigeerd besluitresultaat:** de raming wordt beoordeeld voordat ze een inschrijvings- of inkoopverplichting wordt.
 
 <details>
 <summary>Formulereferentie</summary>
+
+De validatielaag controleert op elementen die geen grondwerk zijn met een positief aantal maar ontbrekende diepte/hoogte:
 
 ```excel
 =IF(
@@ -268,38 +350,46 @@ Het theoretische eenheidsgewicht volgt $W = \text{den} \cdot d^2$, omgerekend na
 
 </details>
 
----
-
 ### Voorbeeldscenario
 
-Denk aan een funderingsraming met palen, poerkoppen, funderingsbalken, korte kolommen en ontgraving:
+Beschouw een funderingsraming met palen, paalkoppen, funderingsbalken, korte kolommen en graving.
 
-| Invoer                      |           Voorbeeld |
-| --------------------------- | ----------------: |
-| Paaldiameter                |            0.60 m |
-| Paaldiepte                  |           18.00 m |
-| Aantal palen                |                24 |
-| Lengte poerkop              |            2.40 m |
-| Breedte poerkop             |            2.40 m |
-| Diepte poerkop              |            0.80 m |
-| Aantal poerkoppen           |                 6 |
-| Diameter hoofdwapening      |             20 mm |
-| Aantal hoofdwapening        | 16 staven / element |
+De workflow begint met invoer op elementniveau zoals:
 
-De invoerlaag berekent het geometrie-specifieke volume per element: ronde elementen gebruiken het diametergebaseerde volume ($\pi (d/2)^2 h$), rechthoekige elementen gebruiken $\text{Length} \times \text{Width} \times \text{Depth}$, en grondwerk past de geconfigureerde zwelfactor apart toe. De wapeningsmotor filtert gewapende elementen, leidt totale staafaantallen en zaaglengtes af en converteert strekkende meters naar ton inclusief verlies. Deze hoeveelheden stromen rechtstreeks door naar `04_BOQ_Summary` en `05_Cost_Dashboard`, waarmee niet alleen wordt bevestigd *"Wat is het totaal?"* maar ook *"Zijn geometrie, wapeningsintensiteit ($kg/m^3$), eenheidsprijzen en BOQ-totalen intern consistent en herleidbaar?"*
+| Invoer | Voorbeeld |
+| :--- | :---: |
+| Paaldiameter | 0.60 m |
+| Paaldiepte | 18.00 m |
+| Aantal palen | 24 |
+| Lengte van de paalkop | 2.40 m |
+| Breedte van de paalkop | 2.40 m |
+| Diepte van de paalkop | 0.80 m |
+| Aantal paalkoppen | 6 |
+| Diameter van de hoofdwapening | 20 mm |
+| Hoeveelheid hoofdwapening | 16 staven / element |
 
----
+De invoerlaag berekent voor elk element de geometriespecifieke hoeveelheid. Ronde elementen gebruiken de diametergebaseerde berekening, terwijl rechthoekige elementen $\text{Length} \times \text{Width} \times \text{Depth}$ gebruiken. Grondwerk krijgt de ingestelde grondwerkfactor apart van de hoeveelheden van de constructie-elementen.
+
+De wapeningsmotor filtert vervolgens elementen met wapenings­gegevens en leidt het totale aantal staven af uit de elementhoeveelheid en het opgegeven aantal wapeningsstaven. De snijlengte wordt aangepast volgens de elementcategorie, en de totale strekkende meters worden met de ingestelde diameterconstante en verliestoeslag omgezet in theoretisch gewicht.
+
+De resulterende hoeveelheden voeden de BOQ. Beton-, bekistings-, grondwerk- en wapenings­hoeveelheden worden met hun ingestelde tarieven vermenigvuldigd om regelbedragen en de totale geschatte kosten te verkrijgen.
+
+De managementlaag maakt het commerciële resultaat vervolgens zichtbaar via een kleiner aantal indicatoren: totale kosten, betonvolume, wapenings­tonnage, grondwerkhoeveelheid en wapenings­intensiteit per kubieke meter structureel beton.
+
+De uiteindelijke beslissing is niet eenvoudig **„Wat is het totaal?“**
+
+Ze is: **„Vormen de hoeveelheid, de wapeningsbehoefte, de prijsaanname en het commerciële totaal een traceerbare en intern consistente raming?“**
 
 ### Formulereferentie
 
 <details>
 <summary>Elementgeometrie</summary>
 
-Voor ronde elementen wordt het volume berekend vanuit diameter en hoogte/diepte; rechthoekige elementen vallen terug op $\text{Length} \times \text{Width} \times \text{Height}$:
+Voor ronde elementen berekent de implementatie het volume op basis van diameter en hoogte/diepte:
 
 ```excel
 =LET(
-    len, D5:INDEX(D:D, COUNTA(A:A)),
+    len, A5:INDEX(D:D, COUNTA(A:A)),
     wid, E5:INDEX(E:E, COUNTA(A:A)),
     hgt, F5:INDEX(F:F, COUNTA(A:A)),
     dia, G5:INDEX(G:G, COUNTA(A:A)),
@@ -307,10 +397,14 @@ Voor ronde elementen wordt het volume berekend vanuit diameter en hoogte/diepte;
 )
 ```
 
+Voor rechthoekige elementen valt de berekening terug op $\text{Length} \times \text{Width} \times \text{Height}$.
+
 </details>
 
 <details>
 <summary>Grondwerkhoeveelheid</summary>
+
+Grondwerk ontvangt de ingestelde factor uit `01_Parameters`:
 
 ```excel
 =LET(
@@ -329,6 +423,8 @@ Voor ronde elementen wordt het volume berekend vanuit diameter en hoogte/diepte;
 
 <details>
 <summary>Bekistingsberekening</summary>
+
+De bekistingshoeveelheid wordt bepaald op basis van de elementcategorie:
 
 ```excel
 =LET(
@@ -354,7 +450,7 @@ Voor ronde elementen wordt het volume berekend vanuit diameter en hoogte/diepte;
 <details>
 <summary>Wapeningsgewicht</summary>
 
-De parametertabel definieert de constante voor theoretisch gewicht als `0.006165` en de standaard verliestoeslag voor wapening als `3.0%`:
+De wapeningsmotor berekent het totale gewicht met de ingestelde constante voor theoretisch gewicht en de verliestoeslag:
 
 ```excel
 =LET(
@@ -366,14 +462,36 @@ De parametertabel definieert de constante voor theoretisch gewicht als `0.006165
 )
 ```
 
+De parametertabel definieert de constante voor theoretisch gewicht als `0.006165` en de standaard wapeningsverliestoeslag als `3.0%`.
+
 </details>
 
 <details>
 <summary>BOQ-aggregatie</summary>
 
+De BOQ gebruikt op categorie gebaseerde aggregaties zoals:
+
 ```excel
-=SUMIFS('02_Qty_Input'!M:M, '02_Qty_Input'!C:C, "Earthwork")
-=SUMIFS('03_Reinforcement_Engine'!I:I, '03_Reinforcement_Engine'!C:C, ">=16")
+=SUMIFS(
+    '02_Qty_Input'!M:M,
+    '02_Qty_Input'!C:C,
+    "Earthwork"
+)
+```
+
+en aggregaties op basis van wapeningsdiameter zoals:
+
+```excel
+=SUMIFS(
+    '03_Reinforcement_Engine'!I:I,
+    '03_Reinforcement_Engine'!C:C,
+    ">=16"
+)
+```
+
+Het uiteindelijke BOQ-totaal is:
+
+```excel
 =SUM(F5:F10)
 ```
 
@@ -382,7 +500,7 @@ De parametertabel definieert de constante voor theoretisch gewicht als `0.006165
 <details>
 <summary>Indicatoren van het kostendashboard</summary>
 
-Wapeningsintensiteit uitgedrukt als $kg$ staal per $m^3$ constructief beton:
+De indicator voor wapeningsintensiteit wordt berekend als:
 
 ```excel
 =LET(
@@ -394,50 +512,22 @@ Wapeningsintensiteit uitgedrukt als $kg$ staal per $m^3$ constructief beton:
 
 </details>
 
----
-
 ### Validatieregels
 
-| Veld / controle         | Regel                                                                                         | Foutgedrag                            |
-| ----------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------- |
-| Volledigheid van de geometrie | Elementen die geen grondwerk zijn en een positief aantal hebben, moeten een positieve hoogte/diepte hebben. | `FAIL`                                |
-| Geldigheid van de eenheidsprijs | Geconfigureerde tarieven voor beton, ontgraving, bekisting en wapening moeten groter dan nul zijn. | `WARNING`                             |
-| Afstemming van de wapening | Gegenereerde wapeningsregels moeten overeenkomen met de invoerelementen die wapeningsgegevens bevatten. | `MISMATCH`                            |
-| BOQ-afrekening          | Het BOQ-totaal moet na afronding gelijk zijn aan de som van hoeveelheid × eenheidsprijs per regel. | `ERR`                                 |
+| Veld / controle | Regel | Foutgedrag |
+| :--- | :--- | :--- |
+| Geometrie-volledigheid | Elementen die geen grondwerk zijn met een positief aantal moeten een positieve hoogte/diepte hebben. | `FAIL` |
+| Geldigheid eenheidsprijs | Ingestelde tarieven voor beton, grondwerk, bekisting en wapening moeten groter zijn dan nul. | `WARNING` |
+| Uitlijning van wapening | Gegenereerde wapeningsregels moeten overeenkomen met invoerelementen die wapenings­gegevens bevatten. | `MISMATCH` |
+| BOQ-aansluiting | Het BOQ-totaal moet na afronding gelijk zijn aan de som van hoeveelheid maal eenheidsprijs. | `ERR` |
 | Integriteit van dynamische matrices | Overloopbereiken van formules moeten vrij blijven van handmatig ingevoerde waarden of samengevoegde cellen. | `#SPILL!` vereist opschoning van het invoergebied |
 
 </details>
 
 ---
 
-## Andere tools in deze reeks
-
-Ontdek meer lichtgewicht, plug-and-play Excel-beslissingstoolkits van **[Theseus Workshop](https://theseusworkshop.com/)**:
-
-- 🎁 **[Construction Monthly CVR & Accruals Excel Template (Gratis · \$0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *begin hier gratis:* reken gecertificeerde waarde af tegen niet-gefactureerde bouwplaats-accruals, meerwerdrisico en EAC-winstprognoses aan het einde van de maand.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — standaardiseer het ramen van volledige bouwaanbestedingen en zet afgeronde inschrijvingen om in herbruikbare kostenbibliotheken.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — integreer Cost Code-budgetten, wijzigingsopdrachten (change orders), SOV-voortgangsfacturatie, inhoudingen (retainage) en doorlopende cashflow in één beheerskader per project.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — vergelijk bouwramingen met werkelijke kosten gedurende de gehele projectuitvoering met AIA-standaardformaten.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — raam de kosten van woningbouw op basis van BOQ-opnames en tarieven en volg goedgekeurde budgetten ten opzichte van de werkelijke uitgaven.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — raam ontgraving, ondersteuning, apparatuur en arbeid van boor- en springtunnels tot een complete BOQ.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — vergelijk industriële energiebronnen op basis van de TCO over de levenscyclus van werkelijk nuttige energie.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — pas de DIN 743-rekenstandaarden voor assen toe op technische ontwerpbeslissingen.
-
----
-
-## Vragen, feedback & productupdates
-
-Deze toolkit voor funderingsopname is ontworpen rond praktische onderbouwopmeting, beton- en bekistingshoeveelheden, wapeningsplanning en workflows voor BOQ-prijsstelling. Gebruik de onderstaande kanalen om technische bugrapporten gescheiden te houden van workflowvragen en productideeën:
-
-- **Vragen & workflowfit:** [Stel vragen over poer-, paal-, plaat- of balkinvoer; betonvolumes; bekisting; wapenings-BBS; of geprijsde BOQ-uitvoer](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideeën & verbeteringen:** [Draag extra constructieve elementen, meetregels, wapeningsstaten, validatiecontroles of kostenrapporten aan](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Meld een technisch probleem:** [Open het bugrapportformulier voor funderings-QTO](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
-- **Productupdates:** [Volg de notities over onderhoud en verbeteringen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-Vermeld bij het beschrijven van een probleem het elementtype, het werkblad, de invoerafmetingen, de betrokken staafmaat of hoeveelheid en het verwachte versus het werkelijke resultaat. Gebruik synthetische afmetingen en tarieven. Upload geen klanttekeningen, lopende aanbestedingen, constructief ontwerpbestanden, wapeningsstaten met vertrouwelijke projectdetails of leveranciersoffertes.
-
 ## Licentie
 
-Dit project is vrijgegeven onder de **Apache License 2.0**.
+De open documentatie en de kern-frameworkreferentie in deze repository worden uitgebracht onder de **Apache License 2.0**.
 
 Zie het bestand [`LICENSE`](LICENSE) voor de volledige licentievoorwaarden.
