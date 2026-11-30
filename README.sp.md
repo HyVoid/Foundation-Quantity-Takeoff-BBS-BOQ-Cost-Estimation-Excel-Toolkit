@@ -1,242 +1,321 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Plantilla de Excel para levantamiento de cantidades (QTO) de cimentaciones, listado de doblado de barras (BBS) de armadura y cómputo y presupuesto BOQ (calculadora web gratuita) — Volumen de concreto, encofrado y estimador de costos
+# Construction Foundation Quantity Takeoff (QTO) & BOQ Excel Template: Automated Rebar Bar Bending Schedule (BBS), Concrete Volume & Cost Estimator
 
-[![Licencia: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Libro de Excel: compra única](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-1E3A8A.svg)
-![Demo interactiva: calculadora web gratuita](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Garantía: devolución del dinero en 30 días](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+<img width="1049" height="790" alt="Vista general de la plantilla de Excel para la medición de cantidades (QTO) de cimentaciones de construcción y el presupuesto (BOQ)" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
 
-<img width="1049" height="790" alt="Vista general de la plantilla Excel para levantamiento de cantidades (QTO) de cimentaciones, BBS de armadura y BOQ en construcción" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#quick-start-tutorial-produce-a-pro-grade-foundation-estimate-in-4-steps)
+[![Tool Type](https://img.shields.io/badge/Tool-Construction%20Estimation%20Software-orange.svg)](#what-it-helps-you-track-substructure-takeoff-pain-points--automated-excel-solutions)
+[![Editions](https://img.shields.io/badge/Editions-Free%20Base%20%2B%20Pro%20Suite-brightgreen.svg)](#choose-your-edition-free-base-workbook-vs-pro-commercial-suite)
 
-**Deje de perder licitaciones de subestructura por errores tipográficos en levantamientos manuales, hojas de armadura desconectadas y errores ocultos en las ratios concreto/acero.** Esta **plantilla de Excel de levantamiento de cantidades (QTO) de cimentaciones, listado de doblado de barras (BBS) y cómputo y presupuesto BOQ de 6 pestañas, lista para usar** (acompañada de una **calculadora gratuita en el navegador**) convierte las dimensiones brutas de zapatas, pilotes, encajes de pilote, vigas de cimentación, columnas y zanjas directamente en **volúmenes de concreto ($m^3$), áreas de encofrado ($m^2$), cantidades de movimiento de tierras, tonelaje de armadura ordenado por diámetro, verificaciones de intensidad de refuerzo ($kg/m^3$) y listas de cantidades (BOQ) valorizadas**—sin arrastrar fórmulas a mano, sin macros VBA y sin costosas suscripciones a software de levantamiento civil.
+**Una plantilla de Excel (`.xlsx`) lista para usar para calcular cimentaciones de construcción y estimar costes**, creada para pequeños contratistas, técnicos junior de medición de cantidades (quantity surveyors), ingenieros de obra y constructores prácticos que desean una precisión comercial profesional sin pagar miles de dólares por software de estimación pesado.
 
-> ### Empiece en minutos
->
-> - 📥 **Obtenga el libro completo offline de Excel para levantamiento y BBS de 6 pestañas (compra única · garantía de devolución del dinero de 30 días sin preguntas):** [**Descargue la plantilla completa de Excel para QTO de cimentaciones, BBS y BOQ (.xlsx) en Theseus Workshop**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README) — un sistema local `.xlsx` desbloqueado con flujo de trabajo SOP integrado, fórmulas dinámicas de actualización automática, motor de BBS de armadura y verificaciones de validación previas a la licitación. Reutilizable en proyectos ilimitados, privacidad 100% offline, cero tarifas recurrentes de SaaS.
-> - 🌐 **Pruebe primero la matemática del levantamiento en vivo (calculadora 100% gratuita en el navegador · sin registro):** [**Abra la calculadora web gratuita de QTO de cimentaciones y armadura en concreto**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/) para ejecutar una verificación instantánea de la subestructura directamente en su navegador.
-> - 🎁 **¿Nuevo en Theseus Workshop y quiere probar primero un archivo Excel offline por \$0?** Obtenga nuestra [**Plantilla gratuita mensual de Excel para CVR y devengos de construcción (\$0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink) para probar nuestro trabajo artesanal de Excel plug-and-play offline antes de actualizar su flujo de trabajo de levantamiento de subestructuras.
-
----
-
-## Cómo este kit de herramientas de QTO y BBS de cimentaciones encaja en su flujo de trabajo comercial completo
-
-Si ya descargó nuestra **Plantilla gratuita mensual de CVR y devengos**, sabe lo rápido que un paquete de concreto o armadura mal presupuestado puede arruinar el margen del proyecto en obra. **Las pérdidas en subestructura casi siempre comienzan en la medición de planos**—cuando la re-digitación manual entre geometría, hojas de armadura y precios del BOQ oculta un error de cantidades del 5%–10%.
-
-Así es como este libro de trabajo se integra con el resto de la suite de construcción de **Theseus Workshop**:
-
-| Etapa comercial | Kit de herramientas en la suite de Theseus Workshop | El error costoso que elimina |
-|---|---|---|
-| **Etapa 1A — Medición en planos y detallado de armadura** | **Este libro de trabajo: estimador de QTO, BBS y BOQ de cimentaciones** (*compra única*) | Elimina la transcripción manual entre dimensiones de zapatas/pilotes, volúmenes de concreto/encofrado, listados de doblado de barras (BBS) de armadura y precios del BOQ de subestructura |
-| **Etapa 1B — Presupuestación de licitación de todo el proyecto** | [Banco de trabajo de estimación de construcción y precios de BOQ](https://github.com/HyVoid/construction-estimating) (*compra única*) | Normaliza los BOQ multi-partida del cliente en ensamblajes de costos reutilizables, multiplicadores de productividad y presupuestos listos para Procore |
-| **Etapa 2 — Ejecución activa del proyecto** | [Libro de trabajo de gestión de proyectos de construcción y flujo de caja](https://github.com/HyVoid/construction-project-management-excel) (*compra única*) | Controla presupuestos semanales por código de costo, órdenes de cambio aprobadas, facturación por avance del programa de valores (SOV), retenciones y flujo de caja continuo |
-| **Etapa 3 — Auditoría de rentabilidad de fin de mes** | [Plantilla mensual de CVR y devengos de construcción](https://github.com/HyVoid/construction-cvr-accruals-excel-template) (**Gratis · \$0+ PWYW**) | Concilia la utilidad contable frente a los devengos de obra no facturados, el riesgo de variaciones y la deriva del margen de la estimación al completar (EAC) a fin de mes |
-
----
-
-## Qué controla y automatiza: puntos de dolor del levantamiento de subestructuras mapeados a controles instantáneos
+Convierta al instante las dimensiones brutas de zapatas, pilotes, zapatas de pilotes, vigas de cimentación, pilares y excavaciones en **volúmenes de hormigón precisos ($m^3$), cantidades de excavación, superficies de encofrado ($m^2$), listas de armados (BBS) automatizadas para el tonelaje del acero de refuerzo y presupuestos de cantidades (BOQ) con precios** — **sin arrastrar fórmulas manualmente, sin macros VBA y sin curva de aprendizaje de software empresarial**.
 
 <p align="center">
-  <img width="1381" height="827" alt="Panel de la plantilla Excel para levantamiento de cantidades (QTO) y estimación de costos BOQ de cimentaciones en construcción, mostrando el cálculo del volumen de concreto y el peso de la armadura" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
+  <img width="1381" height="827" alt="Panel de la plantilla de Excel para la medición de cantidades (QTO) de cimentaciones, el BOQ y la estimación de costes, con cálculos de volumen de hormigón y peso del acero de refuerzo" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
 </p>
 
-| Punto de dolor habitual en la estimación de subestructuras | Métrica de seguimiento de alta frecuencia | Qué calcula para usted esta plantilla Excel automatizada |
+> ### Dos ediciones en una sola página — Empiece gratis (`$0`) o actualice al paquete completo de licitación Pro
+>
+> * **Edición gratuita (`$0` — motor completo de medición de cantidades, hojas `01`–`06`):** No es una prueba bloqueada ni una versión reducida. Obtenga el QTO de cimentación en `.xlsx` completo y sin bloqueos, el BBS automatizado del acero de refuerzo, el BOQ de costes directos y el libro de validación previa a la oferta, además de actualizaciones de mantenimiento continuas, todo de forma totalmente gratuita.
+> * **Pro Commercial Suite (actualización única, hojas `01`–`11`):** Construida sobre exactamente el mismo motor de cimentación, añade 5 módulos de decisión comercial — **Simulación de márgenes y pruebas de esfuerzo, guardián de costes ocultos de la subestructura, generador de propuestas PDF listas para el cliente, motor de revisiones de planos y reclamaciones de orden de variación (VO), y compras de obra y comparación de ofertas de 3 proveedores**.
+>
+> * [🌐 **Pruebe la calculadora instantánea en el navegador** *(Pruebe la lógica de cálculo central en vivo — sin inicio de sesión ni descarga)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
+> * [📥 **Obtenga el libro de Excel sin conexión (.xlsx) — elija la Edición gratuita (`$0`) o la Pro Commercial Suite**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+
+---
+
+## Por qué lo hemos creado: resultados profesionales sin facturas de software infladas
+
+Si dirige un pequeño equipo de contratistas, calcula ofertas a tiempo parcial o está dando el salto a decisiones comerciales de proyecto, normalmente se encuentra atrapado entre dos malas opciones:
+
+1. **Pagar en exceso por paquetes de estimación empresariales (`$1,500`–`$5,000+`/año):** repletos de complejas funciones ERP que nunca utilizará y que exigen semanas de formación solo para poner precio a un paquete de cimentación sencillo.
+2. **Unir hojas frágiles hechas a mano:** copiar números entre pestañas desconectadas a medianoche durante la temporada de licitaciones, con la esperanza de que un rango `SUM` roto o un multiplicador de acero olvidado no borre su margen de beneficio.
+
+**No debería tener que pagar por una complejidad de software que no necesita, ni arriesgar su flujo de caja con hojas desordenadas.** Este kit codifica reglas de medición de cantidades de nivel senior en un flujo de trabajo limpio de Microsoft Excel, listo para usar, para que pueda convertir las mediciones brutas de los planos en ofertas defendibles y listas para el cliente en cuestión de minutos.
+
+---
+
+## Qué le ayuda a controlar: puntos de dolor de la medición de cantidades de la subestructura y soluciones automatizadas en Excel
+
+| Punto de dolor habitual en la estimación | Métrica de seguimiento de alta frecuencia | Solución automatizada de la plantilla de Excel |
 | :--- | :--- | :--- |
-| **Hojas de cálculo fragmentadas de cimentaciones y zapatas** | **Cantidades de elementos de subestructura** *(pilotes, encajes de pilote, zapatas aisladas, vigas de cimentación, columnas, excavación de zanjas)* | Centraliza todas las **mediciones de subestructura civil** en una única tabla de entrada unificada, eliminando las hojas manuales separadas para cada tipo de elemento. |
-| **Desconexión entre los planos y el cálculo de volúmenes** | **Volumen de concreto ($m^3$), área de encofrado ($m^2$) y corte/relleno de tierras** | Conecta las dimensiones brutas del levantamiento geométrico provenientes de **PlanSwift, Bluebeam Revu, AutoCAD o planos PDF** directamente con las fórmulas de volumen, encofrado y esponjamiento del suelo. |
-| **Detallado de armadura lento y propenso a errores** | **Calculadora de peso de armadura y listado de doblado de barras (BBS) por tamaño de barra** | Genera automáticamente **longitudes de corte, número total de barras, metros lineales, peso teórico de armadura ($kg$ / toneladas) y márgenes de desperdicio de corte** agrupados por diámetro de barra. |
-| **Errores de copiar y pegar durante la valorización del BOQ** | **Lista de cantidades (BOQ) valorizada y desglose de costos** | Traslada los totales calculados de movimiento de tierras, concreto, encofrado y armadura directamente a un **BOQ comercial** estandarizado, multiplicando las cantidades por precios unitarios vivos de forma automática. |
-| **Licitación a ciegas sin verificación de ratios de materiales** | **Intensidad de armadura ($kg/m^3$) e indicadores clave de estructura de costos** | Calcula en tiempo real la **densidad de acero por metro cúbico de concreto ($kg/m^3$)** para que principiantes y directivos detecten de inmediato ofertas por debajo del costo o errores tipográficos en unidades. |
-| **Errores silenciosos de entrada que arruinan los márgenes de licitación** | **Detección de errores previa a la oferta y alertas de auditoría** | Ejecuta **verificaciones de validación** automáticas (`PASS / FAIL / WARNING / MISMATCH`) para señalar profundidades de zapata faltantes, precios unitarios en cero o filas de BOQ sin vincular antes de la presentación. |
+| **Cálculos dispersos de cimentaciones y zapatas** | **Cantidades de elementos de la subestructura** *(pilotes, zapatas de pilotes, zapatas aisladas, vigas de cimentación, pilares, excavación de zanjas)* | Centraliza todas las **mediciones de cantidades de la subestructura civil** en una única tabla de entrada estructurada: se acabó el tener que gestionar hojas separadas para pilotes circulares y zapatas rectangulares. |
+| **Desconexión entre las dimensiones del plano y los volúmenes** | **Volumen de hormigón ($m^3$), superficie de encofrado ($m^2$) y volumen de excavación** | Convierte automáticamente las dimensiones brutas de **PlanSwift, Bluebeam Revu, AutoCAD o planos PDF** en volumen de hormigón estructural, superficie de encofrado de contacto y cantidades de excavación con esponjamiento. |
+| **Detallado del acero de refuerzo tedioso y propenso a errores** | **Calculadora de peso del acero de refuerzo y lista de armados (BBS) por diámetro** | Genera automáticamente **longitudes de corte, número total de barras, metros lineales, peso teórico del acero ($kg$ / toneladas) y holguras de desperdicio de corte**, agrupados por tamaño de barra (`<16mm` frente a `>=16mm`). |
+| **Errores de copiar y pegar durante la fijación de precios de la oferta** | **Presupuesto de cantidades (BOQ) con precios y estructura de costes** | Vincula directamente los totales calculados de excavación, hormigón, encofrado y acero de refuerzo con un **esquema comercial de BOQ** estandarizado, multiplicando las cantidades por los precios unitarios locales automáticamente. |
+| **Licitar «a ciegas» sin comprobaciones de cordura** | **Intensidad del acero de refuerzo ($kg/m^3$) y KPI de mezcla de costes** | Calcula en tiempo real la **relación acero/hormigón ($kg/m^3$)** y las cuotas de coste por partida, dando a los principiantes exactamente el mismo radar de diagnóstico que utilizan los técnicos senior para detectar errores fatales en la oferta. |
+| **Errores silenciosos de entrada que arruinan los márgenes de beneficio** | **Detección de errores previa a la oferta e indicadores de auditoría de fórmulas** | Ejecuta **comprobaciones de validación** automáticas (`PASS` / `FAIL` / `WARNING`) para señalar profundidades ausentes, precios a cero, filas de acero sin vincular o desajustes de conciliación del BOQ antes de enviar un presupuesto. |
 
 ---
 
-## Vista previa de la hoja de cálculo
+## La lógica del sector detrás de las ofertas precisas de cimentación: 4 puntos ciegos para principiantes (y cómo los evitan los profesionales)
 
-¿Quiere inspeccionar las 6 pestañas, el motor de BBS de armadura y el panel de costos antes de descargar? Previsualice el libro de trabajo directamente en Google Sheets:
+En la licitación de cimentaciones y subestructuras, los principiantes rara vez pierden dinero porque no sepan leer una cinta métrica o un plano en PDF. Lo pierden porque **la estimación de costes de construcción sigue leyes comerciales estrictas que las hojas de cálculo genéricas nunca aplican**.
 
-**[Ver la vista previa en vivo de la hoja de cálculo en Google Sheets](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+Comprender estos cuatro principios del sector es lo que separa una estimación estresante de una oferta segura y rentable, y cada uno de ellos está integrado directamente en la arquitectura de este libro de Excel:
 
-> **Nota sobre la compatibilidad:** La vista previa en Google Sheets puede mostrar advertencias ocasionales de `#NAME?` debido a diferencias de fórmulas de matriz dinámica entre Google Sheets y Microsoft Excel. Son artefactos exclusivos de la vista previa y no aparecen en el archivo `.xlsx` descargado al abrirlo en Microsoft Excel.
+### Punto ciego n.º 1: Tratar la medición de cantidades, el acero de refuerzo y la fijación de precios como tres tareas separadas
+* **La realidad del sector:** En flujos de trabajo informales, se calcula el hormigón en una pestaña, se buscan los pesos del acero en un segundo archivo y se escriben manualmente los totales en una tercera hoja de presupuesto. Las auditorías del sector muestran de forma constante que volver a teclear los datos entre hojas introduce una **desviación de cantidades o precios del 3% al 8%**. Cuando los márgenes netos típicos de los pequeños contratistas se sitúan entre el **5% y el 10%**, una sola revisión olvidada o un copiar y pegar defectuoso pueden borrar todo su beneficio antes de que empiece la excavación.
+* **La regla profesional integrada en esta herramienta:** Nunca escriba el mismo número dos veces. Este libro de Excel sigue una estricta **cadena de una única fuente de verdad**:
+  $$\text{Drawing Dimensions} \longrightarrow \text{Concrete / Formwork / Earthwork} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Audit}$$
+  Cambie una vez la profundidad de una zapata o el precio del hormigón: todas las tablas de tonelaje posteriores y el total de la licitación se actualizan al instante.
 
----
+### Punto ciego n.º 2: Juzgar la oferta solo por el importe final en dólares (ignorando la intensidad del acero $kg/m^3$)
+* **La realidad del sector:** Los principiantes miran naturalmente el precio final (`$85,400`) y se preguntan: *«¿Parece razonable?»* Los técnicos senior de medición casi nunca se detienen ahí. En su lugar, comprueban de inmediato la **intensidad del acero de refuerzo ($kg$ de acero por $m^3$ de hormigón)**.
+  * Los elementos estructurales típicos de cimentación (como zapatas aisladas, zapatas de pilotes y vigas de cimentación) suelen situarse en rangos previsibles de densidad de acero (a menudo aproximadamente de **80 a 130 $kg/m^3$**, según la carga estructural y el diseño).
+  * Si un error de tecleo en el número de barras o una confusión de milímetros con metros reduce su estimación a **28 $kg/m^3$**, ganará la oferta —y perderá dinero comprando acero en la obra. Si se dispara a **240 $kg/m^3$**, su oferta está sobredimensionada y la perderá automáticamente.
+* **La regla profesional integrada en esta herramienta:** La hoja `05_Cost_Dashboard` calcula automáticamente su **intensidad global de armado ($kg/m^3$)** y le ofrece una «alarma de humo» instantánea para revisar sus números como un veterano con 15 años de experiencia.
 
-## Tutorial de inicio rápido: automatice su levantamiento de cimentaciones y su oferta en 4 pasos sencillos
+### Punto ciego n.º 3: Cotizar «geometría teórica de plano» en lugar de «consumo real en obra»
+* **La realidad del sector:** Los planos muestran la geometría *neta*, pero usted paga a los proveedores por las **cantidades reales de obra**:
+  1. **Desperdicio por corte y solapes del acero:** Las barras de acero llegan en longitudes estándar y requieren solapes, ganchos y recortes. Normalmente se admite un **3% al 10%** de desperdicio según la complejidad del detalle.
+  2. **Esponjamiento / expansión de la excavación:** El suelo compactado se expande entre un **15% y un 30%** al excavarlo. Fijar el precio del transporte y la eliminación basándose solo en el volumen neto de la zanja subestima el número de camiones y merma directamente el flujo de caja.
+  3. **Superficies de contacto del encofrado:** No todos los elementos de hormigón usan el mismo cálculo de encofrado. Los pilotes perforados y la excavación requieren $0\ m^2$ de encofrado estándar; las zapatas de pilotes y los pilares requieren el área perimetral ($2(L+W) \times H$); las vigas requieren las superficies de contacto laterales y de la cara inferior.
+* **La regla profesional integrada en esta herramienta:** Las celdas de parámetros centrales en `01_Parameters` le permiten definir una sola vez su holgura de desperdicio local (preconfigurada con un valor base del 3%, ajustable en cualquier momento) y el factor de excavación, mientras que las fórmulas guiadas por categoría aplican automáticamente la geometría de encofrado correcta para cada elemento estructural.
 
-Incluso sin conocimientos avanzados de Excel ni formación formal en medición de cantidades, este libro de trabajo incluye un **flujo de trabajo SOP numerado e integrado**. Cada regla geométrica, cada búsqueda del BBS de armadura y cada verificación de validación ya están preconfiguradas—usted solo pega sus mediciones y lee el resultado comercial instantáneo:
-
-### Paso 1: configure sus precios locales de materiales y factores de desperdicio (`01_Parameters`)
-Introduzca su moneda, los precios unitarios de **concreto premezclado, excavación, encofrado y acero de refuerzo**, además de su **desperdicio estándar de corte de armadura (%)** y su **factor de esponjamiento del suelo** en una única pestaña central de control.
-
-### Paso 2: pegue las dimensiones brutas del levantamiento de la cimentación (`02_Qty_Input`)
-Copie y pegue las dimensiones medidas desde **Bluebeam, PlanSwift, CostX, AutoCAD o levantamientos manuales sobre PDF** en las columnas de entrada limpias (`A:K`)—ID del elemento, referencia del plano, categoría (pilote, encaje de pilote, zapata, viga de cimentación, columna o movimiento de tierras), dimensiones, cantidad y datos básicos de diámetro/número de barras de armadura.
-
-### Paso 3: revise los volúmenes de concreto, el BBS de armadura y el BOQ valorizado generados automáticamente (`03`–`05` Pestañas de salida)
-Como todas las fórmulas de matriz dinámica están premapeadas, **nunca necesitará arrastrar fórmulas hacia abajo por las filas ni reparar rangos de `VLOOKUP` rotos**. Abra `03_Reinforcement_Engine`, `04_BOQ_Summary` y `05_Cost_Dashboard` para ver al instante su **listado de doblado de barras (BBS)** ordenado por diámetro, el **BOQ** valorizado y el **diagnóstico de intensidad de armadura ($kg/m^3$)**.
-- 👉 [**Pruebe la matemática del levantamiento de concreto y armadura gratis en su navegador**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
-
-### Paso 4: audite con alertas previas a la oferta y gestione revisiones en segundos (`06_Validation`)
-Revise `06_Validation` para confirmar que cada verificación de geometría, precios, alineación de armadura y BOQ lea `PASS`. Cuando los ingenieros estructurales emitan una revisión de planos u orden de variación (VO), sobrescriba la única dimensión o precio unitario modificado—cada tonelaje del BBS y cada total de la oferta aguas abajo se actualizan automáticamente.
-
----
-
-## Calculadora web gratuita frente a libro de Excel offline completo de 6 pestañas
-
-| Característica | Calculadora web gratuita en línea | **Libro de Excel local completo de 6 pestañas (compra única)** |
-|---|---|---|
-| **Ideal para** | Prueba instantánea de 2 minutos en entorno de simulación de la geometría de cimentaciones y la matemática de armadura | Licitación comercial real, compras de acero y trabajos de subestructura ilimitados |
-| **Registro multi-elemento de subestructura** | Prueba rápida de sesión única | Pegue zapatas, pilotes, encajes de pilote, vigas de cimentación, columnas y zanjas ilimitados |
-| **BBS de armadura automático y desglose de tonelaje** | Cálculo resumido | Motor completo `03_Reinforcement_Engine` con longitudes de corte, desperdicio y agrupación por diámetro (`>=16mm` frente a `<16mm`) |
-| **BOQ valorizado y panel de intensidad de armadura** | Vista previa básica del resultado | `04_BOQ_Summary` completo + `05_Cost_Dashboard` (indicadores de referencia $kg/m^3$) |
-| **Auditoría previa a la oferta y captura de errores** | — | Hoja dedicada `06_Validation` que detecta profundidades faltantes, precios en cero y errores de conciliación |
-| **Privacidad y reutilización de datos** | Sesión del navegador | **Archivo `.xlsx` local 100% offline**—los planos, los precios y los márgenes de oferta permanecen estrictamente en su disco |
-| **Modelo de costo y garantía** | Demo gratuita en el navegador | **Pequeña compra única** (cero tarifas SaaS) · **garantía de devolución del dinero de 30 días sin preguntas** |
-
-> **¿Listo para dejar de re-digitar levantamientos de cimentaciones y detectar errores costosos de armadura/concreto antes de licitar?**
-> 👉 [**Obtenga la plantilla completa de Excel para QTO, BBS y BOQ de cimentaciones (compra única · garantía de 30 días)**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+### Punto ciego n.º 4: La trampa del «cero silencioso» (por qué Excel no le avisará de los datos ausentes)
+* **La realidad del sector:** En una hoja de cálculo normal, si introduce `12` zapatas de pilotes, escribe su longitud y anchura y deja la celda de profundidad en blanco por accidente —u olvida teclear un precio unitario para el acero `<16mm`—, Excel mostrará alegremente `$0` sin ningún mensaje de error. Su oferta parece «súper competitiva», la presenta con orgullo y solo descubre los `$18,000` que faltan cuando llega el camión de hormigón.
+* **La regla profesional integrada en esta herramienta:** La validez matemática no equivale a la validez de la estimación. Por eso el libro central termina con `06_Validation`, una lista de comprobación automatizada previa a la oferta que busca activamente dimensiones ausentes, precios a cero, filas de armado mal alineadas y discrepancias de redondeo del BOQ antes de que su presupuesto salga del escritorio.
 
 ---
 
-## La lógica de negocio y la metodología: 3 fugas de rentabilidad ocultas en la licitación de cimentaciones
+## Elija su edición: libro básico gratuito frente a Pro Commercial Suite
 
-La mayoría de las pérdidas en la licitación de subestructuras no ocurren porque un estimador no sepa leer un plano de zapatas—ocurren por **tres puntos ciegos estructurales** entre la medición y el precio comercial:
+Ambas ediciones están alojadas en exactamente la misma página de producto: sin suscripciones, sin vinculación a una cuenta y sin tasas ocultas. Elija el nivel que se ajuste a su fase actual del flujo de trabajo:
 
-### 1. Eliminar el «impuesto de la transcripción manual» entre hojas desconectadas
-- **El riesgo:** Calcular el concreto en una pestaña, la armadura en un segundo archivo y re-digitar los totales en una tercera hoja de BOQ introduce rutinariamente **errores de cantidades o precios del 3% al 8%**. Cuando los márgenes netos típicos de un contratista rondan el **5% al 10%**, una sola fila omitida o un vínculo desactualizado elimina la utilidad del trabajo antes de que comience la excavación.
-- **Cómo lo resuelve este libro de trabajo:** Impone un pipeline lineal estricto de fuente única de verdad:
-  $$\text{Measured Drawing Dimensions} \longrightarrow \text{Automated Geometry (Concrete / Formwork / Earthwork)} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Validation}$$
+| Capacidad y fase del flujo de trabajo | Edición gratuita (`$0` fijo) | Pro Commercial Suite (actualización única) |
+| :--- | :---: | :---: |
+| **Motor central de medición de cantidades (`01`–`06`)** — tarifas centralizadas, entrada unificada, hormigón, encofrado y excavación | Incluido | Incluido |
+| **BBS y tonelaje automatizados del acero (`03_Reinforcement_Engine`)** — longitudes de corte, recuento de barras y desperdicio | Incluido | Incluido |
+| **BOQ de costes directos y panel de intensidad del acero (`04`–`05`)** — comprobación $kg/m^3$ y mezcla de costes | Incluido | Incluido |
+| **Auditoría automatizada de errores previa a la oferta (`06_Validation`)** — profundidades ausentes, precios cero y conciliación | Incluido | Incluido |
+| **Módulo 1: Fijación inteligente de precios y prueba de esfuerzo del beneficio (`07_Bid_Pricing_Simulator`)** — margen real frente a margen de aplicación + prueba de línea roja ante subidas del precio del acero/hormigón | — | **Incluido** |
+| **Módulo 2: Guardián de costes ocultos de la subestructura (`08_Hidden_Costs_Guard`)** — hormigón de limpieza, espacio de trabajo, balance excavación/relleno/eliminación, bomba y auxiliares | — | **Incluido** |
+| **Módulo 3: Generador de propuestas PDF listas para el cliente (`09_Client_Proposal_PDF`)** — presupuesto listo para imprimir, reparto oculto del margen del precio unitario y 10 cláusulas de exclusión del alcance | — | **Incluido** |
+| **Módulo 4: Motor de revisiones de planos y reclamaciones de VO (`10_Revision_VO_Tracker`)** — auditoría de diferencias Rev A frente a Rev B y hoja imprimible de reclamación de orden de variación | — | **Incluido** |
+| **Módulo 5: Compras de obra y equitación de ofertas de 3 proveedores (`11_Procurement_&_Bid_Leveling`)** — cargas de camiones de hormigón, recuento de barras de 12 m, tableros de contrachapado y comparación de presupuestos | — | **Incluido** |
+| **Ideal para** | QTO preciso de la subestructura, medición del acero, aprendizaje y estimaciones de costes directos | Ganar ofertas reales de clientes, proteger márgenes de beneficio, reclamar VO y pedir materiales de obra |
 
-### 2. Exponer el punto ciego de decisión de la «intensidad de armadura ($kg/m^3$)»
-- **El riesgo:** Los principiantes juzgan las ofertas solo por el total final en dólares. Los directores comerciales sénior auditan las ofertas de cimentaciones usando la **intensidad de refuerzo** ($kg$ de acero por $m^3$ de concreto). Si las zapatas aisladas o vigas de cimentación estándar requieren **80 a 130 $kg/m^3$**, un error tipográfico manual que arroje **25 $kg/m^3$** le hace ganar un contrato que genera pérdidas—mientras que **260 $kg/m^3$** sobrevalora su oferta hasta el rechazo automático.
-- **Cómo lo resuelve este libro de trabajo:** Muestra automáticamente la **intensidad de armadura ($kg/m^3$)** global directamente en el panel de costos, dando a los principiantes el mismo radar de verificación que un técnico de mediciones veterano.
-
-### 3. Proteger el margen frente al desperdicio no contabilizado y el esponjamiento del suelo
-- **El riesgo:** Presupuestar la geometría neta exacta del CAD garantiza sobrecostos en obra. La armadura requiere márgenes de desperdicio por corte/empalme (**3% al 10%**), y el suelo excavado se expande al extraerlo (**15% al 30%** de esponjamiento), elevando los costos de transporte y disposición.
-- **Cómo lo resuelve este libro de trabajo:** Multiplicadores de parámetros centralizados aplican automáticamente los factores de desperdicio y movimiento de tierras en todas las partidas de BOQ afectadas, de modo que su oferta refleje el consumo real en obra.
-
----
-
-## Hojas de cálculo manuales frente al kit de Excel automatizado de levantamiento de cimentaciones y BOQ
-
-| Operación de estimación de construcción | Hojas de cálculo tradicionales improvisadas | **Kit de Excel automatizado de QTO y BOQ de cimentaciones** |
-| :--- | :--- | :--- |
-| **Trasladar el levantamiento a los precios del BOQ** | Las cantidades medidas se re-digitan en hojas de precios separadas, invitando a desplazamientos de filas y errores `#REF!`. | Las dimensiones fluyen directamente al **motor de BOQ** mediante referencias dinámicas estructuradas—cero transcripción manual. |
-| **Calcular el peso de armadura y el BBS** | Las tablas manuales aisladas de $D^2 / 162$ se rompen cada vez que cambian los tamaños de zapatas o los números de barras. | El **BBS de armadura** está matemáticamente bloqueado a la geometría del elemento, actualizando automáticamente longitudes de corte, pesos y totales por diámetro. |
-| **Cambiar de categorías de elementos** | Pestañas separadas para pilotes, encajes de pilote, zapatas, vigas, columnas y zanjas. | Las **etiquetas de categoría** integradas activan automáticamente las fórmulas exactas de concreto, perímetro de encofrado y movimiento de tierras. |
-| **Gestionar revisiones de planos y órdenes de variación (VO)** | Horas perdidas rastreando celdas codificadas de forma rígida entre pestañas tras una adenda estructural. | Sobrescriba una sola dimensión o precio—cada tonelaje del BBS y cada total del BOQ aguas abajo se actualiza de inmediato. |
-| **Auditar antes de presentar la oferta** | Profundidades faltantes, filas sin precio o rangos de `SUM` rotos se cuelan inadvertidamente en las ofertas del cliente. | Las **alertas de auditoría dedicadas de `06_Validation`** exponen en tiempo real la geometría faltante, los precios en cero y las discrepancias de armadura. |
+> **Empiece sin riesgo o pase directamente a ofertar como un profesional:**  
+> Descargue ahora la **Edición gratuita (`$0`)** para verificar el motor de cálculo central en su propio proyecto, o seleccione la **Pro Commercial Suite** en exactamente la misma página cuando necesite propuestas pulidas para el cliente, protección contra costes ocultos, reclamaciones de órdenes de variación y listas de pedidos de obra instantáneas.
+>
+> 👉 **[📥 Acceda a ambas ediciones (gratuita `$0` y Pro Commercial Suite) en Theseus Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
 
 ---
 
-## Para quién está diseñada esta plantilla Excel de estimación de cimentaciones
+## Tutorial de inicio rápido: elabore una estimación de cimentación de nivel profesional en 4 pasos
 
-- **Técnicos de mediciones (QS) junior e ingenieros de costos auxiliares:** Ejecute un **flujo de trabajo de BOQ y BBS de subestructura** estandarizado y verificado contra errores, con una pista de auditoría transparente lista para la revisión de la dirección sénior.
-- **Pequeños contratistas generales y constructores de vivienda:** Presupueste con precisión zapatas de viviendas, encajes de pilote, vigas de cimentación y losas durante temporadas de licitación frenéticas, sin contratar un estimador a tiempo completo ni comprar software de obra pesada.
-- **Subcontratistas de concreto, encofrado y armadura:** Convierta planos estructurales en tonelaje de compras de acero ordenado por diámetro y ofertas competitivas de paquetes de especialidad en minutos.
-- **Estimadores civiles e ingenieros de obra:** Verifique de forma independiente las reclamaciones de pago de subcontratistas, los requerimientos de concreto/acero en obra y las ratios de intensidad de refuerzo ($kg/m^3$).
-- **Gerentes de proyecto y representantes del propietario:** Compare cotizaciones de cimentaciones de subcontratistas y cuantifique al instante el impacto en costos de las órdenes de variación (VO) cuando los planos cambian.
-- **Estudiantes de ingeniería civil, pasantes y estimadores independientes:** Conecte la geometría de los libros de texto con la licitación comercial real de BOQ usando un modelo de Excel limpio y de nivel productivo.
+No necesita conocimientos avanzados de Excel ni un título en medición de cantidades para utilizar este libro. Se entrega con un **procedimiento operativo estándar (SOP) integrado**: siga simplemente las pestañas numeradas en orden:
 
-### Aplicaciones de proyecto de alta frecuencia
-- **Presupuestación rápida de licitaciones de subestructura** a partir de mediciones de PlanSwift, Bluebeam Revu, Cubicost o AutoCAD.
-- **Listado de doblado de barras (BBS) de armadura y compras de acero** ordenado por diámetro de barra ($kg$ y toneladas).
-- **Cuantificación de revisiones de planos y órdenes de variación (VO)** en segundos.
-- **Auditoría de cotizaciones de subcontratistas** usando intensidad instantánea de $kg/m^3$ y referencias de costos unitarios.
+### Paso 1: Introduzca sus precios locales y holguras de obra (`01_Parameters`)
+Defina su símbolo de moneda, los precios unitarios locales del **hormigón preparado, la excavación, el encofrado y el acero de refuerzo (`<16mm` y `>=16mm`)**, además del **factor de desperdicio del acero (%)** y el **factor de esponjamiento de la excavación** de su proyecto.
 
-*(Aviso de ingeniería: este kit de herramientas automatiza la matemática del levantamiento de cantidades, la agregación del BBS y la valorización comercial del BOQ. No sustituye al software con licencia de diseño estructural como ETABS, STAAD.Pro o SAFE. Verifique siempre las reglas de detallado, las longitudes de empalme, los factores de desperdicio y los precios unitarios contra los planos estructurales específicos del proyecto, los códigos locales y los informes geotécnicos.)*
+### Paso 2: Pegue las dimensiones brutas del plano (`02_Qty_Input` — sin arrastrar fórmulas)
+Introduzca o pegue sus elementos medidos en **Bluebeam, PlanSwift, AutoCAD o planos PDF**, incluyendo el ID del elemento, la referencia del plano, la categoría del elemento (pilote, zapata de pilotes, viga, pilar o excavación), las dimensiones, las cantidades y las especificaciones básicas del acero de refuerzo.
+
+### Paso 3: Revise su BBS, BOQ y diagnósticos generados automáticamente (`03` a `05`)
+Como las fórmulas de matrices dinámicas ya están cableadas en todo el libro, **nunca necesita arrastrar fórmulas hacia abajo ni reparar rangos de celdas rotos**. Su lista de armados (`03_Reinforcement_Engine`), el BOQ comercial (`04_BOQ_Summary`) y el panel de costes e intensidad del acero (`05_Cost_Dashboard`) se rellenan automáticamente.
+
+### Paso 4: Ejecute la auditoría previa a la oferta (`06_Validation`) — luego fije precios, cotice y compre (`07`–`11` en Pro)
+Verifique que todas las comprobaciones de integridad indiquen `PASS`. En la **Pro Commercial Suite**, continúe directamente en las pestañas `07`–`11` para fijar su margen neto objetivo, detectar costes subterráneos ocultos, imprimir una propuesta PDF lista para el cliente, controlar las revisiones de planos (VO) y convertir los totales del BOQ en cargas de camiones de hormigón y recuentos de barras de acero.
 
 ---
 
-## Acerca de Theseus Workshop — kits de herramientas de decisión en Excel, listos para usar y offline
+## Vista previa de la hoja de cálculo (motor central gratuito)
 
-**Theseus Workshop** crea kits de herramientas de decisión en Excel, ligeros, asequibles y almacenados localmente, para contratistas prácticos, estimadores, profesionales QS y operadores de negocio que desean **claridad analítica de nivel ejecutivo en minutos—sin el exceso de software empresarial ni suscripciones SaaS recurrentes**.
+¿Quiere inspeccionar el diseño, la estructura de pestañas y el flujo de cálculo antes de descargar? Vea el libro central directamente en Google Sheets:
 
-- 📥 [**Obtenga esta plantilla completa de Excel para QTO, BBS y BOQ de cimentaciones**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
-- 🎁 [**Empiece gratis: plantilla mensual de Excel para CVR y devengos de construcción (\$0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink)
-- 🧰 [**Explore la biblioteca completa de kits de herramientas de Theseus Workshop (`theseusworkshop.com`)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README_About)
+**[Ver la vista previa en directo de la hoja de cálculo en Google Sheets](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Nota sobre la compatibilidad:** La vista previa de Google Sheets puede mostrar ocasionalmente advertencias `#NAME?` o de desbordamiento, porque utiliza funciones modernas de matrices dinámicas de Microsoft Excel (`LET`, intervalos de desbordamiento dinámico). Se trata de diferencias exclusivas de la vista previa y no afectan al archivo `.xlsx` real cuando se abre en Microsoft Excel (Excel 365 / Excel 2021+).
+
+---
+
+## Hojas frágiles hechas a mano frente a software empresarial frente a este kit de Excel automatizado
+
+| Dimensión del flujo de estimación | Hojas frágiles de bricolaje | Software empresarial pesado | Este kit de Excel automatizado |
+| :--- | :--- | :--- | :--- |
+| **Coste inicial y continuo** | «Gratis» al principio, pero cuesta horas de trabajo manual y costosos errores de licitación. | **`$1,500`–`$5,000+` / año** por puesto, pagando por decenas de funciones que los equipos pequeños nunca usan. | **Edición central gratuita (`$0`)** o **actualización Pro de bajo coste único**: cero suscripciones. |
+| **Curva de aprendizaje** | Fácil de empezar, una pesadilla de mantener a medida que crecen los proyectos. | Incorporación pronunciada, formatos de archivo propietarios y dependencia del proveedor. | **SOP listo para usar** dentro de Microsoft Excel: utilizable en menos de 10 minutos. |
+| **Vinculación de la medición con el BOQ** | Copiar y pegar manualmente entre pestañas (riesgo de `#REF!` y desalineación). | Automatizado, pero rígido y difícil de personalizar para ofertas pequeñas. | **Enlaces dinámicos en vivo al 100%** desde la entrada bruta hasta el BOQ con precios y las propuestas. |
+| **BBS y comprobaciones de intensidad del acero** | Tablas aisladas de $D^2 / 162$ que se rompen cuando cambian las dimensiones; sin comprobación de $kg/m^3$. | Suele requerir módulos de detallado complementarios caros. | **Motor BBS integrado + panel de diagnóstico automático de $kg/m^3$.** |
+| **Protección previa a la oferta y comercial** | Ninguna: las profundidades ausentes, los costes ocultos y los márgenes incorrectos matan el beneficio en silencio. | Reglas de configuración complejas. | **Auditoría automatizada `06_Validation`** (gratuita) + **escudos de margen, costes ocultos y VO** (Pro). |
+
+---
+
+## ¿Quién debería usar esta plantilla de estimación de cimentaciones?
+
+Este kit está diseñado específicamente para profesionales prácticos y equipos en crecimiento que desean **la máxima claridad comercial al mínimo coste**:
+
+* **Pequeños contratistas generales y constructores locales:** ponga precio a zapatas aisladas, vigas de cimentación, cimentaciones pilotadas y paquetes de hormigón rápidamente durante las ajetreadas temporadas de licitación, ofreciendo presupuestos claros y creíbles que ganan la confianza del cliente sin contratar a un estimador a tiempo completo.
+* **Técnicos junior de medición (QS) y estimadores principiantes:** siga un **SOP de Excel para BOQ y BBS** estructurado y auditable que evita errores de cálculo de novatos y hace que su trabajo sea fácil de revisar para los responsables senior.
+* **Subcontratistas de hormigón, encofrado y acero de refuerzo:** convierta los planos estructurales en listas rápidas de compra de materiales, resúmenes de tonelaje del acero y ofertas competitivas del gremio en cuestión de minutos.
+* **Ingenieros de obra y gestores de proyectos:** coteje las ofertas de los subcontratistas, verifique las solicitudes de hormigón y acero en obra y calcule in situ las diferencias de coste de las órdenes de variación (VO) utilizando comparativas objetivas de $kg/m^3$.
+* **Estudiantes de ingeniería civil, becarios y estimadores autónomos:** aprenda cómo la geometría de los libros de texto se conecta con la licitación comercial del mundo real a través de un modelo de cálculo transparente y sin bloqueos.
+
+### Escenarios de proyecto de alta frecuencia
+
+* **Fijación rápida de precios de licitación de subestructura:** convierta las mediciones exportadas de **PlanSwift, Bluebeam Revu, Cubicost o AutoCAD** en un BOQ de subestructura con precios en menos de 15 minutos.
+* **Compras de acero y agregación del BBS:** genere resúmenes de tonelaje de acero agrupados por diámetro ($kg$ y toneladas métricas) y recuentos de barras de 12 m sin pagar complementos de detallado CAD.
+* **Reprecificación de adendas y órdenes de variación (VO):** mida al instante el impacto económico exacto cuando los ingenieros profundizan las zapatas, añaden pilotes o modifican los diámetros de las barras a mitad del proyecto.
+* **Comparación de ofertas de subcontratistas:** detecte ofertas peligrosamente bajas (alcance incompleto) o presupuestos inflados mediante cuotas de coste unitario automatizadas, intensidad del armado ($kg/m^3$) y comparación de ofertas lado a lado.
+
+*(Aviso de responsabilidad técnica: este kit automatiza los cálculos de medición de cantidades, la agregación del BBS y la fijación de precios comerciales del BOQ. No sustituye a software de diseño estructural con licencia como ETABS, STAAD.Pro o SAFE. Verifique siempre las reglas de detallado, las longitudes de solape, los factores de desperdicio y los precios unitarios frente a los planos estructurales específicos del proyecto, los códigos de construcción locales y las condiciones geotécnicas de la obra.)*
+
+---
+
+## Sobre Theseus Workshop: kits de decisión prácticos y económicos para equipos de construcción en crecimiento
+
+En **Theseus Workshop** creamos **kits de decisión en Excel ligeros y listos para usar** para pequeñas y medianas empresas y profesionales prácticos del sector que desean lograr grandes resultados comerciales sin software empresarial inflado.
+
+Cada herramienta que diseñamos responde a una pregunta práctica:
+
+> **¿Cómo conectamos los números operativos exactos que ya tiene en un único flujo de trabajo sencillo, para que pueda tomar decisiones empresariales de alto riesgo de forma rápida, precisa y con total confianza?**
+
+### ¿Por qué ofrecer una edición gratuita con todas las funciones junto a la Pro?
+
+Mantenemos el motor central completo de medición de cimentaciones (`01`–`06`) realmente gratuito (`$0`) y actualizado de forma continua, para que pueda inspeccionar de primera mano nuestra lógica de ingeniería, la calidad de las fórmulas dinámicas y el diseño del SOP apto para principiantes, sin ningún riesgo.
+
+Cuando necesite convertir cantidades precisas en **propuestas para clientes protegidas contra pérdidas, reclamaciones de órdenes de variación y pedidos de compra de obra**, o ampliar hacia **bibliotecas de licitación completas, facturación de progreso AIA y seguimiento del flujo de caja del proyecto**, nuestra Pro Suite y el catálogo completo de la tienda le ofrecen potencia comercial lista para usar a una fracción de los costes del software tradicional.
+
+* 📥 **[Descargue la Edición gratuita (`$0`) o actualice a la Pro Commercial Suite (.xlsx)](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+* 🛒 **[Explore el catálogo completo de kits de construcción de Theseus Workshop (`theseusworkshop.com`)](https://theseusworkshop.com)**
+
+---
+
+## Construya su flujo de trabajo completo (otras herramientas de esta serie)
+
+¿Busca herramientas de decisión en Excel listas para usar en otras fases de su negocio de construcción? Explore el resto de nuestra documentación abierta y kits comerciales:
+
+* **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *¿Cuánto costará este alcance de construcción bajo las suposiciones actuales?* Estandarice la estimación de licitaciones y convierta las estimaciones terminadas en bibliotecas de costes reutilizables.
+* **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — *¿Cuánto costará este proyecto residencial y qué partidas se desvían del presupuesto?* Estime construcciones residenciales a partir de mediciones BOQ y controle los presupuestos aprobados frente al gasto real.
+* **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — *¿Cómo se comparan las estimaciones y los costes controlados durante la ejecución del proyecto?* Compare presupuestos con costes reales y facturación usando formatos estándar AIA.
+* **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — *¿Cuál es nuestra verdadera posición financiera tras los cambios aprobados, los costes reales y la facturación de progreso?* Integre presupuestos, órdenes de cambio, facturación y flujo de caja en un único libro de control.
+* **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — *¿Cuánto costará este alcance de túnel con perforación y voladura bajo el ciclo supuesto?* Estime excavación, perforación, voladura, sostenimiento, equipo y mano de obra en un BOQ completo.
+* **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — *¿Qué opción energética industrial ofrece el coste total de propiedad más bajo?* Compare combustible, eficiencia de los equipos, capex de infraestructura y costes del ciclo de vida sobre una base de energía útil.
+* **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — *¿Cumple este diseño de eje las normas de cálculo DIN 743?* Aplique comprobaciones estructuradas de cálculo de ingeniería a decisiones de diseño mecánico.
+
+---
+
+## Preguntas, comentarios y actualizaciones continuas del producto
+
+Tanto la Edición gratuita como la Pro Commercial Suite se mantienen activamente a partir de comentarios reales de contratistas, estimadores e ingenieros de obra:
+
+* **Preguntas y adecuación del flujo de trabajo:** [Consulte sobre entradas de zapatas, pilotes, vigas o pilares; volúmenes de hormigón; encofrado; BBS del acero; salidas del BOQ con precios; o módulos de licitación Pro](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+* **Ideas y mejoras:** [Sugiera nuevos elementos estructurales, reglas de medición, comprobaciones de validación o informes comerciales](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+* **Notificar un problema técnico:** [Abrir el formulario de incidencias del QTO de cimentación](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
+* **Actualizaciones del producto:** [Seguir el mantenimiento continuo y las notas de versión](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+Al notificar una incidencia, indique la edición (gratuita o Pro), el tipo de elemento, el nombre de la hoja de cálculo, las dimensiones de entrada sintéticas, el tamaño o la cantidad de barra afectada y el resultado esperado frente al real. *(No cargue planos confidenciales de clientes, licitaciones en curso, archivos de diseño estructural ni presupuestos de proveedores.)*
 
 ---
 
 ## Detalles técnicos
 
 <details>
-<summary><strong>Para revisores técnicos, profesionales de Excel y colaboradores (arquitectura de 6 hojas, 3 trampas de levantamiento, escenario de ejemplo, referencia de fórmulas y reglas de validación)</strong></summary>
+<summary>Para revisores técnicos, usuarios de Excel y colaboradores (arquitectura y fórmulas centrales)</summary>
 
-### Arquitectura del libro de trabajo
+### Arquitectura del libro de Excel
 
-El libro de trabajo está estructurado como una cadena de cálculo controlada de seis hojas:
+El motor central de cimentación (incluido en las ediciones gratuita y Pro) está estructurado como una cadena de cálculo controlada de seis hojas:
 
-| Hoja | Función | Resultado principal |
-|---|---|---|
-| `01_Parameters` | Configuración central de parámetros | Moneda, precios de materiales, constante de refuerzo, margen de desperdicio, factor de movimiento de tierras |
-| `02_Qty_Input` | Capa principal de entrada de datos | Cantidades de elementos, volumen de concreto, área de encofrado, entrada de refuerzo |
-| `03_Reinforcement_Engine` | Motor de cálculo de refuerzo | Longitud de corte, número de barras, metros lineales, peso teórico, toneladas totales |
-| `04_BOQ_Summary` | Agregación comercial | Cantidades del BOQ, precios unitarios, importes por partida, costo total estimado |
-| `05_Cost_Dashboard` | Análisis de gestión | Costo total, cantidades de materiales, estructura de costos, intensidad de refuerzo |
-| `06_Validation` | Verificación de integridad y errores | Estado de geometría, precios, alineación del refuerzo y conciliación del BOQ |
+| Hoja | Función | Salida principal |
+| :--- | :--- | :--- |
+| `01_Parameters` | Configuración central de parámetros | Moneda, tarifas de materiales, constante del armado, holgura de desperdicio, factor de excavación |
+| `02_Qty_Input` | Capa principal de entrada de datos | Cantidades de elementos, volumen de hormigón, superficie de encofrado, entrada del armado |
+| `03_Reinforcement_Engine` | Motor de cálculo del acero de refuerzo | Longitud de corte, recuento de barras, metros lineales, peso teórico, toneladas totales |
+| `04_BOQ_Summary` | Agregación comercial | Cantidades del BOQ, precios unitarios, importes por partida, coste total estimado |
+| `05_Cost_Dashboard` | Análisis de gestión | Coste total, cantidades de materiales, estructura de costes, intensidad del armado |
+| `06_Validation` | Comprobación de integridad y errores | Estado de geometría, precios, alineación del armado y conciliación del BOQ |
 
-El flujo de datos previsto es:
+En la **Pro Commercial Suite**, cinco módulos de decisión comercial posteriores se conectan sin problemas a `02_Qty_Input`, `03_Reinforcement_Engine` y `04_BOQ_Summary` sin alterar el cálculo central de medición de cantidades:
+
+| Hoja del módulo Pro | Función | Salida principal |
+| :--- | :--- | :--- |
+| `07_Bid_Pricing_Simulator` | Motor de márgenes y pruebas de esfuerzo | Gastos generales, contingencia, precios con margen neto y línea roja de equilibrio ante subidas del precio del acero/hormigón |
+| `08_Hidden_Costs_Guard` | Guardián de holguras de la subestructura | Hormigón de limpieza, excavación del espacio de trabajo, balance excavación/relleno/eliminación, interruptores de bomba y auxiliares |
+| `09_Client_Proposal_PDF` | Presupuesto comercial orientado al cliente | Propuesta PDF lista para imprimir, reparto oculto del margen del precio unitario y 10 exclusiones de alcance seleccionables |
+| `10_Revision_VO_Tracker` | Motor de auditoría de órdenes de cambio | Instantánea de referencia Rev A frente a cantidades delta de Rev B, impacto en coste y hoja imprimible de reclamación VO |
+| `11_Procurement_&_Bid_Leveling` | Pedidos de obra y comparación de ofertas | Cargas de camiones de hormigón (con alerta de carga parcial), recuento de barras de acero de 12 m, tableros de contrachapado y equitación de ofertas de 3 proveedores |
+
+El flujo de datos central previsto es:
 
 ```text
 Measured Drawings / Takeoff Data
-            │
-            ▼
+            |
+            v
     02_Qty_Input
-            │
-      ┌─────┴─────┐
-      ▼           ▼
-03_Reinforcement  04_BOQ_Summary
-      │           │
-      └─────┬─────┘
-            ▼
+            |
+      +-----+-----+
+      v           v
+03_Reinforcement  04_BOQ_Summary  ---> [Pro Suite: 07 to 11 Commercial Modules]
+      |           |
+      +-----+-----+
+            v
     05_Cost_Dashboard
-            │
-            ▼
+            |
+            v
       06_Validation
 
 01_Parameters
-      │
-      └──────► shared assumptions and rates
+      |
+      +------> shared assumptions and rates
 ```
 
-La especificación de origen define `02_Qty_Input` como la hoja principal de entrada manual, con las columnas `A:K` destinadas a identificadores de elementos, referencias de planos, categorías, dimensiones, cantidades y parámetros de refuerzo. Los campos calculados ocupan `L:P`.
+La especificación de origen define `02_Qty_Input` como la hoja manual principal de entrada, con las columnas `A:K` utilizadas para identificadores de elementos, referencias de planos, categorías, dimensiones, cantidades y parámetros del acero de refuerzo. Los campos calculados ocupan `L:P`.
 
-El motor de refuerzo está basado en fórmulas y filtra únicamente los elementos que contienen parámetros de refuerzo. Su salida incluye la referencia del elemento, la categoría, el diámetro de barra, la longitud de corte, el número total de barras, los metros lineales totales, el peso unitario teórico, el peso neto y el peso incluyendo desperdicio.
+El motor del acero de refuerzo está basado en fórmulas y filtra únicamente los elementos que contienen parámetros de armado. Su salida incluye la referencia del elemento, la categoría, el diámetro de la barra, la longitud de corte, el número total de barras, los metros lineales totales, el peso unitario teórico, el peso neto y el peso con desperdicio incluido.
 
-La capa de BOQ agrega seis partidas de estimación predefinidas que cubren movimiento de tierras, concreto de pilotes, concreto de cimentación estructural, encofrado, refuerzo de $\ge 16\text{ mm}$ y refuerzo por debajo de $16\text{ mm}$.
-
----
+La capa del BOQ agrega seis partidas de estimación predefinidas que cubren la excavación, el hormigón de pilotes, el hormigón estructural de cimentación, el encofrado, el armado de `>=16mm` y el armado inferior a `16mm`.
 
 ### Tres trampas que atrapan incluso a estimadores experimentados
 
-#### Trampa 1 — Levantamiento correcto, total comercial equivocado
-
-1. **Decisión:** Se prepara un precio de licitación a partir de las cantidades de cimentación medidas.
-2. **Defecto oculto:** Los valores de cantidades y los precios comerciales viven en tablas separadas copiadas manualmente.
-3. **Impacto:** Una revisión de precios deja parte de la estimación usando un supuesto antiguo, haciendo que la oferta parezca falsamente competitiva.
-4. **Enfoque corregido:** Mantener los precios principales de forma centralizada en `01_Parameters` y calcular los importes del BOQ dinámicamente a partir de los totales vigentes.
+#### Trampa 1 — Medición correcta, total comercial incorrecto
+1. **Se tomó una decisión:** se prepara un precio de licitación a partir de las cantidades medidas de cimentación.
+2. **El defecto oculto:** los valores de cantidad y las tarifas comerciales se mantienen en tablas separadas copiadas manualmente.
+3. **Cómo cambia el defecto la recomendación:** una revisión de tarifas puede dejar parte de la estimación usando una suposición antigua, haciendo que la oferta parezca más competitiva de lo que realmente es.
+4. **Por qué el razonamiento es incorrecto:** el resultado comercial ya no es una función fiable de las suposiciones actuales del proyecto.
+5. **Enfoque corregido:** mantener las tarifas centrales de forma centralizada y calcular los importes del BOQ a partir de los totales de cantidad actuales.
+6. **Resultado corregido de la decisión:** un cambio de tarifa se propaga a los valores del BOQ afectados, permitiendo al estimador revisar la posición resultante de la oferta desde una única cadena de cálculo.
 
 <details>
 <summary>Referencia de fórmulas</summary>
 
+El importe del BOQ sigue la relación básica:
+
 ```excel
 =Quantity*Unit_Rate
+```
+
+A continuación, el total se concilia como:
+
+```excel
 =SUM(F5:F10)
 ```
 
 </details>
 
-#### Trampa 2 — El tonelaje de armadura parece plausible pero está desconectado
-
-1. **Decisión:** La compra de acero se ordena a partir de un resumen de armadura preparado por separado.
-2. **Defecto oculto:** El resumen de acero no está directamente vinculado a las dimensiones por elemento, los tamaños de barra, las cantidades y las longitudes de corte.
-3. **Impacto:** Una revisión en el número de elementos o en la geometría cambia la demanda real de acero mientras la compra permanece desactualizada.
-4. **Enfoque corregido:** Derivar todos los registros de refuerzo directamente de `02_Qty_Input`, calcular los metros lineales y convertirlos a peso teórico con margen de desperdicio.
+#### Trampa 2 — El tonelaje del acero parece plausible, pero está desconectado
+1. **Se tomó una decisión:** la compra de acero se basa en un total de armado preparado por separado.
+2. **El defecto oculto:** el resumen del acero no está vinculado directamente a las dimensiones de los elementos, los tamaños de barra, las cantidades y las longitudes de corte calculadas.
+3. **Cómo cambia el defecto la recomendación:** un cambio en el número o la geometría de los elementos puede modificar el armado requerido mientras el número de compra permanece sin cambios.
+4. **Por qué el razonamiento es incorrecto:** un total plausible no basta si su origen no puede rastrearse hasta la entrada estructural actual.
+5. **Enfoque corregido:** derivar los registros de armado de la misma tabla de entrada de elementos y calcular los metros lineales totales antes de convertirlos en peso teórico.
+6. **Resultado corregido de la decisión:** la estimación del armado evoluciona con los datos de los elementos subyacentes y puede conciliarse con el recuento de elementos de origen.
 
 <details>
 <summary>Referencia de fórmulas</summary>
 
-El peso unitario teórico sigue $W = \text{den} \cdot d^2$, convertido a toneladas métricas con margen de desperdicio:
+La implementación utiliza la relación teórica del armado:
+
+```excel
+W = den * d^2
+```
+
+y convierte el valor resultante en kilogramos a toneladas después de aplicar la holgura de desperdicio configurada:
 
 ```excel
 =(tot_m*(den*dia*dia)*(1+waste))/1000
@@ -244,15 +323,18 @@ El peso unitario teórico sigue $W = \text{den} \cdot d^2$, convertido a tonelad
 
 </details>
 
-#### Trampa 3 — Un dato faltante se confunde con un resultado de bajo costo
-
-1. **Decisión:** Una estimación inusualmente baja se acepta como una oferta competitiva y aguda.
-2. **Defecto oculto:** Un elemento estructural tiene una cantidad positiva pero una profundidad/altura omitida o igual a cero.
-3. **Impacto:** La altura cero suprime el volumen en silencio—la matemática es válida, pero la oferta está fatalmente subestimada.
-4. **Enfoque corregido:** Ejecutar las verificaciones automáticas de validación de geometría y precios en `06_Validation` antes de aceptar cualquier total de licitación.
+#### Trampa 3 — Una entrada ausente se interpreta como un resultado de bajo coste
+1. **Se tomó una decisión:** la estimación parece inhabitualmente baja y se acepta como un número competitivo.
+2. **El defecto oculto:** un elemento estructural tiene una cantidad positiva pero una dimensión omitida o a cero.
+3. **Cómo cambia el defecto la recomendación:** la dimensión ausente puede suprimir la cantidad calculada y, por tanto, subestimar el valor comercial.
+4. **Por qué el razonamiento es incorrecto:** el modelo produce un resultado matemáticamente válido a partir de datos de construcción incompletos. La validez matemática no establece la validez de la estimación.
+5. **Enfoque corregido:** validar la geometría requerida y las entradas de precios antes de aceptar la estimación.
+6. **Resultado corregido de la decisión:** la estimación se revisa antes de convertirse en un compromiso de oferta o compra.
 
 <details>
 <summary>Referencia de fórmulas</summary>
+
+La capa de validación comprueba elementos que no son de excavación con un recuento positivo pero sin profundidad/altura:
 
 ```excel
 =IF(
@@ -268,38 +350,46 @@ El peso unitario teórico sigue $W = \text{den} \cdot d^2$, convertido a tonelad
 
 </details>
 
----
-
 ### Escenario de ejemplo
 
-Considere una estimación de cimentación que contiene pilotes, encajes de pilote, vigas de cimentación, columnas cortas y excavación:
+Considere una estimación de cimentación que contenga pilotes, zapatas de pilotes, vigas de cimentación, pilares cortos y excavación.
 
-| Entrada                     |           Ejemplo |
-| --------------------------- | ----------------: |
-| Diámetro del pilote         |            0.60 m |
-| Profundidad del pilote      |           18.00 m |
-| Cantidad de pilotes         |                24 |
-| Longitud del encaje de pilote |            2.40 m |
-| Ancho del encaje de pilote  |            2.40 m |
-| Profundidad del encaje de pilote |            0.80 m |
-| Cantidad de encajes de pilote |                 6 |
-| Diámetro del refuerzo principal |             20 mm |
-| Cantidad del refuerzo principal | 16 barras / elemento |
+El flujo de trabajo comienza con entradas a nivel de elemento como:
 
-La capa de entrada calcula el volumen específico de la geometría de cada elemento: los elementos circulares usan el volumen basado en el diámetro ($\pi (d/2)^2 h$), los elementos rectangulares usan $\text{Length} \times \text{Width} \times \text{Depth}$, y el movimiento de tierras aplica el factor de esponjamiento configurado por separado. El motor de refuerzo filtra los elementos armados, deriva el número total de barras y las longitudes de corte, y convierte los metros lineales en toneladas incluyendo desperdicio. Estas cantidades fluyen directamente a `04_BOQ_Summary` y `05_Cost_Dashboard`, confirmando no solo *"¿Cuál es el total?"* sino *"¿Están la geometría, la intensidad de armadura ($kg/m^3$), los precios unitarios y los totales del BOQ internamente consistentes y trazables?"*
+| Entrada | Ejemplo |
+| :--- | :---: |
+| Diámetro del pilote | 0.60 m |
+| Profundidad del pilote | 18.00 m |
+| Cantidad de pilotes | 24 |
+| Longitud de la zapata del pilote | 2.40 m |
+| Anchura de la zapata del pilote | 2.40 m |
+| Profundidad de la zapata del pilote | 0.80 m |
+| Cantidad de zapatas de pilotes | 6 |
+| Diámetro del armado principal | 20 mm |
+| Cantidad del armado principal | 16 barras / elemento |
 
----
+La capa de entrada calcula la cantidad específica de geometría para cada elemento. Los elementos circulares utilizan el cálculo basado en el diámetro, mientras que los rectangulares usan $\text{Length} \times \text{Width} \times \text{Depth}$. La excavación recibe el factor de excavación configurado por separado de las cantidades de los elementos estructurales.
+
+A continuación, el motor del acero filtra los elementos con información de armado y deriva el número total de barras de la cantidad del elemento y del recuento de armado especificado. La longitud de corte se ajusta según la categoría del elemento, y los metros lineales totales se convierten en peso teórico usando la constante de diámetro configurada y la holgura de desperdicio.
+
+Las cantidades resultantes alimentan el BOQ. Las cantidades de hormigón, encofrado, excavación y acero se multiplican por sus tarifas configuradas para producir los importes por partida y el coste total estimado.
+
+La capa de gestión muestra entonces el resultado comercial a través de un conjunto más reducido de indicadores: coste total, volumen de hormigón, tonelaje del acero, cantidad de excavación e intensidad del armado por metro cúbico de hormigón estructural.
+
+La decisión final no es simplemente **«¿Cuál es el total?»**
+
+Es: **«¿Forman la cantidad, el requisito de armado, la suposición de precios y el total comercial una estimación trazable e internamente coherente?»**
 
 ### Referencia de fórmulas
 
 <details>
 <summary>Geometría de elementos</summary>
 
-Para los elementos circulares, el volumen se calcula a partir del diámetro y la altura/profundidad; los elementos rectangulares recurren a $\text{Length} \times \text{Width} \times \text{Height}$:
+Para elementos circulares, la implementación calcula el volumen a partir del diámetro y la altura/profundidad:
 
 ```excel
 =LET(
-    len, D5:INDEX(D:D, COUNTA(A:A)),
+    len, A5:INDEX(D:D, COUNTA(A:A)),
     wid, E5:INDEX(E:E, COUNTA(A:A)),
     hgt, F5:INDEX(F:F, COUNTA(A:A)),
     dia, G5:INDEX(G:G, COUNTA(A:A)),
@@ -307,10 +397,14 @@ Para los elementos circulares, el volumen se calcula a partir del diámetro y la
 )
 ```
 
+Para elementos rectangulares, el cálculo recurre a $\text{Length} \times \text{Width} \times \text{Height}$.
+
 </details>
 
 <details>
-<summary>Cantidad de movimiento de tierras</summary>
+<summary>Cantidad de excavación</summary>
+
+La excavación recibe el factor configurado de `01_Parameters`:
 
 ```excel
 =LET(
@@ -328,7 +422,9 @@ Para los elementos circulares, el volumen se calcula a partir del diámetro y la
 </details>
 
 <details>
-<summary>Cálculo de encofrado</summary>
+<summary>Cálculo del encofrado</summary>
+
+La cantidad de encofrado se determina a partir de la categoría del elemento:
 
 ```excel
 =LET(
@@ -352,9 +448,9 @@ Para los elementos circulares, el volumen se calcula a partir del diámetro y la
 </details>
 
 <details>
-<summary>Peso del refuerzo</summary>
+<summary>Peso del acero de refuerzo</summary>
 
-La tabla de parámetros define la constante de peso teórico como `0.006165` y el margen de desperdicio de refuerzo predeterminado como `3.0%`:
+El motor del acero calcula el peso total usando la constante configurada de peso teórico y la holgura de desperdicio:
 
 ```excel
 =LET(
@@ -366,23 +462,45 @@ La tabla de parámetros define la constante de peso teórico como `0.006165` y e
 )
 ```
 
+La tabla de parámetros define la constante de peso teórico como `0.006165` y la holgura de desperdicio predeterminada del armado como `3.0%`.
+
 </details>
 
 <details>
 <summary>Agregación del BOQ</summary>
 
+El BOQ utiliza agregaciones basadas en categorías como:
+
 ```excel
-=SUMIFS('02_Qty_Input'!M:M, '02_Qty_Input'!C:C, "Earthwork")
-=SUMIFS('03_Reinforcement_Engine'!I:I, '03_Reinforcement_Engine'!C:C, ">=16")
+=SUMIFS(
+    '02_Qty_Input'!M:M,
+    '02_Qty_Input'!C:C,
+    "Earthwork"
+)
+```
+
+y agregaciones basadas en el diámetro del armado como:
+
+```excel
+=SUMIFS(
+    '03_Reinforcement_Engine'!I:I,
+    '03_Reinforcement_Engine'!C:C,
+    ">=16"
+)
+```
+
+El total final del BOQ es:
+
+```excel
 =SUM(F5:F10)
 ```
 
 </details>
 
 <details>
-<summary>Indicadores del panel de costos</summary>
+<summary>Indicadores del panel de costes</summary>
 
-Intensidad de refuerzo expresada como $kg$ de acero por $m^3$ de concreto estructural:
+El indicador de intensidad del acero se calcula como:
 
 ```excel
 =LET(
@@ -394,50 +512,22 @@ Intensidad de refuerzo expresada como $kg$ de acero por $m^3$ de concreto estruc
 
 </details>
 
----
-
 ### Reglas de validación
 
-| Campo / comprobación   | Regla                                                                                          | Comportamiento ante error             |
-| ----------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------- |
-| Integridad geométrica   | Los elementos que no son de movimiento de tierras con cantidad positiva deben tener altura/profundidad positiva. | `FAIL`                                |
-| Validez del precio unitario | Los precios configurados de concreto, excavación, encofrado y refuerzo deben ser mayores que cero. | `WARNING`                             |
-| Alineación del refuerzo | Las filas de refuerzo generadas deben alinearse con los elementos de entrada que contienen datos de refuerzo. | `MISMATCH`                            |
-| Conciliación del BOQ    | El total del BOQ debe ser igual a la suma de cantidad por precio unitario de las partidas tras el redondeo. | `ERR`                                 |
-| Integridad de matrices dinámicas | Los rangos de desbordamiento de fórmulas deben permanecer libres de valores introducidos manualmente o de celdas combinadas. | `#SPILL!` requiere limpiar el área de entrada |
+| Campo / comprobación | Regla | Comportamiento ante el error |
+| :--- | :--- | :--- |
+| Integridad de la geometría | Los elementos que no sean de excavación con un recuento positivo deben tener una altura/profundidad positiva. | `FAIL` |
+| Validez del precio unitario | Las tarifas configuradas de hormigón, excavación, encofrado y acero deben ser mayores que cero. | `WARNING` |
+| Alineación del armado | Las filas de armado generadas deben alinearse con los elementos de entrada que contienen datos de armado. | `MISMATCH` |
+| Conciliación del BOQ | El total del BOQ debe ser igual a la suma de la cantidad de cada partida multiplicada por su precio unitario tras el redondeo. | `ERR` |
+| Integridad de las matrices dinámicas | Los rangos de desbordamiento de las fórmulas deben permanecer libres de valores introducidos manualmente o de celdas combinadas. | `#SPILL!` requiere limpiar el área de entrada |
 
 </details>
 
 ---
 
-## Otras herramientas de esta serie
-
-Explore más kits de herramientas de decisión en Excel, ligeros y listos para usar, de **[Theseus Workshop](https://theseusworkshop.com/)**:
-
-- 🎁 **[Plantilla mensual de Excel para CVR y devengos de construcción (Gratis · \$0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Empiece aquí gratis:* Concilie el valor certificado, los devengos de obra no facturados, el riesgo de variaciones y las previsiones de utilidad de la estimación al completar (EAC) a fin de mes.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Estandarice la estimación de licitaciones de construcción de todo el proyecto y transforme las ofertas completadas en bibliotecas de costos reutilizables.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Integre presupuestos por código de costo, órdenes de cambio, facturación por avance del programa de valores (SOV), retenciones y flujo de caja continuo en un único marco de control de proyecto individual.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Compare las estimaciones de construcción con los costos reales durante toda la ejecución del proyecto usando formatos estándar AIA.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — Estime los costos de construcción residencial a partir de levantamientos y precios del BOQ, controlando al mismo tiempo los presupuestos aprobados frente al gasto real.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Estime la excavación de túneles por perforación y voladura, el sostenimiento, el equipo y la mano de obra en un BOQ completo.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Compare fuentes de energía industrial sobre una base de costo total de propiedad (TCO) de energía útil real durante el ciclo de vida.
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Aplique las normas de cálculo de ejes DIN 743 a las decisiones de diseño de ingeniería.
-
----
-
-## Preguntas, comentarios y actualizaciones del producto
-
-Este kit de herramientas de levantamiento de cimentaciones está diseñado en torno a la medición práctica de subestructuras, las cantidades de concreto y encofrado, la programación de refuerzo y los flujos de trabajo de valorización del BOQ. Use los canales siguientes para mantener separados los reportes de errores técnicos de las preguntas de flujo de trabajo y las ideas de producto:
-
-- **Preguntas y encaje del flujo de trabajo:** [Consulte sobre entradas de zapatas, pilotes, losas o vigas; volúmenes de concreto; encofrado; BBS de armadura; o salidas del BOQ valorizado](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideas y mejoras:** [Sugiera elementos estructurales adicionales, reglas de medición, programas de refuerzo, verificaciones de validación o informes de costos](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Reportar un problema técnico:** [Abra el formulario de reporte de errores del QTO de cimentaciones](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
-- **Actualizaciones del producto:** [Siga las notas de mantenimiento y mejoras](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-Al describir un problema, mencione el tipo de elemento, la hoja de cálculo, las dimensiones de entrada, el tamaño o la cantidad de barra afectada y el resultado esperado frente al obtenido. Use dimensiones y precios sintéticos. No suba planos de clientes, licitaciones en curso, archivos de diseño estructural, programas de refuerzo que contengan detalles confidenciales del proyecto ni cotizaciones de proveedores.
-
 ## Licencia
 
-Este proyecto se publica bajo la **Apache License 2.0**.
+La documentación abierta y la referencia del marco central de este repositorio se publican bajo la **Apache License 2.0**.
 
-Consulte el archivo [`LICENSE`](LICENSE) para ver los términos completos de la licencia.
+Consulte el archivo [`LICENSE`](LICENSE) para conocer los términos completos de la licencia.
