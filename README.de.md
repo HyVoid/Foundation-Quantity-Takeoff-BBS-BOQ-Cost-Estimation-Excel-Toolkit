@@ -1,242 +1,321 @@
 [ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
 
-# Excel-Vorlage für Bau-Gründungs-Mengenermittlung (QTO), Bewehrungs-BBS & Leistungsverzeichnis (BOQ) (kostenloser Web-Rechner) — Betonvolumen, Schalung & Kostenschätzer
+# Construction Foundation Quantity Takeoff (QTO) & BOQ Excel Template: Automated Rebar Bar Bending Schedule (BBS), Concrete Volume & Cost Estimator
 
-[![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
-![Excel Workbook: One-Time Purchase](https://img.shields.io/badge/Excel%20Workbook-One--Time%20Purchase-1E3A8A.svg)
-![Interactive Demo: Free Web Calculator](https://img.shields.io/badge/Web%20Calculator-Free%20in%20Browser-217346.svg)
-![Guarantee: 30-Day Money-Back](https://img.shields.io/badge/Guarantee-30--Day%20Money--Back-D97706.svg)
+<img width="1049" height="790" alt="Übersicht der Excel-Vorlage für Mengenermittlung (QTO) und Leistungsverzeichnis (BOQ) von Bau-Fundamenten" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
 
-<img width="1049" height="790" alt="Construction Foundation Quantity Takeoff QTO, Rebar BBS and BOQ Excel Template Overview" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
+[![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
+[![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#quick-start-tutorial-produce-a-pro-grade-foundation-estimate-in-4-steps)
+[![Tool Type](https://img.shields.io/badge/Tool-Construction%20Estimation%20Software-orange.svg)](#what-it-helps-you-track-substructure-takeoff-pain-points--automated-excel-solutions)
+[![Editions](https://img.shields.io/badge/Editions-Free%20Base%20%2B%20Pro%20Suite-brightgreen.svg)](#choose-your-edition-free-base-workbook-vs-pro-commercial-suite)
 
-**Verlieren Sie keine Ausschreibungen für den Unterbau mehr durch manuelle Aufmaß-Tippfehler, isolierte Bewehrungsblätter und versteckte Fehler im Beton-/Stahl-Kennwertverhältnis.** Diese sofort einsetzbare **Excel-Arbeitsmappe mit 6 Registerkarten für Gründungs-Mengenermittlung (QTO), Biegeformliste (BBS) & BOQ-Kostenschätzung** (gekoppelt mit einem **kostenlosen Online-Browser-Rechner**) wandelt rohe Abmessungen von Fundamenten, Pfählen, Pfahlköpfen, Gründungsbalken, Stützen und Gräben direkt in präzise **Betonvolumina ($m^3$), Schalungsflächen ($m^2$), Erdarbeiten-Mengen, nach Durchmesser sortierte Bewehrungstonnagen, Prüfungen der Bewehrungsintensität ($kg/m^3$) und bepreiste Leistungsverzeichnisse (BOQ)** um — ohne manuelles Ziehen von Formeln, ohne VBA-Makros und ohne teure Software-Abos für Bauaufmaß.
+**Eine sofort einsatzbereite Excel-Vorlage (`.xlsx`) zur Berechnung von Bau-Fundamenten und zur Kostenschätzung**, entwickelt für kleine Bauunternehmen, junior Mengenermittler (Quantity Surveyors), Bauleiter und praxisnahe Bauherren, die professionelle kaufmännische Genauigkeit möchten, ohne Tausende von Dollars für schwergewichtige Kalkulationssoftware zu bezahlen.
 
-> ### In Minuten loslegen
->
-> - 📥 **Holen Sie sich die vollständige Offline-Excel-Arbeitsmappe für Aufmaß & BBS mit 6 Registerkarten (Einmalkauf · 30-tägige bedingungslose Geld-zurück-Garantie):** [**Die vollständige Excel-Vorlage für Gründungs-QTO, BBS & BOQ (.xlsx) auf Theseus Workshop herunterladen**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README) — ungeschütztes lokales `.xlsx`-System mit eingebettetem SOP-Workflow, selbstaktualisierenden dynamischen Formeln, Bewehrungs-BBS-Engine und Validierungsprüfungen vor der Angebotsabgabe. Unbegrenzt projektübergreifend wiederverwendbar, 100 % Offline-Datenschutz, keine wiederkehrenden SaaS-Gebühren.
-> - 🌐 **Testen Sie die Aufmaß-Mathematik zuerst live (100 % kostenloser Browser-Rechner · keine Registrierung):** [**Den kostenlosen webbasierten Gründungs-QTO- & Betonbewehrungs-Rechner starten**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/) und einen sofortigen Unterbau-Check direkt in Ihrem Browser durchführen.
-> - 🎁 **Neu bei Theseus Workshop und möchten Sie zuerst eine Offline-Excel-Datei für \$0 testen?** Holen Sie sich unsere [**Kostenlose monatliche Bau-CVR- & Accruals-Excel-Vorlage (\$0+ Pay What You Want)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink), um unsere sofort einsetzbare Excel-Qualität offline zu testen, bevor Sie Ihren Unterbau-Aufmaß-Workflow aufrüsten.
-
----
-
-## Wie dieses Gründungs-QTO- & BBS-Toolkit in Ihren gesamten kaufmännischen Workflow passt
-
-Wenn Sie unsere **kostenlose monatliche CVR- & Accruals-Vorlage** bereits heruntergeladen haben, wissen Sie, wie schnell ein zu niedrig bepreistes Beton- oder Bewehrungspaket die Projektmarge auf der Baustelle ruinieren kann. **Unterbau-Verluste beginnen fast immer bei der Zeichnungs-Mengenermittlung** — wenn manuelles erneute Eintippen zwischen Geometrie, Bewehrungsblättern und BOQ-Preisbildung einen Mengenfehler von 5 %–10 % verbirgt.
-
-So fügt sich diese Arbeitsmappe in die übrige **Theseus Workshop**-Bau-Suite ein:
-
-| Kaufmännische Phase | Toolkit in der Theseus Workshop-Suite | Der teure Fehler, den es beseitigt |
-|---|---|---|
-| **Phase 1A — Zeichnungs-Aufmaß & Bewehrungs-Detailplanung** | **Diese Arbeitsmappe: Gründungs-QTO-, BBS- & BOQ-Kalkulator** (*Einmalkauf*) | Beseitigt manuelle Übertragung zwischen Fundament-/Pfahlabmessungen, Beton-/Schalungsvolumina, Bewehrungs-Biegeformlisten (BBS) und Unterbau-BOQ-Preisbildung |
-| **Phase 1B — Ausschreibungspreisbildung für das Gesamtprojekt** | [Construction Estimating & BOQ Pricing Workbench](https://github.com/HyVoid/construction-estimating) (*Einmalkauf*) | Normalisiert vollständige Mehr-Gewerke-Kunden-BOQs in wiederverwendbare Kostengruppen, Produktivitätsfaktoren und Procore-fähige Budgets |
-| **Phase 2 — Laufende Projektabwicklung** | [Construction Project Management & Cash Flow Workbook](https://github.com/HyVoid/construction-project-management-excel) (*Einmalkauf*) | Steuert wöchentliche Kostenarten-Budgets, genehmigte Nachträge, SOV-Fortschrittsrechnungen, Einbehalthalterungen und rollierenden Cashflow |
-| **Phase 3 — Monatsabschluss-Gewinnprüfung** | [Monthly Construction CVR & Accruals Template](https://github.com/HyVoid/construction-cvr-accruals-excel-template) (**Kostenlos · \$0+ PWYW**) | Gleicht Buchgewinn gegen nicht fakturierte Baustellen-Accruals, Nachtragsrisiken und Margenabweichungen der geschätzten Endkosten (EAC) zum Monatsende ab |
-
----
-
-## Was sie erfasst & automatisiert: Schmerzpunkte der Unterbau-Mengenermittlung mit Sofort-Kontrollen verknüpft
+Wandeln Sie rohe Abmessungen von Einzelfundamenten, Pfählen, Pfahlkopfplatten, Gründungsbalken, Stützen und Aushub sofort in präzise **Betonvolumina ($m^3$), Aushubmengen, Schalungsflächen ($m^2$), automatisierte Bewehrungsstahl-Listen (BBS) für die Bewehrungstonnage und bepreiste Leistungsverzeichnisse (BOQ)** um – **ohne manuelles Ziehen von Formeln, ohne VBA-Makros und ohne Einarbeitungszeit in Enterprise-Software**.
 
 <p align="center">
-  <img width="1381" height="827" alt="Construction Foundation Quantity Takeoff QTO and BOQ Cost Estimation Excel Template Dashboard showing concrete volume and rebar weight calculations" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
+  <img width="1381" height="827" alt="Dashboard der Excel-Vorlage für Bau-Fundament-Mengenermittlung (QTO), BOQ und Kostenschätzung mit Berechnung von Betonvolumen und Bewehrungsstahlgewicht" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
 </p>
 
-| Häufiger Schmerzpunkt der Unterbau-Kalkulation | Häufig erfasste Kennzahl | Was diese automatisierte Excel-Vorlage für Sie berechnet |
+> ### Zwei Editionen auf einer Seite – Kostenlos starten (`$0`) oder auf das vollständige Pro-Angebotspaket upgraden
+>
+> * **Kostenlose Edition (`$0` – vollständige Kern-Mengenermittlungs-Engine, Arbeitsblätter `01`–`06`):** Keine gesperrte Testversion und keine abgespeckte Teaser-Version. Erhalten Sie die vollständige, ungesperrte `.xlsx`-Fundament-QTO, die automatische Bewehrungs-BBS, die BOQ mit Direktkosten und die Arbeitsmappe zur Vorangebotsprüfung – einschließlich laufender Wartungs-Updates – vollständig kostenlos.
+> * **Pro Commercial Suite (Einmaliges Upgrade, Arbeitsblätter `01`–`11`):** Baut auf exakt derselben Fundament-Engine auf und ergänzt 5 kaufmännische Entscheidungsmodule – **Intelligenter Angebotsaufschlag & Marge-Stresstest, Wächter für versteckte Gründungskosten, Generator für kundenfertige PDF-Angebote, Engine für Zeichnungsrevisionen / Nachtragsforderungen und Baustellenbeschaffung & Angebotsvergleich von 3 Lieferanten**.
+>
+> * [🌐 **Sofortigen Browser-Rechner ausprobieren** *(Testen Sie die Kernberechnungslogik live – ohne Anmeldung und ohne Download)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
+> * [📥 **Offline Excel-Arbeitsmappe herunterladen (.xlsx) – Kostenlose Edition (`$0`) oder Pro Commercial Suite wählen**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+
+---
+
+## Warum wir das entwickelt haben: Professionelle Ergebnisse ohne aufgeblähte Softwarekosten
+
+Wenn Sie ein kleines Bauunternehmen leiten, Angebote nebenberuflich kalkulieren oder sich gerade an kaufmännische Projektentscheidungen herantasten, stecken Sie meist zwischen zwei schlechten Optionen fest:
+
+1. **Zu viel für Enterprise-Kalkulationspakete bezahlen (`$1,500`–`$5,000+`/Jahr):** Vollgestopft mit komplexen ERP-Funktionen, die Sie nie nutzen, und mit Wochen von Schulungen allein dafür, dass Sie ein einfaches Fundamentpaket bepreisen können.
+2. **Zerbrechliche Tabellen aus dem Handgelenk zusammenfügen:** In der Angebotssaison Mitternachts Zahlen zwischen getrennten Registerkarten hin- und herkopieren – in der Hoffnung, dass ein kaputter `SUM`-Bereich oder ein vergessener Bewehrungsfaktor nicht Ihre Gewinnspanne auffrisst.
+
+**Sie sollten nicht für Softwarekomplexität bezahlen müssen, die Sie nicht brauchen, noch Ihren Cashflow an unordentliche Tabellen riskieren.** Dieses Toolkit kodiert erfahrene mengenermittlerische Regeln in einen sauberen, sofort einsatzbereiten Microsoft-Excel-Workflow, damit Sie rohe Zeichnungsmaße in wenigen Minuten in nachvollziehbare, kundenfertige Angebote verwandeln können.
+
+---
+
+## Was es Ihnen hilft zu verfolgen: Schmerzpunkte der Unterbau-Mengenermittlung & automatisierte Excel-Lösungen
+
+| Häufiger Schmerzpunkt bei der Kalkulation | Häufig verfolgte Kennzahl | Automatisierte Excel-Vorlagen-Lösung |
 | :--- | :--- | :--- |
-| **Fragmentierte Gründungs- & Fundament-Tabellen** | **Mengen der Unterbau-Elemente** *(Pfähle, Pfahlköpfe, Einzelfundamente, Gründungsbalken, Stützen, Grabenaushub)* | Zentralisiert alle **Aufmaße des Ingenieurbau-Unterbaus** in einer einheitlichen Eingabetabelle und ersetzt separate manuelle Blätter für jeden Elementtyp. |
-| **Fehlende Verbindung zwischen Zeichnungen & Volumenmathematik** | **Betonvolumen ($m^3$), Schalungsfläche ($m^2$) & Erdbau-Aushub/Auftrag** | Verknüpft rohe geometrische Aufmaßabmessungen aus **PlanSwift, Bluebeam Revu, AutoCAD oder PDF-Zeichnungen** direkt mit Volumen-, Schalungs- und Bodenauflockerungsformeln. |
-| **Langsame, fehleranfällige Bewehrungs-Detailplanung** | **Bewehrungsgewicht-Rechner & Biegeformliste (BBS) je Stabgröße** | Erzeugt automatisch **Zuschnittlängen, Gesamtstabanzahlen, Laufmeter, theoretisches Bewehrungsgewicht ($kg$ / Tonnen) und Verschnittzuschläge**, gruppiert nach Stabdurchmesser. |
-| **Manuelle Kopier- und Einfügefehler bei der BOQ-Preisbildung** | **Bepreistes Leistungsverzeichnis (BOQ) & Kostenaufschlüsselung** | Überführt berechnete Erdarbeiten-, Beton-, Schalungs- und Bewehrungssummen direkt in ein standardisiertes **kaufmännisches BOQ** und multipliziert Mengen automatisch mit aktuellen Einheitspreisen. |
-| **Blindes Bieten ohne Prüfung der Materialkennwerte** | **Bewehrungsintensität ($kg/m^3$) & Kostenstruktur-KPIs** | Berechnet in Echtzeit die **Stahldichte je Kubikmeter Beton ($kg/m^3$)**, sodass Einsteiger und Geschäftsführer Unterkalkulationen oder Einheiten-Tippfehler sofort erkennen. |
-| **Stille Eingabefehler, die Ausschreibungsmargen ruinieren** | **Fehlererkennung vor Angebotsabgabe & Prüfmarkierungen** | Führt automatische **Validierungsprüfungen** (`PASS / FAIL / WARNING / MISMATCH`) durch, um fehlende Fundamenttiefen, Null-Einheitspreise oder nicht verknüpfte BOQ-Zeilen vor der Abgabe zu kennzeichnen. |
+| **Verstreute Fundament- und Einzelfundament-Berechnungen** | **Mengen der Gründungsbauteile** *(Pfähle, Pfahlkopfplatten, Einzelfundamente, Gründungsbalken, Stützen, Grabenaushub)* | Zentralisiert alle **Mengenermittlungs-Maße des zivilen Unterbaus** in einer strukturierten Eingabetabelle – kein Jonglieren mit getrennten Blättern für runde Pfähle und rechteckige Fundamente mehr. |
+| **Trennung zwischen Zeichnungsmaßen und Volumina** | **Betonvolumen ($m^3$), Schalungsfläche ($m^2$) & Aushubvolumen** | Wandelt rohe Maße aus **PlanSwift, Bluebeam Revu, AutoCAD oder PDF-Zeichnungen** automatisch in Betonvolumen, Kontakt-Schalungsflächen und aufgelockerte Erdarbeitsmengen um. |
+| **Mühsame, fehleranfällige Bewehrungsdetails** | **Bewehrungsgewichtsrechner & Bewehrungsstahl-Liste (BBS) nach Durchmesser** | Erzeugt automatisch **Stablängen, Stückzahlen, laufende Meter, theoretisches Bewehrungsgewicht ($kg$ / Tonnen) und Verschnittzulagen**, gruppiert nach Stabdurchmesser (`<16mm` gegenüber `>=16mm`). |
+| **Kopierfehler bei der Angebotspreisstellung** | **Bepreistes Leistungsverzeichnis (BOQ) & Kostenstruktur** | Verknüpft berechnete Erdarbeits-, Beton-, Schalungs- und Bewehrungssummen direkt mit einem standardisierten **kaufmännischen BOQ-Schema** und multipliziert Mengen automatisch mit lokalen Einheitspreisen. |
+| **Blindes Bieten ohne Plausibilitätsprüfung** | **Bewehrungsintensität ($kg/m^3$) & Kostenmix-KPIs** | Berechnet in Echtzeit das **Verhältnis von Stahl zu Beton ($kg/m^3$)** und die Kostenanteile je Gewerk – und gibt Anfängern genau jenes Diagnoseradar, das erfahrene Kalkulatoren nutzen, um tödliche Angebotsfehler zu erkennen. |
+| **Stille Eingabefehler, die Gewinnmargen ruinieren** | **Vor-Angebots-Fehlererkennung & Formel-Audit-Flags** | Führt automatische **Plausibilitätsprüfungen** (`PASS` / `FAIL` / `WARNING`) durch, um fehlende Tiefen, Nullpreise, unverknüpfte Bewehrungszeilen oder BOQ-Abgleichabweichungen zu melden, bevor Sie ein Angebot versenden. |
 
 ---
 
-## Tabellen-Vorschau
+## Die Branchenlogik hinter präzisen Fundamentangeboten: 4 blinde Flecken für Anfänger (und wie Profis sie vermeiden)
 
-Möchten Sie alle 6 Registerkarten, die Bewehrungs-BBS-Engine und das Kosten-Dashboard vor dem Download prüfen? Sehen Sie sich die Arbeitsmappe direkt in Google Sheets an:
+Bei der Kalkulation von Fundamenten und Unterbauten verlieren Anfänger selten Geld, weil sie kein Bandmaß oder eine PDF-Zeichnung lesen können. Sie verlieren Geld, weil **die baukalkulatorische Praxis strengen kaufmännischen Gesetzen folgt, die normale Tabellen nie durchsetzen**.
 
-**[Live-Tabellen-Vorschau auf Google Sheets ansehen](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+Diese vier Branchenprinzipien zu verstehen unterscheidet eine stressige Schätzung von einem sicheren, gewinnbringenden Angebot – und jedes einzelne ist direkt in die Architektur dieser Arbeitsmappe eingebaut:
 
-> **Hinweis zur Kompatibilität:** Die Google Sheets-Vorschau zeigt gelegentlich `#NAME?`-Warnungen aufgrund von Unterschieden bei dynamischen Matrixformeln zwischen Google Sheets und Microsoft Excel an. Dies sind reine Vorschau-Artefakte und treten in der heruntergeladenen `.xlsx`-Datei beim Öffnen in Microsoft Excel nicht auf.
+### Blinder Fleck #1: Mengenermittlung, Bewehrung und Preisstellung als drei getrennte Aufgaben behandeln
+* **Die Praxis in der Branche:** In informellen Arbeitsabläufen wird der Beton in einem Registerblatt berechnet, werden die Bewehrungsgewichte in einer zweiten Datei nachgeschlagen und die Summen manuell in ein drittes Angebotsblatt eingetippt. Branchenprüfungen zeigen immer wieder, dass das manuelle Neueingeben über Blätter hinweg eine **Mengen- oder Preisabweichung von 3% bis 8%** verursacht. Wenn die typischen Nettomargen kleiner Bauunternehmen zwischen **5% und 10%** liegen, kann eine einzige vergessene Revision oder ein fehlerhaftes Kopieren-Einfügen Ihren gesamten Gewinn zunichtemachen, bevor der Aushub überhaupt beginnt.
+* **Die Profi-Regel in diesem Tool:** Tippen Sie dieselbe Zahl niemals zweimal. Diese Arbeitsmappe folgt einer strengen **Single-Source-of-Truth-Pipeline**:
+  $$\text{Drawing Dimensions} \longrightarrow \text{Concrete / Formwork / Earthwork} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Audit}$$
+  Ändern Sie eine Fundamenttiefe oder einen Betonpreis nur einmal – jede nachgelagerte Tonnagetabelle und Angebotssumme aktualisiert sich sofort.
 
----
+### Blinder Fleck #2: Das Angebot nur anhand der endgültigen Dollarsumme beurteilen (Bewehrungsintensität $kg/m^3$ ignorieren)
+* **Die Praxis in der Branche:** Anfänger starren natürlich auf den Endpreis (`$85,400`) und fragen sich: *„Sieht das vernünftig aus?“* Erfahrene Mengenermittler bleiben dabei fast nie stehen. Stattdessen prüfen sie sofort die **Bewehrungsintensität ($kg$ Stahl pro $m^3$ Beton)**.
+  * Typische konstruktive Fundamentbauteile (wie Einzelfundamente, Pfahlkopfplatten und Gründungsbalken) liegen im Allgemeinen in vorhersehbaren Bereichen der Bewehrungsdichte (oft etwa **80 bis 130 $kg/m^3$**, abhängig von struktureller Last und Auslegung).
+  * Wenn ein Tippfehler bei der Stabzahl oder eine Verwechslung von Millimetern und Metern Ihre Schätzung auf **28 $kg/m^3$** senkt, gewinnen Sie zwar das Angebot – und verlieren beim Stahlkauf auf der Baustelle bares Geld. Schnellt der Wert auf **240 $kg/m^3$** hoch, ist Ihr Angebot überteuert und verliert automatisch.
+* **Die Profi-Regel in diesem Tool:** Das Arbeitsblatt `05_Cost_Dashboard` berechnet Ihre **gesamte Bewehrungsintensität ($kg/m^3$)** automatisch und gibt Ihnen einen sofortigen „Rauchmelder“, um Ihre Zahlen wie ein 15-jähriger Veteran zu prüfen.
 
-## Schnellstart-Anleitung: Automatisieren Sie Ihr Gründungs-Aufmaß & Angebot in 4 einfachen Schritten
+### Blinder Fleck #3: „Theoretische Zeichnungsgeometrie“ statt „realem Verbrauch auf der Baustelle“ anbieten
+* **Die Praxis in der Branche:** Zeichnungen zeigen die *Netto*-Geometrie, aber Sie bezahlen Lieferanten für die *tatsächlichen Mengen auf der Baustelle*:
+  1. **Verschnitt durch Schneiden und Überlappung der Bewehrung:** Stahlstäbe kommen in Standardlängen und benötigen Überlappungen, Haken und Reststücke. Je nach Detailierungsgrad werden üblicherweise **3% bis 10%** Verschnitt angesetzt.
+  2. **Auflockerung / Quellen des Aushubs:** Verdichteter Boden dehnt sich nach dem Ausheben um **15% bis 30%** aus. Transport und Entsorgung nur nach dem Netto-Grabenvolumen zu bepreisen unterschätzt die LKW-Ladungen und zehrt direkt am Cashflow.
+  3. **Schalungs-Kontaktflächen:** Nicht jedes Betonbauteil verwendet dieselbe Schalungslogik. Bohrpfähle und Erdarbeiten benötigen $0\ m^2$ Standardschalung; Pfahlkopfplatten und Stützen benötigen die Mantelfläche ($2(L+W) \times H$); Balken benötigen Seiten- und Unterseiten-Kontaktflächen.
+* **Die Profi-Regel in diesem Tool:** Zentrale Parameterzellen in `01_Parameters` lassen Sie Ihren lokalen Verschnittfaktor (vorkonfiguriert mit einem 3%-Baselinewert, jederzeit anpassbar) und den Erdarbeitsfaktor einmal festlegen, während kategoriegesteuerte Formeln automatisch die richtige Schalungsgeometrie für jedes Bauteil anwenden.
 
-Auch ohne fortgeschrittene Excel-Kenntnisse oder eine formale Ausbildung im Vermessungswesen enthält diese Arbeitsmappe einen **integrierten nummerierten SOP-Workflow**. Jede geometrische Regel, jeder Bewehrungs-BBS-Nachschlag und jede Validierungsprüfung ist bereits vorkonfiguriert — Sie fügen einfach Ihre Messwerte ein und lesen das sofortige kaufmännische Ergebnis ab:
-
-### Schritt 1: Lokale Materialpreise & Verschnittfaktoren festlegen (`01_Parameters`)
-Geben Sie Ihre Währung, Einheitspreise für **Transportbeton, Aushub, Schalung und Bewehrungsstahl** sowie Ihren üblichen **Verschnitt beim Bewehrungsschnitt (%)** und **Auflockerungsfaktor für Erdarbeiten** in einer zentralen Steuerungsregisterkarte ein.
-
-### Schritt 2: Rohabmessungen aus dem Gründungs-Aufmaß einfügen (`02_Qty_Input`)
-Kopieren und fügen Sie aufgemessene Abmessungen aus **Bluebeam, PlanSwift, CostX, AutoCAD oder manuellen PDF-Aufmaßen** in die übersichtlichen Eingabespalten (`A:K`) ein — Element-ID, Zeichnungsverweis, Kategorie (Pfahl, Pfahlkopf, Einzelfundament, Gründungsbalken, Stütze oder Erdarbeiten), Abmessungen, Anzahl sowie grundlegende Eingaben zu Bewehrungsdurchmesser/Stabanzahl.
-
-### Schritt 3: Automatisch erzeugte Betonvolumina, Bewehrungs-BBS & bepreistes BOQ prüfen (`03`–`05` Ausgabe-Registerkarten)
-Da alle dynamischen Matrixformeln vorkonfiguriert sind, **müssen Sie niemals Formeln über Zeilen nach unten ziehen oder defekte `VLOOKUP`-Bereiche reparieren**. Öffnen Sie `03_Reinforcement_Engine`, `04_BOQ_Summary` und `05_Cost_Dashboard`, um Ihre nach Durchmesser sortierte **Biegeformliste (BBS)**, das bepreiste **BOQ** und die **Diagnose der Bewehrungsintensität ($kg/m^3$)** sofort einzusehen.
-- 👉 [**Die Beton- & Bewehrungs-Aufmaß-Mathematik kostenlos in Ihrem Browser testen**](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
-
-### Schritt 4: Mit Prüfmarkierungen vor der Angebotsabgabe auditieren & Revisionen in Sekunden verarbeiten (`06_Validation`)
-Prüfen Sie `06_Validation`, um zu bestätigen, dass jede Geometrie-, Preis-, Bewehrungsabgleich- und BOQ-Prüfung `PASS` lautet. Wenn Tragwerksplaner eine Zeichnungsrevision oder einen Nachtrag (VO) herausgeben, überschreiben Sie einfach die einzelne geänderte Abmessung oder den Einheitspreis — jede nachgelagerte BBS-Tonnage und jede Angebotssumme aktualisiert sich automatisch.
-
----
-
-## Kostenloser Browser-Rechner vs. vollständige Offline-Excel-Arbeitsmappe mit 6 Registerkarten
-
-| Funktion | Kostenloser Online-Web-Rechner | **Vollständige lokale Excel-Arbeitsmappe mit 6 Registerkarten (Einmalkauf)** |
-|---|---|---|
-| **Am besten geeignet für** | Sofortiger 2-Minuten-Sandbox-Test von Gründungsgeometrie & Bewehrungsmathematik | Echte kaufmännische Ausschreibungen, Stahlbeschaffung & unbegrenzte Unterbau-Projekte |
-| **Mehr-Element-Register für den Unterbau** | Schneller Test in einer einzigen Sitzung | Unbegrenzte Fundamente, Pfähle, Pfahlköpfe, Gründungsbalken, Stützen & Gräben einfügen |
-| **Automatisierte Bewehrungs-BBS & Tonnage-Aufteilung** | Zusammenfassende Berechnung | Vollständige `03_Reinforcement_Engine` mit Zuschnittlängen, Verschnitt & Durchmessergliederung (`>=16mm` vs `<16mm`) |
-| **Bepreistes BOQ & Bewehrungsintensitäts-Dashboard** | Grundlegende Ergebnispvorschau | Vollständiges `04_BOQ_Summary` + `05_Cost_Dashboard` (Benchmark-KPIs in $kg/m^3$) |
-| **Audit vor Angebotsabgabe & Fehlererkennung** | — | Dediziertes `06_Validation`-Blatt, das fehlende Tiefen, Nullpreise & Abstimmungsfehler abfängt |
-| **Datenschutz & Wiederverwendung** | Browser-Sitzung | **100 % offline lokale `.xlsx`-Datei** — Zeichnungen, Preise & Angebotsmargen bleiben strikt auf Ihrer Festplatte |
-| **Kostenmodell & Garantie** | Kostenlose Browser-Demo | **Kleiner Einmalkauf** (keine SaaS-Gebühren) · **30-tägige bedingungslose Geld-zurück-Garantie** |
-
-> **Bereit, Gründungs-Aufmaße nicht mehr neu zu tippen und teure Bewehrungs-/Betonfehler vor dem Bieten zu erkennen?**
-> 👉 [**Die vollständige Excel-Vorlage für Gründungs-QTO, BBS & BOQ holen (Einmalkauf · 30-Tage-Garantie)**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+### Blinder Fleck #4: Die Falle der „stillen Null“ (Warum Excel Sie nicht vor fehlenden Daten warnt)
+* **Die Praxis in der Branche:** Wenn Sie in einer normalen Tabelle `12` Pfahlkopfplatten eingeben, deren Länge und Breite eintragen und das Feld für die Tiefe versehentlich leer lassen – oder vergessen, für Bewehrung `<16mm` einen Einheitspreis einzutippen – gibt Excel fröhlich `$0` aus, ohne jede Fehlermeldung. Ihr Angebot sieht „überaus wettbewerbsfähig“ aus, Sie reichen es stolz ein und bemerken die fehlenden `$18,000` erst, wenn der Beton-LKW ankommt.
+* **Die Profi-Regel in diesem Tool:** Mathematische Gültigkeit ist nicht gleich kalkulatorischer Gültigkeit. Deshalb endet die Kern-Arbeitsmappe mit `06_Validation` – einer automatisierten Vor-Angebots-Checkliste, die aktiv nach fehlenden Abmessungen, Nullpreisen, fehl ausgerichteten Bewehrungszeilen und BOQ-Rundungsabweichungen sucht, bevor Ihr Angebot den Schreibtisch verlässt.
 
 ---
 
-## Die Geschäftslogik & Methodik: 3 versteckte Gewinnlecks bei der Gründungs-Kalkulation
+## Edition wählen: Kostenlose Basis-Arbeitsmappe gegen Pro Commercial Suite
 
-Die meisten Verluste bei Unterbau-Ausschreibungen entstehen nicht, weil ein Kalkulator eine Fundamentzeichnung nicht lesen kann — sie entstehen durch **drei strukturelle blinde Flecken** zwischen Aufmaß und kaufmännischer Preisbildung:
+Beide Editionen werden auf exakt derselben Produktseite angeboten – keine Abonnements, keine Kontobindung und keine versteckten Gebühren. Wählen Sie das Niveau, das zu Ihrer aktuellen Projektphase passt:
 
-### 1. Die „manuelle Übertragungssteuer“ über getrennte Blätter hinweg abschaffen
-- **Das Risiko:** Beton in einer Registerkarte zu berechnen, Bewehrung in einer zweiten Datei und die Summen in ein drittes BOQ-Blatt neu zu tippen, führt routinemäßig zu **Mengen- oder Preisfehlern von 3 % bis 8 %**. Wenn die typischen Nettomargen von Bauunternehmern bei **5 % bis 10 %** liegen, tilgt eine einzige übersehene Zeile oder ein veralteter Verweis den Projektgewinn, bevor der Aushub beginnt.
-- **So löst es diese Arbeitsmappe:** Erzwingt eine strikte lineare Pipeline mit einer einzigen Quelle der Wahrheit:
-  $$\text{Measured Drawing Dimensions} \longrightarrow \text{Automated Geometry (Concrete / Formwork / Earthwork)} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Validation}$$
+| Funktion & Workflow-Phase | Kostenlose Edition (`$0` Fixpreis) | Pro Commercial Suite (Einmaliges Upgrade) |
+| :--- | :---: | :---: |
+| **Kern-Mengenermittlungs-Engine (`01`–`06`)** – Zentrale Preise, vereinheitlichte Eingabe, Beton, Schalung & Erdarbeiten | Enthalten | Enthalten |
+| **Automatische Bewehrungs-BBS & Tonnage (`03_Reinforcement_Engine`)** – Stablängen, Stückzahlen & Verschnitt | Enthalten | Enthalten |
+| **BOQ mit Direktkosten & Bewehrungsintensitäts-Dashboard (`04`–`05`)** – $kg/m^3$-Plausibilitätscheck & Kostenmix | Enthalten | Enthalten |
+| **Automatisiertes Vor-Angebots-Fehleraudit (`06_Validation`)** – Fehlende Tiefen, Nullpreise & Abgleich | Enthalten | Enthalten |
+| **Modul 1: Intelligente Angebotspreisstellung & Gewinn-Stresstest (`07_Bid_Pricing_Simulator`)** – Wahre Marge gegenüber Aufschlag + Rot-Linie bei Stahl-/Betonpreisspitzen | — | **Enthalten** |
+| **Modul 2: Wächter für versteckte Gründungskosten (`08_Hidden_Costs_Guard`)** – Magerbeton, Arbeitsraum, Aushub-/Einbau-/Entsorgungsbilanz, Pumpe & Nebenleistungen | — | **Enthalten** |
+| **Modul 3: Generator für kundenfertige PDF-Angebote (`09_Client_Proposal_PDF`)** – Druckfertiges Angebot, versteckte Verteilung des Einheitspreisaufschlags & 10 Leistungsausschlussklauseln | — | **Enthalten** |
+| **Modul 4: Engine für Zeichnungsrevisionen & Nachtragsforderungen (`10_Revision_VO_Tracker`)** – Rev A gegenüber Rev B Delta-Audit & druckbares Nachtragsforderungsblatt | — | **Enthalten** |
+| **Modul 5: Baustellenbeschaffung & Angebotsvergleich von 3 Lieferanten (`11_Procurement_&_Bid_Leveling`)** – Beton-LKW-Ladungen, 12-m-Bewehrungsstabzahlen, Sperrholzplatten & Angebotsvergleich | — | **Enthalten** |
+| **Am besten geeignet für** | Präzise Unterbau-QTO, Bewehrungsmengenermittlung, Lernen & Direktkostenschätzungen | Gewinnen laufender Kundenangebote, Schutz von Gewinnmargen, Geltendmachung von Nachträgen & Bestellung von Baustellenmaterial |
 
-### 2. Den Entscheidungs-Blindfleck „Bewehrungsintensität ($kg/m^3$)“ offenlegen
-- **Das Risiko:** Einsteiger beurteilen Angebote allein anhand des endgültigen Dollarbetrags. Erfahrene kaufmännische Leiter auditieren Gründungsangebote anhand der **Bewehrungsintensität** ($kg$ Stahl je $m^3$ Beton). Wenn übliche Einzelfundamente oder Gründungsbalken **80 bis 130 $kg/m^3$** erfordern, gewinnen Sie mit einem manuellen Tippfehler, der **25 $kg/m^3$** ausgibt, einen verlustreichen Auftrag — während **260 $kg/m^3$** Ihr Angebot überteuert und zur automatischen Ablehnung führt.
-- **So löst es diese Arbeitsmappe:** Zeigt die gesamte **Bewehrungsintensität ($kg/m^3$)** automatisch direkt im Kosten-Dashboard an und gibt Einsteigern denselben Plausibilitätsradar wie einem erfahrenen Baukostenplaner.
-
-### 3. Die Marge gegen nicht einkalkulierten Verschnitt & Bodenauflockerung schützen
-- **Das Risiko:** Die Preisbildung nach exakter Nettogeometrie aus CAD garantiert Mehrkosten auf der Baustelle. Bewehrung erfordert Zuschläge für Schnitt-/Übergreifungsverschnitt (**3 % bis 10 %**), und ausgehobener Boden dehnt sich beim Ausheben aus (**15 % bis 30 %** Auflockerung), was Transport- und Entsorgungskosten in die Höhe treibt.
-- **So löst es diese Arbeitsmappe:** Zentralisierte Parameter-Multiplikatoren wenden Verschnitt- und Erdarbeiten-Faktoren automatisch auf alle betroffenen BOQ-Positionen an, sodass Ihr Angebot den realen Baustellenverbrauch widerspiegelt.
-
----
-
-## Manuelle Tabellen vs. automatisiertes Excel-Toolkit für Gründungs-Aufmaß & BOQ
-
-| Vorgang der Baukalkulation | Traditionelle selbstgebaute Tabellen | **Automatisiertes Gründungs-QTO- & BOQ-Excel-Toolkit** |
-| :--- | :--- | :--- |
-| **Übertragung des Aufmaßes in die BOQ-Preisbildung** | Aufgemessene Mengen werden in separate Preisblätter neu eingetippt, was Zeilenverschiebungen und `#REF!`-Fehler einlädt. | Abmessungen fließen über strukturierte dynamische Bezüge direkt in die **BOQ-Engine** — null manuelle Übertragung. |
-| **Berechnung von Bewehrungsgewicht & BBS** | Isolierte manuelle $D^2 / 162$-Tabellen brechen, sobald sich Fundamentgrößen oder Stabanzahlen ändern. | Die **Bewehrungs-BBS** ist mathematisch an die Elementgeometrie gekoppelt und aktualisiert Zuschnittlängen, Gewichte und Durchmessersummen automatisch. |
-| **Wechsel zwischen Elementkategorien** | Separate Registerkarten für Pfähle, Pfahlköpfe, Fundamente, Balken, Stützen und Gräben. | Eingebaute **Kategorie-Tags** lösen automatisch exakte Beton-, Schalungsumfangs- und Erdarbeiten-Formeln aus. |
-| **Umgang mit Zeichnungsrevisionen & Nachträgen (VO)** | Nach einem tragwerksplanerischen Nachtrag vergeuden sich Stunden mit der Suche nach fest eingetragenen Zellen über Registerkarten hinweg. | Eine Abmessung oder einen Preis überschreiben — jede nachgelagerte BBS-Tonnage und jede BOQ-Summe aktualisiert sich sofort. |
-| **Auditierung vor der Angebotsabgabe** | Fehlende Tiefen, unbepreiste Zeilen oder defekte `SUM`-Bereiche schleichen unbemerkt in Kundenangebote ein. | Dedizierte **`06_Validation`-Prüfmarkierungen** decken fehlende Geometrie, Nullpreise und Bewehrungsabweichungen in Echtzeit auf. |
+> **Risikofrei starten oder direkt zu kundenfertigen Angeboten übergehen:**  
+> Laden Sie jetzt die **Kostenlose Edition (`$0`)** herunter, um die Kernberechnungs-Engine an Ihrem eigenen Projekt zu prüfen – oder wählen Sie auf exakt derselben Seite die **Pro Commercial Suite**, wenn Sie polierte Kundenangebote, Schutz vor versteckten Kosten, Nachtragsforderungen und sofortige Baustellenbestelllisten benötigen.
+>
+> 👉 **[📥 Beide Editionen (Kostenlos `$0` & Pro Commercial Suite) auf Theseus Workshop aufrufen](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
 
 ---
 
-## Für wen diese Excel-Vorlage zur Gründungs-Kalkulation gedacht ist
+## Kurzanleitung: Erstellen Sie eine Fundamentkalkulation in Profiqualität in 4 Schritten
 
-- **Junior-Baukostenplaner (QS) & Assistenz-Kosteningenieure:** Führen Sie einen standardisierten, fehlergeprüften **Unterbau-BOQ- & BBS-Workflow** mit transparenter Prüfspur aus, bereit für die Prüfung durch Vorgesetzte.
-- **Kleine Generalunternehmer & Bauherren:** Bepreisen Sie Hausfundamente, Pfahlköpfe, Gründungsbalken und Platten in hektischen Ausschreibungsphasen präzise — ohne die Einstellung eines Vollzeit-Kalkulators oder den Kauf schwergewichtiger Tiefbau-Software.
-- **Beton-, Schalungs- & Bewehrungs-Nachunternehmer:** Verwandeln Sie Tragwerkszeichnungen in wenigen Minuten in nach Durchmesser sortierte Stahlbeschaffungstonnagen und wettbewerbsfähige Gewerke-Paketangebote.
-- **Kalkulatoren im Ingenieurbau & Bauleiter:** Überprüfen Sie Zahlungsforderungen von Nachunternehmern, Beton-/Stahlanforderungen der Baustelle und Bewehrungsintensitäts-Kennwerte ($kg/m^3$) unabhängig.
-- **Projektleiter & Vertreter des Bauherrn:** Vergleichen Sie Gründungsangebote von Nachunternehmern als Benchmark und quantifizieren Sie die Kostenwirkungen von Nachträgen (VO) sofort, wenn sich Zeichnungen ändern.
-- **Studierende des Bauingenieurwesens, Praktikanten & freiberufliche Kalkulatoren:** Verbinden Sie Lehrbuchgeometrie mit realer kaufmännischer BOQ-Ausschreibungspraxis anhand eines sauberen, produktionsreifen Excel-Modells.
+Sie benötigen keine fortgeschrittenen Excel-Kenntnisse und kein Studium im Bauwesen, um diese Arbeitsmappe zu betreiben. Sie wird mit einem **eingebetteten Standard Operating Procedure (SOP)** geliefert – folgen Sie einfach den nummerierten Registerblättern in der richtigen Reihenfolge:
 
-### Häufige Projektanwendungen
-- **Schnelle Unterbau-Ausschreibungspreisbildung** aus PlanSwift-, Bluebeam Revu-, Cubicost- oder AutoCAD-Messungen.
-- **Bewehrungs-Biegeformliste (BBS) & Stahlbeschaffung** sortiert nach Stabdurchmesser ($kg$ und Tonnen).
-- **Quantifizierung von Zeichnungsrevisionen & Nachträgen (VO)** in Sekunden.
-- **Auditierung von Nachunternehmerangeboten** mit sofortiger $kg/m^3$-Intensität und Einheitskosten-Benchmarks.
+### Schritt 1: Lokale Preise & Baustellenzulagen eingeben (`01_Parameters`)
+Legen Sie Ihr Währungssymbol, lokale Stückpreise für **Transportbeton, Aushub, Schalung und Bewehrung (`<16mm` und `>=16mm`)** sowie den **Bewehrungsverschnittfaktor (%)** und den **Erdarbeits-Quellfaktor** Ihres Projekts fest.
 
-*(Ingenieurtechnischer Haftungsausschluss: Dieses Toolkit automatisiert die Mathematik der Mengenermittlung, die BBS-Aggregation und die kaufmännische BOQ-Preisbildung. Es ersetzt keine zugelassene Tragwerksplanungssoftware wie ETABS, STAAD.Pro oder SAFE. Überprüfen Sie Detaillierungsregeln, Übergreifungslängen, Verschnittfaktoren und Einheitspreise stets anhand der projektspezifischen Tragwerkszeichnungen, der örtlichen Vorschriften und der geotechnischen Gutachten.)*
+### Schritt 2: Rohe Zeichnungsmaße einfügen (`02_Qty_Input` – kein Ziehen von Formeln)
+Geben oder fügen Sie Ihre gemessenen Bauteile aus **Bluebeam, PlanSwift, AutoCAD oder PDF-Zeichnungen** ein – einschließlich Bauteil-ID, Zeichnungsreferenz, Bauteilkategorie (Pfahl, Pfahlkopfplatte, Balken, Stütze oder Erdarbeiten), Abmessungen, Stückzahlen und einfacher Bewehrungsangaben.
+
+### Schritt 3: Automatisch erzeugte BBS, BOQ & Diagnosen prüfen (`03` bis `05`)
+Da dynamische Array-Formeln in der gesamten Arbeitsmappe bereits verdrahtet sind, **müssen Sie niemals Formeln nach unten ziehen oder kaputte Zellbereiche reparieren**. Ihre Bewehrungsstahl-Liste (`03_Reinforcement_Engine`), die kaufmännische BOQ (`04_BOQ_Summary`) und das Kosten- und Bewehrungsintensitäts-Dashboard (`05_Cost_Dashboard`) füllen sich automatisch.
+
+### Schritt 4: Vor-Angebots-Audit durchführen (`06_Validation`) – dann bepreisen, anbieten & beschaffen (`07`–`11` in Pro)
+Prüfen Sie, ob alle Integritätsprüfungen `PASS` anzeigen. In der **Pro Commercial Suite** arbeiten Sie direkt in den Registerblättern `07`–`11` weiter, um Ihre Ziel-Nettomarge festzuschreiben, versteckte Untergrundkosten zu erkennen, ein kundenfertiges PDF-Angebot zu drucken, Zeichnungsrevisionen (VO) zu verfolgen und BOQ-Summen in Beton-LKW-Ladungen und Bewehrungsstabzahlen umzurechnen.
 
 ---
 
-## Über Theseus Workshop — Sofort einsetzbare Offline-Excel-Entscheidungs-Toolkits
+## Tabellenvorschau (Kern-Engine kostenlos)
 
-**Theseus Workshop** entwickelt leichtgewichtige, erschwingliche, lokal gespeicherte Excel-Entscheidungs-Toolkits für praktisch tätige Bauunternehmer, Kalkulatoren, QS-Fachleute und Geschäftsoperatoren, die **analytische Klarheit auf Führungsebene in Minuten wollen — ohne aufgeblähte Unternehmenssoftware und ohne wiederkehrende SaaS-Abos**.
+Sie möchten das Layout, die Registerstruktur und den Berechnungsablauf vor dem Download prüfen? Sehen Sie sich die Kern-Arbeitsmappe direkt in Google Sheets an:
 
-- 📥 [**Diese vollständige Excel-Vorlage für Gründungs-QTO, BBS & BOQ holen**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
-- 🎁 [**Kostenlos starten: Monatliche Bau-CVR- & Accruals-Excel-Vorlage (\$0+ PWYW)**](https://theseusworkshop.com/l/cnjyy?utm_source=github&utm_medium=paid_qto_readme_crosslink)
-- 🧰 [**Die vollständige Theseus Workshop-Toolkit-Bibliothek erkunden (`theseusworkshop.com`)**](https://theseusworkshop.com/?utm_source=github&utm_medium=GitHub%20README_About)
+**[Live-Tabellenvorschau in Google Sheets ansehen](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+
+> **Hinweis zur Kompatibilität:** In der Google-Sheets-Vorschau können gelegentlich `#NAME?`- oder Überlauf-Warnungen angezeigt werden, weil sie moderne dynamische Array-Funktionen von Microsoft Excel verwendet (`LET`, dynamische Überlaufbereiche). Dies sind nur Unterschiede in der Vorschau und wirken sich nicht auf die tatsächliche `.xlsx`-Datei aus, wenn sie in Microsoft Excel (Excel 365 / Excel 2021+) geöffnet wird.
+
+---
+
+## Zerbrechliche Tabellen gegen Enterprise-Software gegen dieses automatisierte Excel-Toolkit
+
+| Dimension des Kalkulations-Workflows | DIY-Tabellen aus dem Handgelenk | Schwergewichtige Enterprise-Software | Dieses automatisierte Excel-Toolkit |
+| :--- | :--- | :--- | :--- |
+| **Anfängliche & laufende Kosten** | Vordergründig „kostenlos“, kostet aber Stunden manueller Arbeit und teure Angebotsfehler. | **`$1,500`–`$5,000+` / Jahr** pro Nutzerplatz, für Dutzende Funktionen, die kleine Teams nie nutzen. | **Kostenlose Kern-Edition (`$0`)** oder **einmaliges kostengünstiges Pro-Upgrade** – keine Abonnements. |
+| **Einarbeitungszeit** | Leicht zu beginnen, ein Albtraum in der Wartung, wenn Projekte wachsen. | Steile Einarbeitung, proprietäre Dateiformate und Anbieterbindung. | **Plug-and-play-SOP** innerhalb von Microsoft Excel – in unter 10 Minuten nutzbar. |
+| **Verknüpfung von Mengenermittlung und BOQ** | Manuelles Kopieren zwischen Registerblättern (Gefahr von `#REF!` und Fehlausrichtung). | Automatisiert, aber starr und für kleine Angebote schwer anpassbar. | **100% live dynamische Verknüpfungen** von der Roheingabe direkt zur bepreisten BOQ und zu Angeboten. |
+| **Bewehrungs-BBS & Intensitätsprüfungen** | Isolierte $D^2 / 162$-Tabellen, die bei geänderten Abmessungen brechen; keine $kg/m^3$-Prüfung. | Erfordert oft teure Zusatzmodule für die Detailplanung. | **Integrierte BBS-Engine + automatisches $kg/m^3$-Diagnose-Dashboard.** |
+| **Vor-Angebots- & kaufmännischer Schutz** | Keiner – fehlende Tiefen, versteckte Kosten und falsche Aufschläge töten still den Gewinn. | Komplexe Einrichtungsregeln. | **Automatisiertes `06_Validation`-Audit** (kostenlos) + **Margen-, Versteckte-Kosten- & VO-Schutz** (Pro). |
+
+---
+
+## Wer sollte diese Fundament-Kalkulationsvorlage nutzen?
+
+Dieses Toolkit wurde speziell für praktisch tätige Fachkräfte und wachsende Teams entwickelt, die **maximale kaufmännische Klarheit bei minimalen Kosten** möchten:
+
+* **Kleine Generalunternehmer & lokale Bauherren:** Bepreisen Sie Einzelfundamente, Gründungsbalken, Pfahlgründungen und Betonpakete schnell während hektischer Angebotsphasen – und liefern Sie klare, glaubwürdige Angebote, die Kundenvertrauen gewinnen, ohne einen Vollzeit-Kalkulator einzustellen.
+* **Junior Mengenermittler (QS) & Berufseinsteiger in der Kalkulation:** Folgen Sie einem strukturierten, nachvollziehbaren **BOQ- & BBS-Excel-SOP**, das Anfängerfehler verhindert und Ihre Arbeit für erfahrene Vorgesetzte mühelos prüfbar macht.
+* **Beton-, Schalungs- & Bewehrungs-Subunternehmer:** Verwandeln Sie Konstruktionszeichnungen in wenigen Minuten in schnelle Materialbestelllisten, Bewehrungstonnage-Übersichten und wettbewerbsfähige Gewerkeangebote.
+* **Bauleiter & Projektmanager:** Prüfen Sie Subunternehmerangebote gegenseitig ab, verifizieren Sie Beton- und Stahl-Baustellenanforderungen und berechnen Sie Nachtrags-Kostenänderungen (VO) direkt vor Ort anhand objektiver $kg/m^3$-Vergleichswerte.
+* **Bauingenieur-Studenten, Praktikanten & freiberufliche Kalkulatoren:** Lernen Sie anhand eines transparenten, ungesperrten Berechnungsmodells, wie Geometrie aus dem Lehrbuch mit realer kaufmännischer Ausschreibung zusammenhängt.
+
+### Häufige Projektszenarien
+
+* **Schnelle Unterbau-Angebotspreisstellung:** Wandeln Sie aus **PlanSwift, Bluebeam Revu, Cubicost oder AutoCAD** exportierte Maße in unter 15 Minuten in eine bepreiste Unterbau-BOQ um.
+* **Bewehrungsbeschaffung & BBS-Zusammenführung:** Erzeugen Sie nach Durchmesser gruppierte Stahltonnen-Übersichten ($kg$ und metrische Tonnen) und 12-m-Stabzahlen, ohne für CAD-Detailierungs-Plug-ins zu bezahlen.
+* **Neubepreisung von Nachträgen & Änderungsaufträgen (VO):** Messen Sie sofort die exakte finanzielle Auswirkung, wenn Ingenieure Fundamente vertiefen, Pfähle hinzufügen oder Stabdurchmesser mitten im Projekt ändern.
+* **Benchmarking von Subunternehmerangeboten:** Erkennen Sie gefährlich niedrige Angebote (fehlender Leistungsumfang) oder überhöhte Preise anhand automatischer Kostenanteile je Einheit, Bewehrungsintensität ($kg/m^3$) und direktem Angebotsvergleich.
+
+*(Technischer Haftungsausschluss: Dieses Toolkit automatisiert die Mengenermittlungs-Mathematik, die BBS-Zusammenführung und die kaufmännische BOQ-Preisstellung. Es ersetzt keine lizenzierte Tragwerksplanungssoftware wie ETABS, STAAD.Pro oder SAFE. Prüfen Sie Detailierungsregeln, Überlappungslängen, Verschnittfaktoren und Einheitspreise stets gegen die projektspezifischen Tragwerkszeichnungen, die örtlichen Bauvorschriften und die geotechnischen Baustellenverhältnisse.)*
+
+---
+
+## Über Theseus Workshop: Praktische, kostengünstige Entscheidungs-Toolkits für wachsende Bauteams
+
+Bei **Theseus Workshop** entwickeln wir **leichte, sofort einsatzbereite Excel-Entscheidungs-Toolkits** für kleine und mittlere Unternehmen sowie praktisch tätige Branchenprofis, die große kaufmännische Ergebnisse ohne aufgeblähte Enterprise-Software erzielen möchten.
+
+Jedes von uns entwickelte Tool beantwortet eine praktische Frage:
+
+> **Wie verknüpfen wir die exakten betrieblichen Zahlen, die Sie bereits haben, zu einem einzigen einfachen Workflow – damit Sie folgenreiche Geschäftsentscheidungen schnell, präzise und mit voller Zuversicht treffen können?**
+
+### Warum bieten wir eine voll funktionsfähige kostenlose Edition neben Pro an?
+
+Wir halten die vollständige Kern-Engine für die Fundamentmengenermittlung (`01`–`06`) wirklich kostenlos (`$0`) und kontinuierlich aktualisiert, damit Sie unsere ingenieurtechnische Logik, die Qualität der dynamischen Formeln und den anfängerfreundlichen SOP-Aufbau aus erster Hand und ohne jedes Risiko prüfen können.
+
+Wenn Sie präzise Mengen in **gewinn geschützte Kundenangebote, Nachtragsforderungen und Baustellen-Bestellungen** umwandeln – oder in **vollständige Angebotsbibliotheken, AIA-Progress-Billing und Projekt-Cashflow-Verfolgung** expandieren möchten –, bieten Ihnen unsere Pro Suite und der vollständige Shop-Katalog plug-and-play kaufmännische Leistung zu einem Bruchteil traditioneller Softwarekosten.
+
+* 📥 **[Kostenlose Edition (`$0`) herunterladen oder auf die Pro Commercial Suite upgraden (.xlsx)](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+* 🛒 **[Gesamten Katalog der Theseus Workshop Bauleitungstoolkits ansehen (`theseusworkshop.com`)](https://theseusworkshop.com)**
+
+---
+
+## Vervollständigen Sie Ihren Bau-Workflow (Weitere Tools dieser Reihe)
+
+Sie suchen sofort einsatzbereite Excel-Entscheidungshilfen für andere Phasen Ihres Bauunternehmens? Entdecken Sie den Rest unserer offenen Dokumentation und kaufmännischen Toolkits:
+
+* **[construction-estimating](https://github.com/HyVoid/construction-estimating)** – *Was kostet dieser Bauumfang unter den aktuellen Annahmen?* Standardisieren Sie die Angebotskalkulation und machen Sie abgeschlossene Schätzungen zu wiederverwendbaren Kostenbibliotheken.
+* **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** – *Was kostet dieses Wohnbauprojekt und welche Gewerke drift über das Budget?* Schätzen Sie Wohnbauten anhand von BOQ-Mengenermittlungen und verfolgen Sie genehmigte Budgets gegen tatsächliche Ausgaben.
+* **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** – *Wie verhalten sich Schätzungen und verfolgte Kosten während der Projektabwicklung?* Vergleichen Sie Budgets mit Ist-Kosten und Abrechnungen in AIA-Standardformaten.
+* **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** – *Wie sieht unsere wahre Finanzlage nach genehmigten Änderungen, tatsächlichen Kosten und Progress-Billing aus?* Integrieren Sie Budgets, Änderungsaufträge, Abrechnungen und Cashflow in einer Steuerungsarbeitsmappe.
+* **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** – *Was kostet dieser Bohr- und Spreng-Tunnelumfang beim angenommenen Zyklus?* Schätzen Sie Aushub, Bohrungen, Sprengungen, Ausbau, Gerät und Personal in einer vollständigen BOQ.
+* **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** – *Welche industrielle Energieoption liefert die niedrigsten wahren Gesamtkosten des Lebenszyklus?* Vergleichen Sie Brennstoff, Geräteeffizienz, Infrastruktur-Capex und Lebenszykluskosten auf Basis der Nutzenergie.
+* **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** – *Erfüllt dieser Wellenentwurf die DIN-743-Berechnungsnormen?* Wenden Sie strukturierte ingenieurtechnische Berechnungsprüfungen auf mechanische Konstruktionsentscheidungen an.
+
+---
+
+## Fragen, Feedback & laufende Produktupdates
+
+Sowohl die kostenlose Edition als auch die Pro Commercial Suite werden aktiv auf Basis realer Rückmeldungen von Bauunternehmern, Kalkulatoren und Bauleitern gepflegt:
+
+* **Fragen & Passgenauigkeit des Workflows:** [Fragen zu Fundament-, Pfahl-, Balken- oder Stützeneingaben; Betonvolumina; Schalung; Bewehrungs-BBS; bepreisten BOQ-Ausgaben; oder Pro-Angebotsmodulen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+* **Ideen & Verbesserungen:** [Neue Bauteile, Messregeln, Plausibilitätsprüfungen oder kaufmännische Berichte vorschlagen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
+* **Technisches Problem melden:** [Fundament-QTO-Formular öffnen](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
+* **Produktupdates:** [Laufende Wartung und Versionshinweise folgen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
+
+Bitte geben Sie bei einer Fehlermeldung die Edition (Kostenlos oder Pro), den Bauteiltyp, den Arbeitsblattnamen, synthetische Eingabeabmessungen, die betroffene Stabgröße oder Menge sowie das erwartete und tatsächliche Ergebnis an. *(Laden Sie keine vertraulichen Kundzeichnungen, laufenden Ausschreibungen, Tragwerksdateien oder Lieferantenangebote hoch.)*
 
 ---
 
 ## Technische Details
 
 <details>
-<summary><strong>Für technische Prüfer, Excel-Anwender und Mitwirkende (Architektur mit 6 Blättern, 3 Aufmaß-Fallen, Beispielszenario, Formelreferenz & Validierungsregeln)</strong></summary>
+<summary>Für technische Prüfer, Excel-Anwender und Mitwirkende (Kernarchitektur & Formeln)</summary>
 
-### Architektur der Arbeitsmappe
+### Arbeitsmappen-Architektur
 
-Die Arbeitsmappe ist als kontrollierte Berechnungskette aus sechs Blättern aufgebaut:
+Die Kern-Engine für Fundamente (in beiden Editionen, kostenlos und Pro, enthalten) ist als gesteuerte sechsblättrige Berechnungskette aufgebaut:
 
-| Blatt | Rolle | Primäre Ausgabe |
-|---|---|---|
-| `01_Parameters` | Zentrale Parameterkonfiguration | Währung, Materialpreise, Bewehrungskonstante, Verschnittzuschlag, Erdarbeiten-Faktor |
-| `02_Qty_Input` | Primäre Dateneingabe-Ebene | Elementmengen, Betonvolumen, Schalungsfläche, Bewehrungseingabe |
-| `03_Reinforcement_Engine` | Berechnungs-Engine für die Bewehrung | Zuschnittlänge, Stabanzahlen, Laufmeter, theoretisches Gewicht, Gesamttonnen |
-| `04_BOQ_Summary` | Kaufmännische Aggregation | BOQ-Mengen, Einheitspreise, Positionsbeträge, geschätzte Gesamtkosten |
-| `05_Cost_Dashboard` | Managementanalyse | Gesamtkosten, Materialmengen, Kostenstruktur, Bewehrungsintensität |
-| `06_Validation` | Integritäts- und Fehlerprüfung | Status für Geometrie, Preisbildung, Bewehrungsabgleich und BOQ-Abstimmung |
+| Arbeitsblatt | Rolle | Primäre Ausgabe |
+| :--- | :--- | :--- |
+| `01_Parameters` | Zentrale Parameterkonfiguration | Währung, Materialpreise, Bewehrungskonstante, Verschnittzulage, Erdarbeitsfaktor |
+| `02_Qty_Input` | Primäre Dateneingabeschicht | Bauteilmengen, Betonvolumen, Schalungsfläche, Bewehrungseingaben |
+| `03_Reinforcement_Engine` | Bewehrungs-Berechnungs-Engine | Stablänge, Stückzahlen, laufende Meter, theoretisches Gewicht, Gesamttonnen |
+| `04_BOQ_Summary` | Kaufmännische Aggregation | BOQ-Mengen, Einheitspreise, Positionsbeträge, gesamte geschätzte Kosten |
+| `05_Cost_Dashboard` | Management-Analyse | Gesamtkosten, Materialmengen, Kostenstruktur, Bewehrungsintensität |
+| `06_Validation` | Integritäts- und Fehlerprüfung | Geometrie, Preisstellung, Bewehrungsausrichtung und BOQ-Abgleichstatus |
 
-Der vorgesehene Datenfluss ist:
+In der **Pro Commercial Suite** schließen sich fünf nachgelagerte kaufmännische Entscheidungsmodule nahtlos an `02_Qty_Input`, `03_Reinforcement_Engine` und `04_BOQ_Summary` an, ohne die Kern-Mengenermittlungs-Mathematik zu verändern:
+
+| Pro-Modul-Arbeitsblatt | Rolle | Primäre Ausgabe |
+| :--- | :--- | :--- |
+| `07_Bid_Pricing_Simulator` | Marge- & Stresstest-Engine | Gemeinkosten, Reserve, Marge-Preisstellung und Rot-Linie am Break-even bei Stahl-/Betonpreisspitzen |
+| `08_Hidden_Costs_Guard` | Wächter für Gründungszulagen | Magerbeton, Aushub für Arbeitsraum, Aushub-/Einbau-/Entsorgungsbilanz, Pumpen- & Nebenleistungs-Schalter |
+| `09_Client_Proposal_PDF` | Kundenorientiertes kaufmännisches Angebot | Druckfertiges PDF-Angebot, versteckte Verteilung des Einheitspreisaufschlags und 10 auswählbare Leistungsausschlüsse |
+| `10_Revision_VO_Tracker` | Änderungsauftrags-Audit-Engine | Rev-A-Basissnapshot gegenüber Rev-B-Deltamengen, Kostenwirkung und druckbares VO-Forderungsblatt |
+| `11_Procurement_&_Bid_Leveling` | Baustellenbestellung & Angebotsvergleich | Beton-LKW-Ladungen (mit Warnung bei Teilladung), 12-m-Bewehrungsstabzahlen, Sperrholzplatten und Angebotsvergleich von 3 Lieferanten |
+
+Der vorgesehene Kern-Datenfluss ist:
 
 ```text
 Measured Drawings / Takeoff Data
-            │
-            ▼
+            |
+            v
     02_Qty_Input
-            │
-      ┌─────┴─────┐
-      ▼           ▼
-03_Reinforcement  04_BOQ_Summary
-      │           │
-      └─────┬─────┘
-            ▼
+            |
+      +-----+-----+
+      v           v
+03_Reinforcement  04_BOQ_Summary  ---> [Pro Suite: 07 to 11 Commercial Modules]
+      |           |
+      +-----+-----+
+            v
     05_Cost_Dashboard
-            │
-            ▼
+            |
+            v
       06_Validation
 
 01_Parameters
-      │
-      └──────► shared assumptions and rates
+      |
+      +------> shared assumptions and rates
 ```
 
-Die Quellspezifikation definiert `02_Qty_Input` als das primäre Blatt für die manuelle Eingabe, wobei die Spalten `A:K` für Elementkennungen, Zeichnungsverweise, Kategorien, Abmessungen, Mengen und Bewehrungsparameter verwendet werden. Berechnete Felder belegen `L:P`.
+Die Spezifikation definiert `02_Qty_Input` als primäres manuelles Eingabeblatt, wobei die Spalten `A:K` für Bauteilkennungen, Zeichnungsreferenzen, Kategorien, Abmessungen, Mengen und Bewehrungsparameter genutzt werden. Berechnete Felder belegen `L:P`.
 
-Die Bewehrungs-Engine ist formelgetrieben und filtert nur Elemente, die Bewehrungsparameter enthalten. Ihre Ausgabe umfasst Elementverweis, Kategorie, Stabdurchmesser, Zuschnittlänge, Gesamtstabanzahl, Gesamtlaufmeter, theoretisches Einheitsgewicht, Nettogewicht und Gewicht einschließlich Verschnitt.
+Die Bewehrungs-Engine ist formelgesteuert und filtert nur Bauteile mit Bewehrungsparametern. Ihre Ausgabe umfasst Bauteilreferenz, Kategorie, Stabdurchmesser, Stablänge, Gesamtstückzahl, gesamte laufende Meter, theoretisches Einheitsgewicht, Nettogewicht und Gewicht einschließlich Verschnitt.
 
-Die BOQ-Ebene aggregiert sechs vordefinierte Kalkulationspositionen für Erdarbeiten, Pfahlbeton, Beton für tragende Gründungsbauwerke, Schalung, Bewehrung ab $\ge 16\text{ mm}$ und Bewehrung unter $16\text{ mm}$.
-
----
+Die BOQ-Ebene aggregiert sechs vordefinierte Kalkulationspositionen für Erdarbeiten, Pfahlbeton, konstruktiven Fundamentbeton, Schalung, Bewehrung ab `>=16mm` und Bewehrung unter `16mm`.
 
 ### Drei Fallen, die selbst erfahrene Kalkulatoren erwischen
 
-#### Falle 1 — Korrektes Aufmaß, falsche kaufmännische Gesamtsumme
-
-1. **Entscheidung:** Ein Angebotspreis wird aus den aufgemessenen Gründungsmengen erstellt.
-2. **Versteckter Mangel:** Mengenwerte und kaufmännische Preise liegen in getrennten, manuell kopierten Tabellen.
-3. **Auswirkung:** Eine Preisrevision lässt einen Teil der Kalkulation mit einer alten Annahme rechnen, sodass das Angebot fälschlich wettbewerbsfähig erscheint.
-4. **Korrigiertes Vorgehen:** Kernpreise zentral in `01_Parameters` pflegen und BOQ-Beträge dynamisch aus den aktuellen Summen berechnen.
+#### Falle 1 – Korrekte Mengenermittlung, falsche kaufmännische Summe
+1. **Eine Entscheidung wurde getroffen:** Ein Angebotspreis wird aus den gemessenen Fundamentmengen erstellt.
+2. **Der verborgene Fehler:** Mengenwerte und kaufmännische Preise werden in getrennten, manuell kopierten Tabellen gepflegt.
+3. **Wie der Fehler die Empfehlung verändert:** Eine Preisänderung kann dazu führen, dass ein Teil der Kalkulation noch von einer alten Annahme ausgeht und das Angebot wettbewerbsfähiger erscheint, als es tatsächlich ist.
+4. **Warum die Begründung falsch ist:** Das kaufmännische Ergebnis ist nicht mehr eine zuverlässige Funktion der aktuellen Projektannahmen.
+5. **Korrigierter Ansatz:** Kernpreise zentral pflegen und BOQ-Beträge aus den aktuellen Mengensummen berechnen.
+6. **Korrigiertes Entscheidungsergebnis:** Eine Preisänderung wirkt sich auf die betroffenen BOQ-Werte aus und erlaubt es dem Kalkulator, die resultierende Angebotsposition aus einer einzigen Berechnungskette zu prüfen.
 
 <details>
 <summary>Formelreferenz</summary>
 
+Der BOQ-Betrag folgt dem einfachen Zusammenhang:
+
 ```excel
 =Quantity*Unit_Rate
+```
+
+Die Summe wird anschließend abgeglichen als:
+
+```excel
 =SUM(F5:F10)
 ```
 
 </details>
 
-#### Falle 2 — Die Bewehrungstonnage wirkt plausibel, ist aber nicht verknüpft
-
-1. **Entscheidung:** Die Stahlbeschaffung wird aus einer separat erstellten Bewehrungszusammenfassung bestellt.
-2. **Versteckter Mangel:** Die Stahlzusammenfassung ist nicht direkt an Abmessungen auf Elementebene, Stabgrößen, Mengen und Zuschnittlängen gekoppelt.
-3. **Auswirkung:** Eine Änderung der Elementanzahl oder Geometrie verändert den realen Stahlbedarf, während die Beschaffung veraltet bleibt.
-4. **Korrigiertes Vorgehen:** Alle Bewehrungsdatensätze direkt aus `02_Qty_Input` ableiten, Laufmeter berechnen und mit Verschnittzuschlag in das theoretische Gewicht umrechnen.
+#### Falle 2 – Bewehrungstonnage sieht plausibel aus, ist aber abgekoppelt
+1. **Eine Entscheidung wurde getroffen:** Die Stahlbeschaffung basiert auf einer separat erstellten Bewehrungssumme.
+2. **Der verborgene Fehler:** Die Stahlübersicht ist nicht direkt an die Bauteil-Abmessungen, Stabgrößen, Mengen und berechneten Stablängen gekoppelt.
+3. **Wie der Fehler die Empfehlung verändert:** Eine Änderung der Bauteilanzahl oder Geometrie kann den Bewehrungsbedarf verändern, während die Beschaffungszahl unverändert bleibt.
+4. **Warum die Begründung falsch ist:** Eine plausible Summe genügt nicht, wenn sich ihre Quelle nicht auf die aktuellen Konstruktionseingaben zurückführen lässt.
+5. **Korrigierter Ansatz:** Bewehrungsdatensätze aus derselben Bauteil-Eingabetabelle ableiten und die gesamten laufenden Meter vor der Umrechnung in theoretisches Gewicht berechnen.
+6. **Korrigiertes Entscheidungsergebnis:** Die Bewehrungsschätzung bewegt sich mit den zugrunde liegenden Bauteildaten und kann gegen die Ausgangs-Bauteilanzahl abgeglichen werden.
 
 <details>
 <summary>Formelreferenz</summary>
 
-Das theoretische Einheitsgewicht folgt $W = \text{den} \cdot d^2$, umgerechnet in metrische Tonnen mit Verschnittzuschlag:
+Die Implementierung verwendet den theoretischen Bewehrungszusammenhang:
+
+```excel
+W = den * d^2
+```
+
+und wandelt den resultierenden Kilogrammwert nach Anwendung der konfigurierten Verschnittzulage in Tonnen um:
 
 ```excel
 =(tot_m*(den*dia*dia)*(1+waste))/1000
@@ -244,15 +323,18 @@ Das theoretische Einheitsgewicht folgt $W = \text{den} \cdot d^2$, umgerechnet i
 
 </details>
 
-#### Falle 3 — Eine fehlende Eingabe wird mit einem kostengünstigen Ergebnis verwechselt
-
-1. **Entscheidung:** Eine ungewöhnlich niedrige Kalkulation wird als scharfes, wettbewerbsfähiges Angebot akzeptiert.
-2. **Versteckter Mangel:** Ein Tragwerkselement hat eine positive Anzahl, aber eine ausgelassene oder null betragende Tiefe/Höhe.
-3. **Auswirkung:** Eine Höhe von null unterdrückt das Volumen stillschweigend — die Mathematik ist gültig, aber das Angebot ist fatal unterbewertet.
-4. **Korrigiertes Vorgehen:** Automatische Geometrie- und Preisvalidierungsprüfungen in `06_Validation` ausführen, bevor eine Angebotssumme akzeptiert wird.
+#### Falle 3 – Ein fehlender Eingabewert wird als Ergebnis mit niedrigen Kosten fehlinterpretiert
+1. **Eine Entscheidung wurde getroffen:** Die Schätzung fällt ungewöhnlich niedrig aus und wird als wettbewerbsfähiger Wert akzeptiert.
+2. **Der verborgene Fehler:** Ein Bauteil hat eine positive Menge, aber eine ausgelassene oder null gesetzte Abmessung.
+3. **Wie der Fehler die Empfehlung verändert:** Die fehlende Abmessung kann die berechnete Menge unterdrücken und damit den kaufmännischen Wert zu niedrig ausweisen.
+4. **Warum die Begründung falsch ist:** Das Modell erzeugt ein mathematisch gültiges Ergebnis aus unvollständigen Konstruktionsdaten. Mathematische Gültigkeit begründet keine kalkulatorische Gültigkeit.
+5. **Korrigierter Ansatz:** Erforderliche Geometrie- und Preiseingaben prüfen, bevor die Schätzung akzeptiert wird.
+6. **Korrigiertes Entscheidungsergebnis:** Die Schätzung wird geprüft, bevor sie zu einer Angebots- oder Beschaffungsverpflichtung wird.
 
 <details>
 <summary>Formelreferenz</summary>
+
+Die Prüfungsebene sucht nach Bauteilen ohne Erdarbeiten mit positiver Stückzahl, aber fehlender Tiefe/Höhe:
 
 ```excel
 =IF(
@@ -268,38 +350,46 @@ Das theoretische Einheitsgewicht folgt $W = \text{den} \cdot d^2$, umgerechnet i
 
 </details>
 
----
-
 ### Beispielszenario
 
-Betrachten Sie eine Gründungskalkulation mit Pfählen, Pfahlköpfen, Gründungsbalken, kurzen Stützen und Aushub:
+Betrachten Sie eine Fundamentkalkulation mit Pfählen, Pfahlkopfplatten, Gründungsbalken, kurzen Stützen und Aushub.
 
-| Eingabe                     |           Beispiel |
-| --------------------------- | ----------------: |
-| Pfahldurchmesser            |            0.60 m |
-| Pfahltiefe                  |           18.00 m |
-| Pfahlanzahl                 |                24 |
-| Pfahlkopflänge              |            2.40 m |
-| Pfahlkopfbreite             |            2.40 m |
-| Pfahlkopftiefe              |            0.80 m |
-| Pfahlkopfanzahl             |                 6 |
-| Durchmesser Hauptbewehrung  |             20 mm |
-| Menge Hauptbewehrung        | 16 Stäbe / Element |
+Der Workflow beginnt mit bauteilbezogenen Eingaben wie:
 
-Die Eingabeebene berechnet das geometriespezifische Volumen je Element: Kreisrunde Elemente verwenden das durchmesserbasierte Volumen ($\pi (d/2)^2 h$), rechteckige Elemente verwenden $\text{Length} \times \text{Width} \times \text{Depth}$, und die Erdarbeiten wenden den konfigurierten Auflockerungsfaktor separat an. Die Bewehrungs-Engine filtert bewehrte Elemente, leitet Gesamtstabanzahlen und Zuschnittlängen ab und rechnet Laufmeter inklusive Verschnitt in Tonnen um. Diese Mengen fließen direkt in `04_BOQ_Summary` und `05_Cost_Dashboard` und bestätigen nicht nur *"Wie hoch ist die Summe?"*, sondern *"Sind Geometrie, Bewehrungsintensität ($kg/m^3$), Einheitspreise und BOQ-Summen in sich stimmig und nachvollziehbar?"*
+| Eingabe | Beispiel |
+| :--- | :---: |
+| Pfahldurchmesser | 0.60 m |
+| Pfahltiefe | 18.00 m |
+| Pfahlanzahl | 24 |
+| Länge der Pfahlkopfplatte | 2.40 m |
+| Breite der Pfahlkopfplatte | 2.40 m |
+| Tiefe der Pfahlkopfplatte | 0.80 m |
+| Anzahl Pfahlkopfplatten | 6 |
+| Durchmesser der Hauptbewehrung | 20 mm |
+| Menge der Hauptbewehrung | 16 Stäbe / Bauteil |
 
----
+Die Eingabeschicht berechnet für jedes Bauteil die geometriespezifische Menge. Runde Bauteile verwenden die durchmesserbasierte Berechnung, während rechteckige Bauteile $\text{Length} \times \text{Width} \times \text{Depth}$ nutzen. Erdarbeiten erhalten den konfigurierten Erdarbeitsfaktor getrennt von den Mengen der Konstruktionsbauteile.
+
+Die Bewehrungs-Engine filtert anschließend Bauteile mit Bewehrungsangaben und leitet die Gesamtstückzahl aus der Bauteilmenge und der angegebenen Bewehrungsanzahl ab. Die Stablänge wird je nach Bauteilkategorie angepasst, und die gesamten laufenden Meter werden mit der konfigurierten Durchmesser-Konstante und der Verschnittzulage in theoretisches Gewicht umgerechnet.
+
+Die resultierenden Mengen fließen in die BOQ ein. Beton-, Schalungs-, Erdarbeits- und Bewehrungsmengen werden mit ihren konfigurierten Preisen multipliziert, um Positionsbeträge und die gesamten geschätzten Kosten zu ergeben.
+
+Die Management-Ebene macht anschließend das kaufmännische Ergebnis über eine kleinere Zahl von Kennzahlen sichtbar: Gesamtkosten, Betonvolumen, Bewehrungstonnage, Erdarbeitsmenge und Bewehrungsintensität pro Kubikmeter Konstruktionsbeton.
+
+Die endgültige Entscheidung lautet nicht einfach **„Wie hoch ist die Summe?“**
+
+Sie lautet: **„Bilden Menge, Bewehrungsbedarf, Preisannahme und kaufmännische Summe eine nachvollziehbare und untereinander konsistente Schätzung?“**
 
 ### Formelreferenz
 
 <details>
-<summary>Elementgeometrie</summary>
+<summary>Bauteilgeometrie</summary>
 
-Für kreisrunde Elemente wird das Volumen aus Durchmesser und Höhe/Tiefe berechnet; rechteckige Elemente greifen auf $\text{Length} \times \text{Width} \times \text{Height}$ zurück:
+Für runde Bauteile berechnet die Implementierung das Volumen aus Durchmesser und Höhe/Tiefe:
 
 ```excel
 =LET(
-    len, D5:INDEX(D:D, COUNTA(A:A)),
+    len, A5:INDEX(D:D, COUNTA(A:A)),
     wid, E5:INDEX(E:E, COUNTA(A:A)),
     hgt, F5:INDEX(F:F, COUNTA(A:A)),
     dia, G5:INDEX(G:G, COUNTA(A:A)),
@@ -307,10 +397,14 @@ Für kreisrunde Elemente wird das Volumen aus Durchmesser und Höhe/Tiefe berech
 )
 ```
 
+Für rechteckige Bauteile greift die Berechnung auf $\text{Length} \times \text{Width} \times \text{Height}$ zurück.
+
 </details>
 
 <details>
-<summary>Erdbaumenge</summary>
+<summary>Erdarbeitsmenge</summary>
+
+Erdarbeiten erhalten den konfigurierten Faktor aus `01_Parameters`:
 
 ```excel
 =LET(
@@ -329,6 +423,8 @@ Für kreisrunde Elemente wird das Volumen aus Durchmesser und Höhe/Tiefe berech
 
 <details>
 <summary>Schalungsberechnung</summary>
+
+Die Schalungsmenge wird aus der Bauteilkategorie bestimmt:
 
 ```excel
 =LET(
@@ -354,7 +450,7 @@ Für kreisrunde Elemente wird das Volumen aus Durchmesser und Höhe/Tiefe berech
 <details>
 <summary>Bewehrungsgewicht</summary>
 
-Die Parametertabelle definiert die Konstante für das theoretische Gewicht als `0.006165` und den standardmäßigen Bewehrungs-Verschnittzuschlag als `3.0%`:
+Die Bewehrungs-Engine berechnet das Gesamtgewicht mit der konfigurierten Konstanten für das theoretische Gewicht und der Verschnittzulage:
 
 ```excel
 =LET(
@@ -366,23 +462,45 @@ Die Parametertabelle definiert die Konstante für das theoretische Gewicht als `
 )
 ```
 
+Die Parameter-Tabelle definiert die Konstante für das theoretische Gewicht als `0.006165` und die standardmäßige Bewehrungs-Verschnittzulage als `3.0%`.
+
 </details>
 
 <details>
 <summary>BOQ-Aggregation</summary>
 
+Die BOQ verwendet kategoriebasierte Aggregationen wie:
+
 ```excel
-=SUMIFS('02_Qty_Input'!M:M, '02_Qty_Input'!C:C, "Earthwork")
-=SUMIFS('03_Reinforcement_Engine'!I:I, '03_Reinforcement_Engine'!C:C, ">=16")
+=SUMIFS(
+    '02_Qty_Input'!M:M,
+    '02_Qty_Input'!C:C,
+    "Earthwork"
+)
+```
+
+sowie Aggregationen nach Bewehrungsdurchmesser wie:
+
+```excel
+=SUMIFS(
+    '03_Reinforcement_Engine'!I:I,
+    '03_Reinforcement_Engine'!C:C,
+    ">=16"
+)
+```
+
+Die endgültige BOQ-Summe ist:
+
+```excel
 =SUM(F5:F10)
 ```
 
 </details>
 
 <details>
-<summary>Kennzahlen des Kosten-Dashboards</summary>
+<summary>Kosten-Dashboard-Kennzahlen</summary>
 
-Bewehrungsintensität ausgedrückt als $kg$ Stahl je $m^3$ Konstruktionsbeton:
+Die Kennzahl für die Bewehrungsintensität wird berechnet als:
 
 ```excel
 =LET(
@@ -394,50 +512,22 @@ Bewehrungsintensität ausgedrückt als $kg$ Stahl je $m^3$ Konstruktionsbeton:
 
 </details>
 
----
+### Prüfregeln
 
-### Validierungsregeln
-
-| Feld / Prüfung          | Regel                                                                                         | Fehlerverhalten                       |
-| ----------------------- | --------------------------------------------------------------------------------------------- | ------------------------------------- |
-| Vollständigkeit der Geometrie | Elemente außerhalb der Erdarbeiten mit positiver Anzahl müssen eine positive Höhe/Tiefe aufweisen. | `FAIL`                                |
-| Gültigkeit der Einheitspreise | Konfigurierte Beton-, Aushub-, Schalungs- und Bewehrungspreise müssen größer als null sein. | `WARNING`                             |
-| Abgleich der Bewehrung  | Erzeugte Bewehrungszeilen müssen mit den Eingabeelementen übereinstimmen, die Bewehrungsdaten enthalten. | `MISMATCH`                            |
-| BOQ-Abstimmung          | Die BOQ-Summe muss nach Rundung der Summe aus Positionsmenge × Einheitspreis entsprechen.     | `ERR`                                 |
-| Integrität dynamischer Matrizen | Formelüberlaufbereiche dürfen nicht durch manuell eingegebene Werte oder verbundene Zellen blockiert sein. | `#SPILL!` erfordert die Bereinigung des Eingabebereichs |
+| Feld / Prüfung | Regel | Fehlerverhalten |
+| :--- | :--- | :--- |
+| Geometrievollständigkeit | Bauteile ohne Erdarbeiten mit positiver Stückzahl müssen eine positive Höhe/Tiefe haben. | `FAIL` |
+| Gültigkeit des Einheitspreises | Konfigurierte Preise für Beton, Aushub, Schalung und Bewehrung müssen größer als null sein. | `WARNING` |
+| Bewehrungsausrichtung | Erzeugte Bewehrungszeilen müssen mit Eingabebauteilen übereinstimmen, die Bewehrungsdaten enthalten. | `MISMATCH` |
+| BOQ-Abgleich | Die BOQ-Summe muss nach Rundung der Summe aus Mengen mal Einheitspreiswerten entsprechen. | `ERR` |
+| Integrität dynamischer Arrays | Überlaufbereiche der Formeln müssen frei von manuell eingegebenen Werten oder zusammengeführten Zellen bleiben. | `#SPILL!` erfordert Bereinigung des Eingabebereichs |
 
 </details>
 
 ---
 
-## Weitere Tools aus dieser Reihe
-
-Entdecken Sie weitere leichtgewichtige, sofort einsetzbare Excel-Entscheidungs-Toolkits von **[Theseus Workshop](https://theseusworkshop.com/)**:
-
-- 🎁 **[Monatliche Bau-CVR- & Accruals-Excel-Vorlage (Kostenlos · \$0+ PWYW)](https://github.com/HyVoid/construction-cvr-accruals-excel-template)** — *Kostenlos hier starten:* Gleichen Sie anerkannte Leistungen, nicht fakturierte Baustellen-Accruals, Nachtragsrisiken und EAC-Gewinnprognosen zum Monatsende ab.
-- **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — Standardisieren Sie die Ausschreibungskalkulation für Gesamtprojekte und verwandeln Sie abgeschlossene Angebote in wiederverwendbare Kostenbibliotheken.
-- **[construction-project-management-excel](https://github.com/HyVoid/construction-project-management-excel)** — Integrieren Sie Kostenarten-Budgets, Nachträge, SOV-Fortschrittsabrechnung, Einbehalt und rollierenden Cashflow in einen einheitlichen Steuerungsrahmen für ein einzelnes Projekt.
-- **[aia-construction-cost-tracker-excel](https://github.com/HyVoid/aia-construction-cost-tracker-excel)** — Vergleichen Sie Baukalkulationen mit Ist-Kosten über die gesamte Projektabwicklung anhand von Formaten nach AIA-Standard.
-- **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — Kalkulieren Sie Wohnbaukosten aus BOQ-Aufmaßen und Preisen und verfolgen Sie genehmigte Budgets gegen die tatsächlichen Ausgaben.
-- **[tunnel-cost-estimator-boq-excel](https://github.com/HyVoid/tunnel-cost-estimator-boq-excel)** — Kalkulieren Sie Tunnelausbruch im Bohr- und Sprengverfahren, Sicherung, Ausrüstung und Arbeitskosten zu einem vollständigen BOQ.
-- **[industrial-energy-tco-calculator](https://github.com/HyVoid/industrial-energy-tco-calculator)** — Vergleichen Sie industrielle Energiequellen auf Basis der tatsächlichen Nutzenenergie über den gesamten Lebenszyklus (TCO).
-- **[DIN-743-Shaft-Calculations](https://github.com/HyVoid/DIN-743-Shaft-Calculations)** — Wenden Sie die Berechnungsnorm DIN 743 für Wellen auf technische Auslegungsentscheidungen an.
-
----
-
-## Fragen, Feedback & Produkt-Updates
-
-Dieses Gründungs-Aufmaß-Toolkit ist auf praktische Unterbau-Aufmessung, Beton- und Schalungsmengen, Bewehrungsplanung und BOQ-Preisbildungs-Workflows ausgelegt. Nutzen Sie die folgenden Kanäle, um technische Fehlerberichte von Workflow-Fragen und Produktideen getrennt zu halten:
-
-- **Fragen & Workflow-Passung:** [Fragen Sie zu Einzelfundament-, Pfahl-, Platten- oder Balken-Eingaben, Betonvolumina, Schalung, Bewehrungs-BBS oder bepreisten BOQ-Ergebnissen](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
-- **Ideen & Verbesserungen:** [Schlagen Sie zusätzliche Tragwerkselemente, Aufmaßregeln, Bewehrungsverzeichnisse, Validierungsprüfungen oder Kostenberichte vor](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
-- **Technisches Problem melden:** [Öffnen Sie das Gründungs-QTO-Fehlermeldeformular](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
-- **Produkt-Updates:** [Verfolgen Sie Wartungs- und Verbesserungshinweise](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
-
-Wenn Sie ein Problem beschreiben, erwähnen Sie den Elementtyp, das Arbeitsblatt, die Eingabeabmessungen, die betroffene Stabgröße oder -anzahl sowie das erwartete versus das tatsächliche Ergebnis. Verwenden Sie synthetische Abmessungen und Preise. Laden Sie keine Kundenzeichnungen, laufenden Ausschreibungen, Tragwerksplanungsdateien, Bewehrungsverzeichnisse mit vertraulichen Projektdaten oder Anbieterangebote hoch.
-
 ## Lizenz
 
-Dieses Projekt wird unter der **Apache License 2.0** veröffentlicht.
+Die offene Dokumentation und die Kern-Framework-Referenz in diesem Repository stehen unter der **Apache License 2.0**.
 
-Siehe die Datei [`LICENSE`](LICENSE) für die vollständigen Lizenzbedingungen.
+Die vollständigen Lizenzbedingungen finden Sie in der Datei [`LICENSE`](LICENSE).
