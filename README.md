@@ -7,34 +7,35 @@
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#quick-start-tutorial-produce-a-pro-grade-foundation-estimate-in-4-steps)
 [![Tool Type](https://img.shields.io/badge/Tool-Construction%20Estimation%20Software-orange.svg)](#what-it-helps-you-track-substructure-takeoff-pain-points--automated-excel-solutions)
-[![Editions](https://img.shields.io/badge/Editions-Free%20Base%20%2B%20Pro%20Suite-brightgreen.svg)](#choose-your-edition-free-base-workbook-vs-pro-commercial-suite)
+[![Editions](https://img.shields.io/badge/Editions-Free%20Complete%20Core%20%2B%20Optional%20Pro-brightgreen.svg)](#one-workflow-two-choices-free-complete-core-vs-optional-pro-convenience)
 
-**A ready-to-use construction foundation calculator and cost estimation Excel template (`.xlsx`)** built for small contractors, junior quantity surveyors, site engineers, and practical builders who want professional commercial accuracy without paying thousands of dollars for heavyweight estimating software.
+**A ready-to-use construction foundation calculator and cost estimation Excel template (`.xlsx`)** built to turn senior-level quantity surveying expertise into a simple, everyday tool anyone can use—whether you are a small contractor, a junior estimator, a site engineer, or a hands-on builder.
 
-Instantly convert raw footing, pile, pile cap, ground beam, column, and excavation dimensions into accurate **concrete volumes ($m^3$), earthwork excavation quantities, formwork areas ($m^2$), automated Bar Bending Schedules (BBS) for rebar tonnage, and priced Bills of Quantities (BOQ)**—with **zero manual formula dragging, zero VBA macros, and zero enterprise software learning curve**.
+Instantly convert raw footing, pile, pile cap, ground beam, column, and excavation dimensions into accurate **concrete volumes ($m^3$), earthwork excavation quantities, formwork areas ($m^2$), automated Bar Bending Schedules (BBS) for rebar tonnage, and priced Bills of Quantities (BOQ)**—with **zero manual formula dragging, zero VBA macros, and zero enterprise software bills**.
 
 <p align="center">
   <img width="1381" height="827" alt="Construction Foundation Quantity Takeoff QTO and BOQ Cost Estimation Excel Template Dashboard showing concrete volume and rebar weight calculations" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
 </p>
 
-> ### Two Editions on One Page — Start Free (`$0`) or Upgrade to the Full Pro Bidding Suite
+> ### One Workflow, Two Choices on the Same Page — Complete Decision Power Free (`$0`), or Optional Pro Convenience
 >
-> * **Free Edition (`$0` — Full Core Takeoff Engine, Sheets `01`–`06`):** Not a locked trial or stripped-down teaser. Get the complete, unlocked `.xlsx` foundation QTO, automated rebar BBS, direct-cost BOQ, and pre-bid validation workbook—plus ongoing maintenance updates—completely free.
-> * **Pro Commercial Suite (One-Time Upgrade, Sheets `01`–`11`):** Built on the exact same foundation engine, adding 5 commercial decision modules—**Smart Bid Markup & Margin Stress-Test, Hidden Substructure Cost Guard, Client-Ready PDF Proposal Generator, Drawing Revision / VO Claim Engine, and Site Procurement & 3-Supplier Bid Leveling**.
+> We believe core professional knowledge should be accessible to everyone—not locked behind artificial paywalls. Both editions live on the exact same page so you can choose the way you prefer to work:
 >
-> * [🌐 **Try the Instant Browser Calculator** *(Test the core calculation logic live — No login or download required)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
-> * [📥 **Get the Offline Excel Workbook (.xlsx) — Choose Free Edition (`$0`) or Pro Commercial Suite**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
+> * **Choice 1 — Free Edition (`$0` Fixed, Sheets `01`–`06`):** Everything you need to complete your foundation quantity takeoff, automated rebar BBS, direct-cost BOQ, senior-level rebar intensity ($kg/m^3$) check, and pre-bid error audit. It is **100% unlocked, continuously updated, and fully sufficient for real-world commercial decisions**.
+> * **Choice 2 — Pro Edition (Optional One-Time Convenience Upgrade, Sheets `01`–`11`):** Built on the exact same foundation engine, adding 5 optional time-saving modules for extra convenience—**Markup & Margin Stress-Test, Hidden-Cost Checklist, Print-Ready Client PDF Proposal, Drawing Revision (VO) Delta Sheet, and Site Ordering & 3-Supplier Comparison**.
+>
+> * [🌐 **Try the Instant Browser Calculator** *(Explore the core calculation logic live — No login or download required)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
+> * [📥 **Get the Offline Excel Workbook (.xlsx) — Pick Free (`$0`) or Optional Pro on One Page**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
 
 ---
 
-## Why We Built This: Professional Results Without Bloated Software Bills
+## Our Philosophy: Turning Senior Industry Expertise Into Tools Anyone Can Use
 
-If you run a small contracting team, estimate bids part-time, or are stepping up into commercial project decisions, you are usually stuck between two bad choices:
+In construction, accurate estimating logic has traditionally been trapped in two places: expensive enterprise software (`$1,500`–`$5,000+`/year) built for large corporations, or unwritten rules inside the heads of veteran Quantity Surveyors.
 
-1. **Overpaying for Enterprise Estimating Suites (`$1,500`–`$5,000+`/year):** Packed with complex ERP features you never touch, requiring weeks of training just to price a straightforward foundation package.
-2. **Patching Together Fragile Scratch Spreadsheets:** Copying numbers between disconnected tabs at midnight during bid season—hoping a broken `SUM` range or missed rebar multiplier does not wipe out your profit margin.
+That leaves small contractors, growing teams, and everyday practitioners stuck piecing together fragile scratch spreadsheets—hoping a broken `SUM` range or missed rebar multiplier doesn't quietly derail a project.
 
-**You should not have to pay for software complexity you do not need—or risk your cash flow on messy spreadsheets.** This toolkit encodes senior-level quantity surveying rules into a clean, plug-and-play Microsoft Excel workflow so you can turn raw drawing measurements into defensible, client-ready bids in minutes.
+**Our mission at Theseus Workshop is simple:** take proven, senior-level commercial engineering logic and package it into clean, affordable, plug-and-play Microsoft Excel tools that anyone can run in minutes. You can handle your entire foundation estimating decision completely free with our Core Edition—and if you ever want extra automation for client quotes, revisions, and material ordering, the Pro Edition is right there as an optional convenience.
 
 ---
 
@@ -46,16 +47,16 @@ If you run a small contracting team, estimate bids part-time, or are stepping up
 | **Disconnect between drawing dimensions & volumes** | **Concrete Volume ($m^3$), Formwork Area ($m^2$) & Earthwork Cut Volume** | Automatically converts raw dimensions from **PlanSwift, Bluebeam Revu, AutoCAD, or PDF drawings** into structural concrete volume, contact formwork area, and bulked earthwork quantities. |
 | **Tedious, error-prone rebar detailing** | **Rebar Weight Calculator & Bar Bending Schedule (BBS) by Diameter** | Auto-generates **steel cutting lengths, total bar counts, linear meters, theoretical rebar weight ($kg$ / tonnes), and cutting waste allowances** grouped by bar size (`<16mm` vs. `>=16mm`). |
 | **Copy-paste mistakes during tender pricing** | **Priced Bill of Quantities (BOQ) & Cost Structure** | Links calculated earthwork, concrete, formwork, and rebar totals directly into a standardized **commercial BOQ schedule**, multiplying quantities by local unit rates automatically. |
-| **Bidding "blind" without sanity checks** | **Rebar Intensity ($kg/m^3$) & Cost Mix KPIs** | Computes real-time **steel-to-concrete ratio ($kg/m^3$)** and division cost shares—giving beginners the exact diagnostic radar senior estimators use to catch fatal bidding mistakes. |
-| **Silent input errors ruining profit margins** | **Pre-Bid Error Detection & Formula Audit Flags** | Runs automated **validation checks** (`PASS` / `FAIL` / `WARNING`) to flag missing depths, zero-dollar rates, unlinked rebar rows, or BOQ reconciliation mismatches before you send a quote. |
+| **Bidding "blind" without sanity checks** | **Rebar Intensity ($kg/m^3$) & Cost Mix KPIs** | Computes real-time **steel-to-concrete ratio ($kg/m^3$)** and division cost shares—giving everyday users the exact diagnostic radar senior estimators use to verify numbers instantly. |
+| **Silent input errors ruining estimates** | **Pre-Bid Error Detection & Formula Audit Flags** | Runs automated **validation checks** (`PASS` / `FAIL` / `WARNING`) to flag missing depths, zero-dollar rates, unlinked rebar rows, or BOQ reconciliation mismatches before you rely on your numbers. |
 
 ---
 
-## The Industry Logic Behind Accurate Foundation Bids: 4 Beginner Blind Spots (and How Pros Avoid Them)
+## The Industry Logic Behind Accurate Foundation Bids: 4 Beginner Blind Spots (All Solved in the Free Core Edition)
 
-In foundation and substructure bidding, beginners rarely lose money because they cannot read a tape measure or a PDF drawing. They lose money because **construction estimating follows strict commercial laws that generic spreadsheets never enforce**.
+In foundation and substructure estimating, beginners rarely lose money because they cannot read a tape measure or a PDF drawing. They lose money because **construction estimating follows strict commercial laws that generic spreadsheets never enforce**.
 
-Understanding these four industry principles is what separates a stressful guess from a confident, profitable bid—and every single one is built directly into this workbook's architecture:
+We believe every builder deserves access to these four industry safeguards—which is why **all four are built directly into the Free Core Edition (`01`–`06`)**:
 
 ### Blind Spot #1: Treating Takeoff, Rebar, and Pricing as Three Separate Tasks
 * **The Industry Reality:** In informal workflows, people calculate concrete in one tab, look up rebar weights in a second file, and manually type the totals into a third quotation sheet. Industry audits consistently show that manual re-typing across sheets introduces a **3% to 8% quantity or pricing drift**. When typical small-contractor net margins sit between **5% and 10%**, a single forgotten revision or broken copy-paste can erase your entire profit before excavation even starts.
@@ -66,7 +67,7 @@ Understanding these four industry principles is what separates a stressful guess
 ### Blind Spot #2: Judging Your Bid Only by the Final Dollar Total (Ignoring Rebar Intensity $kg/m^3$)
 * **The Industry Reality:** Beginners naturally stare at the bottom-line price (`$85,400`) and ask, *"Does this look reasonable?"* Senior Quantity Surveyors almost never stop there. Instead, they immediately check **Rebar Intensity ($kg$ of steel per $m^3$ of concrete)**.
   * Typical structural foundation elements (such as pad footings, pile caps, and ground beams) generally fall within predictable steel density ranges (often roughly **80 to 130 $kg/m^3$**, depending on structural load and design).
-  * If a typo in bar count or a millimeter-to-meter slip drops your estimate to **28 $kg/m^3$**, you will win the bid—and hemorrhage cash buying steel on site. If it spikes to **240 $kg/m^3$**, your bid is overpriced and loses automatically.
+  * If a typo in bar count or a millimeter-to-meter slip drops your estimate to **28 $kg/m^3$**, you will win the bid—and lose money buying steel on site. If it spikes to **240 $kg/m^3$**, your bid is overpriced and loses automatically.
 * **The Pro Rule Built Into This Tool:** The `05_Cost_Dashboard` calculates your **overall Reinforcement Intensity ($kg/m^3$)** automatically, giving you an instant "smoke alarm" to sanity-check your numbers like a 15-year veteran.
 
 ### Blind Spot #3: Quoting "Theoretical Drawing Geometry" Instead of "Site Consumption Reality"
@@ -82,27 +83,26 @@ Understanding these four industry principles is what separates a stressful guess
 
 ---
 
-## Choose Your Edition: Free Base Workbook vs. Pro Commercial Suite
+## One Workflow, Two Choices: Free Complete Core vs. Optional Pro Convenience
 
-Both editions are hosted on the exact same product page—no subscriptions, no account lock-in, and no hidden fees. Choose the level that matches where you are in your project workflow:
+Both versions are available on the exact same product page—no subscriptions, no account lock-in, and no hidden tricks.
 
-| Capability & Workflow Stage | Free Edition (`$0` Fixed) | Pro Commercial Suite (One-Time Upgrade) |
-| :--- | :---: | :---: |
-| **Core Takeoff Engine (`01`–`06`)** — Central Rates, Unified Input, Concrete, Formwork & Earthwork | Included | Included |
-| **Automated Rebar BBS & Tonnage (`03_Reinforcement_Engine`)** — Cutting Lengths, Bar Counts & Waste | Included | Included |
-| **Direct-Cost BOQ & Rebar Intensity Dashboard (`04`–`05`)** — $kg/m^3$ Sanity Check & Cost Mix | Included | Included |
-| **Automated Pre-Bid Error Audit (`06_Validation`)** — Missing Depths, Zero Rates & Reconciliation | Included | Included |
-| **Module 1: Smart Bid Pricing & Profit Stress-Test (`07_Bid_Pricing_Simulator`)** — True Margin vs. Markup + Steel/Concrete Price Spike Red-Line Test | — | **Included** |
-| **Module 2: Substructure Hidden-Cost Guard (`08_Hidden_Costs_Guard`)** — Blinding Concrete, Working Space, Cut-Fill-Disposal Balance, Pump & Ancillaries | — | **Included** |
-| **Module 3: Client-Ready PDF Proposal Generator (`09_Client_Proposal_PDF`)** — Print-Ready Quote, Hidden Unit-Rate Markup Spreading & 10 Scope-Exclusion Clauses | — | **Included** |
-| **Module 4: Drawing Revision & VO Claim Engine (`10_Revision_VO_Tracker`)** — Rev A vs. Rev B Delta Audit & Printable Variation Order Claim Sheet | — | **Included** |
-| **Module 5: Site Procurement & 3-Supplier Bid Leveling (`11_Procurement_&_Bid_Leveling`)** — Concrete Truckloads, 12m Rebar Bar Counts, Plywood Sheets & Quote Comparison | — | **Included** |
-| **Best For** | Accurate substructure QTO, rebar takeoff, learning & direct-cost estimates | Winning live client bids, protecting profit margins, claiming VOs & ordering site materials |
+You can comfortably complete your entire foundation estimating and commercial pricing decision using the **Free Edition (`$0`)** alone. If you prefer to save extra manual effort on formatting client proposals, checking underground ancillaries, tracking drawing revisions, or converting BOQs into supplier orders, you can freely opt for the **Pro Edition** anytime:
 
-> **Start Risk-Free or Go Straight to Client-Ready Bidding:**  
-> Download the **Free Edition (`$0`)** right now to verify the core calculation engine on your own project—or select the **Pro Commercial Suite** on the exact same page when you need polished client proposals, hidden-cost protection, variation order claims, and instant site ordering lists.
+| Workflow Step | Free Edition (`$0` Fixed — Complete Core) | Pro Edition (Optional Convenience Upgrade) |
+| :--- | :--- | :--- |
+| **1. Core Takeoff & Pricing (`01`–`06`)** | **Full Access** — Concrete, formwork, earthwork bulking, automated rebar BBS, priced direct-cost BOQ, $kg/m^3$ sanity check & automated `PASS/FAIL` audit. | **Full Access** — Identical unlocked `01`–`06` core engine. |
+| **2. Margin & Risk Pricing** | Calculate your own markup/overhead manually using the clean `04_BOQ_Summary` direct-cost total. | **Automated (`07_Bid_Pricing_Simulator`)** — Built-in Overhead, Contingency, true Net Margin math & steel/concrete price-spike stress-test sliders. |
+| **3. Underground Allowances** | Add blinding, pump fees, or over-excavation as manual rows whenever your project needs them. | **Automated (`08_Hidden_Costs_Guard`)** — One-click `Yes/No` checklist for blinding concrete, working-space excavation, cut-fill-disposal balance, pumps & rebar ancillaries. |
+| **4. Client Proposal Delivery** | Export or copy your `04_BOQ_Summary` numbers into your own Word/PDF quote template. | **Automated (`09_Client_Proposal_PDF`)** — Print-ready PDF proposal with a one-click Hidden Markup Spreading switch & 10 selectable scope-exclusion clauses. |
+| **5. Drawing Revisions (VO)** | Save a copy of your workbook and compare Rev A vs. Rev B quantities manually. | **Automated (`10_Revision_VO_Tracker`)** — Side-by-side Rev A baseline vs. Rev B delta audit + printable 1-page Variation Order claim sheet. |
+| **6. Jobsite Ordering & Quotes** | Divide BOQ totals manually into concrete trucks, 12m rebar bars, and supplier comparison sheets. | **Automated (`11_Procurement_&_Bid_Leveling`)** — Instant mixer truckload counts (with short-load alerts), 12m bar counts, plywood sheets & 3-supplier quote leveling matrix. |
+| **How to Choose** | **Ideal if you want complete, accurate foundation takeoff & commercial decision math for `$0`**, and don't mind handling formatting/ordering manually. | **Ideal if you want extra speed and convenience**—turning your takeoff directly into client-ready PDFs, VO claims, and jobsite order lists in clicks. |
+
+> **Your Choice, Zero Pressure:**  
+> Start with the **Free Edition (`$0`)** for complete foundation estimating and BOQ accuracy—or pick the **Pro Edition** on the exact same page if you'd like the extra convenience modules pre-built for you.
 >
-> 👉 **[📥 Access Both Editions (Free `$0` & Pro Commercial Suite) on Theseus Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+> 👉 **[📥 Access Both Choices (Free `$0` & Optional Pro) on Theseus Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
 
 ---
 
@@ -119,8 +119,8 @@ Enter or paste your measured elements from **Bluebeam, PlanSwift, AutoCAD, or PD
 ### Step 3: Review Your Auto-Generated BBS, BOQ & Diagnostics (`03` to `05`)
 Because dynamic array formulas are pre-wired throughout the workbook, **you never need to drag formulas down rows or fix broken cell ranges**. Your Bar Bending Schedule (`03_Reinforcement_Engine`), Commercial BOQ (`04_BOQ_Summary`), and Cost & Rebar Intensity Dashboard (`05_Cost_Dashboard`) populate automatically.
 
-### Step 4: Run the Pre-Bid Audit (`06_Validation`) — Then Price, Quote & Procure (`07`–`11` in Pro)
-Verify that all integrity checks read `PASS`. In the **Pro Commercial Suite**, continue directly into tabs `07`–`11` to lock in your target net margin, catch hidden underground costs, print a client-ready PDF proposal, track drawing revisions (VO), and convert BOQ totals into concrete truckloads and rebar bar counts.
+### Step 4: Confirm Your Pre-Bid Audit (`06_Validation`) — Done!
+Verify that all integrity checks read `PASS`. At this point, you already have a complete, audit-checked foundation estimate ready for commercial decision-making. *(If you chose the optional Pro Edition, you can seamlessly continue into tabs `07`–`11` to run margin stress-tests, print a formatted client PDF, track Rev A/B variations, and generate site material order lists.)*
 
 ---
 
@@ -138,57 +138,55 @@ Want to inspect the layout, tab structure, and calculation flow before downloadi
 
 | Estimating Workflow Dimension | DIY Scratch Spreadsheets | Heavyweight Enterprise Software | This Automated Excel Toolkit |
 | :--- | :--- | :--- | :--- |
-| **Upfront & Ongoing Cost** | "Free" upfront, but costs hours of manual labor and expensive bidding mistakes. | **`$1,500`–`$5,000+` / year** per seat, paying for dozens of features small teams never use. | **Free (`$0`) Core Edition** or **One-Time Low-Cost Pro Upgrade** — zero subscriptions. |
-| **Learning Curve** | Easy to start, nightmare to maintain as projects grow. | Steep onboarding, proprietary file formats, and vendor lock-in. | **Plug-and-play SOP** inside Microsoft Excel—usable in under 10 minutes. |
-| **Takeoff-to-BOQ Linkage** | Manual copy-paste between tabs (`#REF!` and misalignment risk). | Automated, but rigid and hard to customize for small bids. | **100% live dynamic links** from raw input directly to priced BOQ and proposals. |
-| **Rebar BBS & Intensity Checks** | Isolated $D^2 / 162$ tables that break when dimensions change; no $kg/m^3$ check. | Often requires expensive add-on detailing modules. | **Built-in BBS engine + automatic $kg/m^3$ diagnostic dashboard.** |
-| **Pre-Bid & Commercial Protection** | None—missing depths, hidden costs, and bad markups silently kill profit. | Complex setup rules. | **Automated `06_Validation` audit** (Free) + **Margin, Hidden Cost & VO Shields** (Pro). |
+| **Upfront & Ongoing Cost** | "Free" upfront, but costs hours of manual labor and risky formula bugs. | **`$1,500`–`$5,000+` / year** per seat, paying for dozens of features small teams never use. | **Complete Free Core (`$0`)** or **Optional One-Time Pro Convenience** — zero subscriptions. |
+| **Learning Curve** | Easy to start, difficult to audit as projects grow. | Steep onboarding, proprietary file formats, and vendor lock-in. | **Plug-and-play SOP** inside Microsoft Excel—usable in under 10 minutes. |
+| **Takeoff-to-BOQ Linkage** | Manual copy-paste between tabs (`#REF!` and misalignment risk). | Automated, but rigid and hard to customize for small bids. | **100% live dynamic links** from raw input directly to priced BOQ. |
+| **Rebar BBS & Intensity Checks** | Isolated $D^2 / 162$ tables that break when dimensions change; no $kg/m^3$ check. | Often requires expensive add-on detailing modules. | **Built-in BBS engine + automatic $kg/m^3$ diagnostic dashboard (Included Free).** |
+| **Error Auditing & Convenience** | None—missing depths or blank rates silently output `$0`. | Complex setup rules. | **Automated `06_Validation` audit (Included Free)** + **Optional `07`–`11` Workflow Modules (Pro).** |
 
 ---
 
 ## Who Should Use This Foundation Estimating Template?
 
-This toolkit is crafted specifically for hands-on practitioners and growing teams who want **maximum commercial clarity at minimum cost**:
+This toolkit is crafted for hands-on practitioners and growing teams who want **senior-level commercial clarity in an everyday Excel file**:
 
-* **Small General Contractors & Local Builders:** Price house footings, grade beams, pile foundations, and concrete packages quickly during hectic bid seasons—delivering crisp, credible quotes that win client trust without hiring a full-time estimator.
-* **Junior Quantity Surveyors (QS) & Entry-Level Estimators:** Follow a structured, auditable **BOQ & BBS Excel SOP** that prevents rookie calculation mistakes and makes your work effortless for senior managers to review.
-* **Concrete, Formwork & Rebar Subcontractors:** Turn structural drawings into fast material procurement lists, rebar tonnage summaries, and competitive trade bids in minutes.
-* **Site Engineers & Project Managers:** Cross-check subcontractor quotes, verify concrete and steel site requisitions, and calculate Variation Order (VO) cost deltas on the spot using objective $kg/m^3$ benchmarks.
-* **Civil Engineering Students, Interns & Freelance Estimators:** Learn how textbook geometry connects to real-world commercial tendering through a transparent, unlocked calculation model.
+* **Small General Contractors & Local Builders:** Price house footings, grade beams, pile foundations, and concrete packages accurately during busy bid seasons—without hiring a full-time estimator or paying for enterprise ERP software.
+* **Junior Quantity Surveyors (QS) & Entry-Level Estimators:** Follow a structured, transparent **BOQ & BBS Excel SOP** that embeds proven industry rules and makes your work effortless for senior managers to review.
+* **Concrete, Formwork & Rebar Subcontractors:** Turn structural drawings into reliable rebar tonnage summaries, formwork areas, and competitive trade bids in minutes.
+* **Site Engineers & Project Managers:** Cross-check subcontractor quotes, verify concrete and steel site requisitions, and sanity-check estimates on the spot using objective $kg/m^3$ benchmarks.
+* **Civil Engineering Students, Interns & Freelance Estimators:** Learn how textbook geometry connects to real-world commercial tendering through an unlocked, production-grade Excel model.
 
 ### High-Frequency Project Scenarios
 
 * **Fast Substructure Tender Pricing:** Convert measurements exported from **PlanSwift, Bluebeam Revu, Cubicost, or AutoCAD** into a priced Substructure BOQ in under 15 minutes.
-* **Rebar Procurement & BBS Aggregation:** Generate diameter-grouped steel tonnage summaries ($kg$ and metric tonnes) and 12m bar counts without paying for CAD detailing plugins.
-* **Addendum & Variation Order (VO) Re-Pricing:** Instantly measure the exact financial impact when engineers deepen footings, add piles, or modify bar diameters mid-project.
-* **Subcontractor Quote Benchmarking:** Spot dangerously low bids (missing scope) or inflated quotes using automated unit-cost shares, reinforcement intensity ($kg/m^3$), and side-by-side bid leveling.
+* **Rebar Procurement & BBS Aggregation:** Generate diameter-grouped steel tonnage summaries ($kg$ and metric tonnes) without paying for CAD detailing plugins.
+* **Addendum & Variation Order (VO) Re-Pricing:** Quantify the exact financial delta when engineers deepen footings, add piles, or modify bar diameters mid-project.
+* **Subcontractor Quote Benchmarking:** Spot unusually low bids (missing scope) or inflated quotes using automated unit-cost shares and reinforcement intensity ($kg/m^3$).
 
 *(Engineering Disclaimer: This toolkit automates quantity takeoff mathematics, BBS aggregation, and commercial BOQ pricing. It does not replace licensed structural design software such as ETABS, STAAD.Pro, or SAFE. Always verify detailing rules, lap lengths, waste factors, and unit rates against project-specific structural drawings, local building codes, and site geotechnical conditions.)*
 
 ---
 
-## About Theseus Workshop: Practical, Cost-Friendly Decision Toolkits for Growing Construction Teams
+## About Theseus Workshop: Making Professional Industry Expertise Accessible to Everyone
 
-At **Theseus Workshop**, we build **lightweight, ready-to-use Excel decision toolkits** for small and medium businesses and hands-on industry professionals who want to achieve big commercial results without bloated enterprise software.
+At **Theseus Workshop**, we believe you shouldn't need an enterprise software budget—or 15 years of trial-and-error—to make sharp, defensible business decisions.
 
-Every tool we design answers one practical question:
+We take specialized engineering and commercial decision logic and turn it into **clean, lightweight, ready-to-use Excel tools** built for small and medium businesses and everyday practitioners.
 
-> **How do we connect the exact operational numbers you already have into one simple workflow—so you can make high-stakes business decisions quickly, accurately, and with total confidence?**
+### Why Our Free Edition Is Genuinely Complete
 
-### Why Offer a Full-Featured Free Edition Alongside Pro?
+We don't believe in "crippled free demos." Our Free Edition (`01`–`06`) gives you the full core foundation takeoff, rebar BBS, priced BOQ, $kg/m^3$ diagnostic check, and error-validation engine—free forever and continuously maintained—so you can solve your real estimating problem with zero friction.
 
-We keep the complete core foundation takeoff engine (`01`–`06`) genuinely free (`$0`) and continuously updated so you can inspect our engineering logic, dynamic formula quality, and beginner-friendly SOP design firsthand with zero risk.
+If you love the workflow and want the extra convenience of pre-built margin stress-testing, hidden-cost toggles, client-ready PDF quotes, VO claim sheets, and site procurement converters—or want matching Excel toolkits for **full project estimating, AIA progress billing, and cash-flow management**—our Pro Edition and store catalog are always here to support you.
 
-When you need to turn accurate quantities into **profit-protected client proposals, variation order claims, and jobsite purchase orders**—or expand into **full tender libraries, AIA progress billing, and project cash-flow tracking**—our Pro Suite and full store catalog give you plug-and-play commercial power at a fraction of traditional software costs.
-
-* 📥 **[Download the Free Edition (`$0`) or Upgrade to the Pro Commercial Suite (.xlsx)](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+* 📥 **[Get the Free Core Edition (`$0`) or Optional Pro Edition (.xlsx)](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
 * 🛒 **[Explore the Full Theseus Workshop Construction Toolkit Catalog (`theseusworkshop.com`)](https://theseusworkshop.com)**
 
 ---
 
 ## Build Your Complete Construction Workflow (Other Tools in This Series)
 
-Looking for ready-to-use Excel decision tools across other stages of your construction business? Explore the rest of our open documentation and commercial toolkits:
+Looking for practical, no-bloat Excel decision tools across other stages of your construction business? Explore the rest of our open documentation and commercial toolkits:
 
 * **[construction-estimating](https://github.com/HyVoid/construction-estimating)** — *What will this construction scope cost under current assumptions?* Standardize tender estimating and turn completed estimates into reusable cost libraries.
 * **[residential-boq-template](https://github.com/HyVoid/residential-boq-template)** — *What will this residential project cost, and which divisions are drifting over budget?* Estimate residential builds from BOQ takeoffs and track approved budgets against actual spending.
@@ -202,9 +200,9 @@ Looking for ready-to-use Excel decision tools across other stages of your constr
 
 ## Questions, Feedback & Ongoing Product Updates
 
-Both the Free Edition and Pro Commercial Suite are actively maintained based on real-world feedback from contractors, estimators, and site engineers:
+Both the Free Core Edition and the optional Pro Edition are actively maintained based on real-world feedback from contractors, estimators, and site engineers:
 
-* **Questions & workflow fit:** [Ask about footing, pile, beam, or column inputs; concrete volumes; formwork; rebar BBS; priced BOQ outputs; or Pro bidding modules](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+* **Questions & workflow fit:** [Ask about footing, pile, beam, or column inputs; concrete volumes; formwork; rebar BBS; priced BOQ outputs; or Pro convenience modules](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
 * **Ideas & improvements:** [Suggest new structural elements, measurement rules, validation checks, or commercial reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
 * **Report a technical problem:** [Open the foundation QTO issue form](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
 * **Product updates:** [Follow ongoing maintenance and release notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
@@ -220,7 +218,7 @@ When reporting an issue, please include the edition (Free or Pro), element type,
 
 ### Workbook Architecture
 
-The core foundation engine (included in both Free and Pro editions) is structured as a controlled six-sheet calculation chain:
+The core foundation engine (included completely free in both Free and Pro editions) is structured as a controlled six-sheet calculation chain:
 
 | Sheet | Role | Primary Output |
 | :--- | :--- | :--- |
@@ -231,9 +229,9 @@ The core foundation engine (included in both Free and Pro editions) is structure
 | `05_Cost_Dashboard` | Management analysis | Total cost, material quantities, cost structure, reinforcement intensity |
 | `06_Validation` | Integrity and error checking | Geometry, pricing, reinforcement alignment, and BOQ reconciliation status |
 
-In the **Pro Commercial Suite**, five downstream commercial decision modules connect seamlessly to `02_Qty_Input`, `03_Reinforcement_Engine`, and `04_BOQ_Summary` without altering core takeoff math:
+In the optional **Pro Edition**, five convenience modules connect seamlessly downstream of `02_Qty_Input`, `03_Reinforcement_Engine`, and `04_BOQ_Summary` without altering core takeoff math:
 
-| Pro Module Sheet | Role | Primary Output |
+| Optional Pro Module Sheet | Role | Primary Output |
 | :--- | :--- | :--- |
 | `07_Bid_Pricing_Simulator` | Margin & stress-test engine | Overhead, contingency, net margin pricing, and steel/concrete price-spike break-even red line |
 | `08_Hidden_Costs_Guard` | Substructure allowance guard | Blinding concrete, working-space excavation, cut-fill-disposal balance, pump & ancillary toggles |
@@ -251,7 +249,7 @@ Measured Drawings / Takeoff Data
             |
       +-----+-----+
       v           v
-03_Reinforcement  04_BOQ_Summary  ---> [Pro Suite: 07 to 11 Commercial Modules]
+03_Reinforcement  04_BOQ_Summary  ---> [Optional Pro: 07 to 11 Convenience Modules]
       |           |
       +-----+-----+
             v
