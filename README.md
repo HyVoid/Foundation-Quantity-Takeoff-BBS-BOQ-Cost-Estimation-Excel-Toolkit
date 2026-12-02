@@ -1,4 +1,4 @@
-[ 🌐 عربي ](README.ar.md) | [ 🇩🇪 Deutsch ](README.de.md) | [ 🇫🇷 Français ](README.fr.md) | [ 🇳🇱 Nederlands ](README.nl.md) | [ 🇪🇸 Español ](README.sp.md) | [ 🇬🇧 English ](README.md)
+
 
 # Construction Foundation Quantity Takeoff (QTO) & BOQ Excel Template: Automated Rebar Bar Bending Schedule (BBS), Concrete Volume & Cost Estimator
 
@@ -11,7 +11,7 @@
 
 **A ready-to-use construction foundation calculator and cost estimation Excel template (`.xlsx`)** built to turn senior-level quantity surveying expertise into a simple, everyday tool anyone can use—whether you are a small contractor, a junior estimator, a site engineer, or a hands-on builder.
 
-Instantly convert raw footing, pile, pile cap, ground beam, column, and excavation dimensions into accurate **concrete volumes ($m^3$), earthwork excavation quantities, formwork areas ($m^2$), automated Bar Bending Schedules (BBS) for rebar tonnage, and priced Bills of Quantities (BOQ)**—with **zero manual formula dragging, zero VBA macros, and zero enterprise software bills**.
+Positioned right after drawing measurement (PlanSwift, Bluebeam Revu, AutoCAD, or PDF takeoffs), this workbook acts as your **unified calculation, audit, and pricing hub**—instantly converting raw footing, pile, pile cap, ground beam, column, and excavation dimensions into accurate, traceable **concrete volumes ($m^3$), earthwork excavation quantities, formwork areas ($m^2$), automated Bar Bending Schedules (BBS) for rebar tonnage, and priced Bills of Quantities (BOQ)** with **zero manual formula dragging, zero VBA macros, and zero enterprise software bills**.
 
 <p align="center">
   <img width="1381" height="827" alt="Construction Foundation Quantity Takeoff QTO and BOQ Cost Estimation Excel Template Dashboard showing concrete volume and rebar weight calculations" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
@@ -37,6 +37,13 @@ That leaves small contractors, growing teams, and everyday practitioners stuck p
 
 **Our mission at Theseus Workshop is simple:** take proven, senior-level commercial engineering logic and package it into clean, affordable, plug-and-play Microsoft Excel tools that anyone can run in minutes. You can handle your entire foundation estimating decision completely free with our Core Edition—and if you ever want extra automation for client quotes, revisions, and material ordering, the Pro Edition is right there as an optional convenience.
 
+### Honest Scope: What This Workbook Does (and Does Not Do)
+
+We believe in being upfront about what Excel should—and should not—handle in a real construction workflow:
+
+* **What It Does Best:** Serves as the **unified calculation, BBS, BOQ, and audit hub right after you measure drawings**—eliminating copy-paste errors, connecting every quantity back to its drawing reference for client or internal review, and turning raw dimensions into executable bidding and procurement data.
+* **What It Does Not Replace (By Design):** It does **not** replace CAD, BIM, or digital takeoff tools (like PlanSwift or Bluebeam Revu) for on-screen drawing measurement and markups, nor does it replace licensed structural design software (ETABS, STAAD.Pro, SAFE) or multi-user enterprise ERP systems. Measure on your drawing tool, paste once here, and let the workbook handle the commercial math cleanly.
+
 ---
 
 ## What It Helps You Track: Substructure Takeoff Pain Points & Automated Excel Solutions
@@ -44,7 +51,7 @@ That leaves small contractors, growing teams, and everyday practitioners stuck p
 | Common Estimating Pain Point | High-Frequency Tracking Metric | Automated Excel Template Solution |
 | :--- | :--- | :--- |
 | **Scattered foundation & footing math** | **Substructure Element Quantities** *(Piles, Pile Caps, Pad Footings, Ground Beams, Columns, Trench Excavation)* | Centralizes all **civil substructure takeoff measurements** into one structured input table—no more juggling separate sheets for circular piles and rectangular footings. |
-| **Disconnect between drawing dimensions & volumes** | **Concrete Volume ($m^3$), Formwork Area ($m^2$) & Earthwork Cut Volume** | Automatically converts raw dimensions from **PlanSwift, Bluebeam Revu, AutoCAD, or PDF drawings** into structural concrete volume, contact formwork area, and bulked earthwork quantities. |
+| **Disconnect between drawing dimensions & volumes** | **Concrete Volume ($m^3$), Formwork Area ($m^2$) & Earthwork Cut Volume** | Automatically converts raw dimensions from **PlanSwift, Bluebeam Revu, AutoCAD, or PDF drawings** into structural concrete volume, contact formwork area, and bulked earthwork quantities—preserving drawing references for full auditability. |
 | **Tedious, error-prone rebar detailing** | **Rebar Weight Calculator & Bar Bending Schedule (BBS) by Diameter** | Auto-generates **steel cutting lengths, total bar counts, linear meters, theoretical rebar weight ($kg$ / tonnes), and cutting waste allowances** grouped by bar size (`<16mm` vs. `>=16mm`). |
 | **Copy-paste mistakes during tender pricing** | **Priced Bill of Quantities (BOQ) & Cost Structure** | Links calculated earthwork, concrete, formwork, and rebar totals directly into a standardized **commercial BOQ schedule**, multiplying quantities by local unit rates automatically. |
 | **Bidding "blind" without sanity checks** | **Rebar Intensity ($kg/m^3$) & Cost Mix KPIs** | Computes real-time **steel-to-concrete ratio ($kg/m^3$)** and division cost shares—giving everyday users the exact diagnostic radar senior estimators use to verify numbers instantly. |
@@ -62,7 +69,7 @@ We believe every builder deserves access to these four industry safeguards—whi
 * **The Industry Reality:** In informal workflows, people calculate concrete in one tab, look up rebar weights in a second file, and manually type the totals into a third quotation sheet. Industry audits consistently show that manual re-typing across sheets introduces a **3% to 8% quantity or pricing drift**. When typical small-contractor net margins sit between **5% and 10%**, a single forgotten revision or broken copy-paste can erase your entire profit before excavation even starts.
 * **The Pro Rule Built Into This Tool:** Never type the same number twice. This workbook runs a strict **single-source-of-truth pipeline**:
   $$\text{Drawing Dimensions} \longrightarrow \text{Concrete / Formwork / Earthwork} \longrightarrow \text{Linked Rebar BBS} \longrightarrow \text{Priced BOQ} \longrightarrow \text{Automated Audit}$$
-  Change a footing depth or concrete rate once—every downstream tonnage table and tender total updates instantaneously.
+  Change a footing depth or concrete rate once—every downstream tonnage table and tender total updates instantaneously, with full traceability back to each drawing reference.
 
 ### Blind Spot #2: Judging Your Bid Only by the Final Dollar Total (Ignoring Rebar Intensity $kg/m^3$)
 * **The Industry Reality:** Beginners naturally stare at the bottom-line price (`$85,400`) and ask, *"Does this look reasonable?"* Senior Quantity Surveyors almost never stop there. Instead, they immediately check **Rebar Intensity ($kg$ of steel per $m^3$ of concrete)**.
@@ -124,13 +131,15 @@ Verify that all integrity checks read `PASS`. At this point, you already have a 
 
 ---
 
-## Spreadsheet Preview (Free Core Engine)
+## How to Get the Free Core Edition (Direct Store Download or 24-Hour GitHub Request)
 
-Want to inspect the layout, tab structure, and calculation flow before downloading? Preview the core workbook directly in Google Sheets:
+You have two simple ways to access the **Free Core Edition (`$0`)**:
 
-**[View Live Spreadsheet Preview on Google Sheets](https://docs.google.com/spreadsheets/d/1EDtiAxAGifr8hsWZ3oCV34T4AlyNzHJ8/edit?usp=sharing&ouid=108770714531989318327&rtpof=true&sd=true)**
+* **Option 1 — Instant Store Download (Recommended):** Grab the unlocked `.xlsx` workbook directly from our store at **`$0`** (zero cost, instant download, plus automatic email alerts when we ship updates):  
+  👉 **[Get the Free Core Edition (`$0`) on Theseus Workshop](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)**
+* **Option 2 — Request a Free Google Sheets Download Link via GitHub:** If checking out through the store is not convenient for you, no problem at all—simply leave **your email address and this repository name** in our **[GitHub Discussions](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions)**, and we will send you a **free Google Sheets download link within 24 hours**.
 
-> **Note on Compatibility:** The Google Sheets preview may display occasional `#NAME?` or spill warnings because it uses modern Microsoft Excel dynamic-array functions (`LET`, dynamic spill ranges). These are preview-only differences and do not affect the actual `.xlsx` file when opened in Microsoft Excel (Excel 365 / Excel 2021+).
+> **Note on Compatibility:** For full dynamic-array formula functionality (`LET` and auto-spilling ranges), please download the file as `.xlsx` and open it natively in **Microsoft Excel 365 or Excel 2021+**. Viewing or editing directly inside Google Sheets may show `#NAME?` conversion warnings due to differences between Google Sheets and Microsoft Excel functions.
 
 ---
 
@@ -202,7 +211,7 @@ Looking for practical, no-bloat Excel decision tools across other stages of your
 
 Both the Free Core Edition and the optional Pro Edition are actively maintained based on real-world feedback from contractors, estimators, and site engineers:
 
-* **Questions & workflow fit:** [Ask about footing, pile, beam, or column inputs; concrete volumes; formwork; rebar BBS; priced BOQ outputs; or Pro convenience modules](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
+* **Questions, workflow fit & 24h free download requests:** [Ask about footing, pile, beam, or column inputs; BOQ outputs; Pro convenience modules; or request a free Google Sheets link](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/questions).
 * **Ideas & improvements:** [Suggest new structural elements, measurement rules, validation checks, or commercial reports](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/ideas).
 * **Report a technical problem:** [Open the foundation QTO issue form](https://github.com/HyVoid/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/issues/new?template=bug-report.yml).
 * **Product updates:** [Follow ongoing maintenance and release notes](https://github.com/HyVoid/business-decision-toolbox/discussions/categories/product-updates).
