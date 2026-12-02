@@ -2,7 +2,7 @@
 
 # Construction Foundation Quantity Takeoff (QTO) & BOQ Excel Template: Automated Rebar Bar Bending Schedule (BBS), Concrete Volume & Cost Estimator
 
-<img width="1049" height="790" alt="Construction Foundation Quantity Takeoff QTO and BOQ Excel Template Overview" src="https://github.com/user-attachments/assets/55faa135-a626-40be-b88a-ee7264fbc96a" />
+<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/238de006-f70f-4fb5-9036-bb4138c9a3b1" />
 
 [![License](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](LICENSE)
 [![Platform](https://img.shields.io/badge/Platform-Browser%20%2B%20Excel-green.svg)](#quick-start-tutorial-produce-a-pro-grade-foundation-estimate-in-4-steps)
@@ -13,16 +13,16 @@
 
 Positioned right after drawing measurement (PlanSwift, Bluebeam Revu, AutoCAD, or PDF takeoffs), this workbook acts as your **unified calculation, audit, and pricing hub**—instantly converting raw footing, pile, pile cap, ground beam, column, and excavation dimensions into accurate, traceable **concrete volumes ($m^3$), earthwork excavation quantities, formwork areas ($m^2$), automated Bar Bending Schedules (BBS) for rebar tonnage, and priced Bills of Quantities (BOQ)** with **zero manual formula dragging, zero VBA macros, and zero enterprise software bills**.
 
-<p align="center">
-  <img width="1381" height="827" alt="Construction Foundation Quantity Takeoff QTO and BOQ Cost Estimation Excel Template Dashboard showing concrete volume and rebar weight calculations" src="https://github.com/user-attachments/assets/bf8dad7d-687c-48f0-a8ec-bf2cb4bda94e" />
-</p>
 
 > ### One Workflow, Two Choices on the Same Page — Complete Decision Power Free (`$0`), or Optional Pro Convenience
 >
 > We believe core professional knowledge should be accessible to everyone—not locked behind artificial paywalls. Both editions live on the exact same page so you can choose the way you prefer to work:
 >
 > * **Choice 1 — Free Edition (`$0` Fixed, Sheets `01`–`06`):** Everything you need to complete your foundation quantity takeoff, automated rebar BBS, direct-cost BOQ, senior-level rebar intensity ($kg/m^3$) check, and pre-bid error audit. It is **100% unlocked, continuously updated, and fully sufficient for real-world commercial decisions**.
-> * **Choice 2 — Pro Edition (Optional One-Time Convenience Upgrade, Sheets `01`–`11`):** Built on the exact same foundation engine, adding 5 optional time-saving modules for extra convenience—**Markup & Margin Stress-Test, Hidden-Cost Checklist, Print-Ready Client PDF Proposal, Drawing Revision (VO) Delta Sheet, and Site Ordering & 3-Supplier Comparison**.
+> * **Choice 2 — Pro Edition (Optional One-Time Convenience Upgrade, Sheets `01`–`11`):** Built on the exact same foundation engine, adding 5 optional time-saving modules for extra convenience—**Markup & Margin Stress-Test, Hidden-Cost Checklist, Print-Ready Client PDF Proposal, Drawing Revision (VO) Delta Sheet, and Site Ordering & 3-Supplier Comparison**.<img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/3804afdf-52a1-436b-b30a-b7926833fc81" /><img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/9f95b6c3-8cef-4692-9848-e49748116995" /><img width="1920" height="890" alt="image" src="https://github.com/user-attachments/assets/7484ffd2-b6b4-47d6-8558-779d6dd822dc" />
+
+
+
 >
 > * [🌐 **Try the Instant Browser Calculator** *(Explore the core calculation logic live — No login or download required)*](https://hyvoid.github.io/Foundation-Quantity-Takeoff-BBS-BOQ-Cost-Estimation-Excel-Toolkit/)
 > * [📥 **Get the Offline Excel Workbook (.xlsx) — Pick Free (`$0`) or Optional Pro on One Page**](https://theseusworkshop.com/l/ncaol?utm_source=github&utm_medium=GitHub%20README)
